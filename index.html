@@ -796,21 +796,21 @@
         esfera: 'Estadual - FAPs',
         uf: 'MG',
         abaMonitorada: 'Chamadas Abertas e Oportunidades',
-        urlAba: 'https://fapemig.br/oportunidades/chamadas-e-editais?status=abertas',
+        urlAba: 'https://fapemig.br/oportunidades/chamadas-e-editais',
         ativo: true,
         editaisAbertos: 1,
         ultimaSincronizacao: 'Hoje, 06:50'
       },
       {
-        id: 'faperj',
-        nome: 'FAPERJ',
+        id: 'fapesp-eventos',
+        nome: 'FAPESP — Reunião Científica',
         esfera: 'Estadual - FAPs',
-        uf: 'RJ',
-        abaMonitorada: 'Editais > Editais Abertos',
-        urlAba: 'https://www.faperj.br/?id=28.5.7',
+        uf: 'SP',
+        abaMonitorada: 'Auxílios à Pesquisa > Organização de Reunião',
+        urlAba: 'https://fapesp.br/auxilios/organizacao',
         ativo: true,
         editaisAbertos: 1,
-        ultimaSincronizacao: 'Hoje, 06:48'
+        ultimaSincronizacao: '15/12/2026'
       },
       {
         id: 'fapesc',
@@ -918,7 +918,178 @@
     // =========================================================================
     // CATÁLOGO COMPLETO DE EDITAIS VIGENTES (INCLUINDO 8 NOVAS FONTES PRIVADAS)
     // =========================================================================
+    const MODALIDADE_EVENTOS = 'Apoio a Eventos Científicos';
+    const diasAte = (iso) => Math.max(0, Math.ceil((new Date(`${iso}T23:59:59`) - new Date()) / 86400000));
+
     const INITIAL_EDITAIS = [
+      // ---------------------------------------------------------------------
+      // Apoio a eventos científicos — dados reais, conferidos na fonte em 15/12/2026
+      // ---------------------------------------------------------------------
+      {
+        id: 'fapemig-oet-07-2026-3',
+        titulo: 'Chamada FAPEMIG 07/2026 — Organização de Eventos de Caráter Técnico-Científico (OET), 3ª Entrada',
+        orgao: 'FAPEMIG',
+        connectorId: 'fapemig',
+        uf: 'MG',
+        esfera: 'Estadual - FAPs',
+        modalidade: MODALIDADE_EVENTOS,
+        status: 'Aberto',
+        conferidoEm: '15/12/2026',
+        duploCheck: {
+          aprovado: true,
+          abaOficialUrl: 'https://fapemig.br/oportunidades/chamadas-e-editais',
+          abaNome: 'Chamadas e Editais',
+          check1AbaAbertos: 'Consta como "Chamada aberta" no site da FAPEMIG',
+          check2VigenciaPdf: 'Submissão até 26/01/2027, às 17h, conforme a chamada',
+          dataCheck: '15/12/2026',
+          hashVerificacao: 'Conferido na fonte'
+        },
+        diasRestantes: diasAte('2027-01-26'),
+        dataLimite: '2027-01-26',
+        cronograma: [
+          { etapa: 'Início das submissões (3ª entrada)', data: '28/10/2026' },
+          { etapa: 'Data limite de submissão (17h)', data: '26/01/2027' },
+          { etapa: 'Resultado (previsão)', data: '18/03/2027' },
+          { etapa: 'Período de realização dos eventos', data: '01/10/2027 a 31/01/2028' }
+        ],
+        tetoProjeto: 202000,
+        minimoProjeto: 0,
+        recursoGlobal: 2500000,
+        exigeContrapartidaFinanceira: false,
+        resumoContrapartida: 'Voluntária da ICT',
+        detalhesContrapartida:
+          'A proposta deve descrever a contrapartida voluntária da ICT mineira. Conferir a chamada.',
+        parceriaIct: 'Coordenador deve ter vínculo com ICT de Minas Gerais',
+        trl: 'Não se aplica',
+        portes: ['ICT / Pesquisador'],
+        temas: ['Eventos Científicos', 'Congressos e Simpósios', 'Divulgação Científica'],
+        resumoObjetivo:
+          'Apoio à organização de eventos técnico-científicos em Minas Gerais realizados entre 01/10/2027 e 31/01/2028. O teto vai de R$ 8 mil a R$ 202 mil, conforme abrangência e número de inscritos.',
+        despesasFinanciaveis: [
+          'Diárias e passagens de conferencistas convidados',
+          'Serviços gráficos, tradução, áudio, vídeo e transmissão',
+          'Locação de espaço, acessibilidade e espaço recreativo infantil'
+        ],
+        pontosAtencao: [
+          'Apenas uma proposta por coordenador em cada entrada, enviada pelo sistema Everest.',
+          'Sem a programação preliminar do evento, a proposta é inabilitada.',
+          'Eventos com menos de 5 edições têm teto reduzido a 3/4 do valor.',
+          'Não financia alimentação, coffee break nem brindes.'
+        ],
+        linkPortal:
+          'https://fapemig.br/oportunidades/chamadas-e-editais/007-2026-organizacao-de-eventos-de-carater-tecnico-cientifico-oet-3a-entrada',
+        linkPdf: 'https://api.site.fapemig.br/wp-content/uploads/2026-10-28__0__12957__chamada-07-2026-oet__aX3jpOoZ.pdf',
+        nomeArquivoPdf: 'Ficha_FAPEMIG_07_2026_Eventos.pdf'
+      },
+      {
+        id: 'fapergs-aoe-07-2026',
+        titulo: 'Edital FAPERGS 07/2026 — Auxílio para Organização de Eventos (AOE)',
+        orgao: 'FAPERGS',
+        connectorId: 'fapergs',
+        uf: 'RS',
+        esfera: 'Estadual - FAPs',
+        modalidade: MODALIDADE_EVENTOS,
+        status: 'Aberto',
+        conferidoEm: '15/12/2026',
+        duploCheck: {
+          aprovado: true,
+          abaOficialUrl: 'https://fapergs.rs.gov.br/abertos',
+          abaNome: 'Editais Abertos',
+          check1AbaAbertos: 'Consta como "Aberto" na página Editais Abertos da FAPERGS',
+          check2VigenciaPdf: '1º cronograma: submissão de 16/12/2026 a 26/02/2027, conforme o edital',
+          dataCheck: '15/12/2026',
+          hashVerificacao: 'Conferido na fonte'
+        },
+        diasRestantes: diasAte('2027-02-26'),
+        dataLimite: '2027-02-26',
+        cronograma: [
+          { etapa: 'Submissão, 1º cronograma (eventos de 01/05 a 31/08/2027)', data: '16/12/2026 a 26/02/2027' },
+          { etapa: 'Resultado final, 1º cronograma', data: 'A partir de 13/04/2027' },
+          { etapa: 'Submissão, 2º cronograma (eventos de 01/09 a 31/12/2027)', data: '19/04/2027 a 29/06/2027' },
+          { etapa: 'Resultado final, 2º cronograma', data: 'A partir de 11/08/2027' }
+        ],
+        tetoProjeto: 50000,
+        minimoProjeto: 0,
+        recursoGlobal: 3000000,
+        exigeContrapartidaFinanceira: false,
+        resumoContrapartida: 'Material e pessoal da ICT',
+        detalhesContrapartida:
+          'A instituição copartícipe oferece contrapartida em recursos materiais e humanos, declarada na carta de apoio (Anexo I).',
+        parceriaIct: 'Proponente deve ter vínculo com IES ou ICT do RS',
+        trl: 'Não se aplica',
+        portes: ['ICT / Pesquisador'],
+        temas: ['Eventos Científicos', 'Congressos e Simpósios', 'Divulgação Científica'],
+        resumoObjetivo:
+          'Apoio a congressos, simpósios, workshops e seminários no RS entre maio e dezembro de 2027. Faixa A: até R$ 15 mil; faixa B: até R$ 25 mil; faixa C: até R$ 50 mil.',
+        despesasFinanciaveis: [
+          'Diárias nacionais e passagens (internacionais só para palestrantes convidados)',
+          'Serviços gráficos, editoração e locação de audiovisual e salas',
+          'Gravação, transmissão e suporte técnico em eventos híbridos'
+        ],
+        pontosAtencao: [
+          'O proponente deve ter doutorado e só pode enviar uma proposta em todo o edital.',
+          'Eventos somente virtuais e salões de iniciação científica não são apoiados.',
+          'O cadastro do representante legal da instituição deve estar validado até o fim das submissões.',
+          'Não financia coffee break, coquetel nem pró-labore.'
+        ],
+        linkPortal: 'https://fapergs.rs.gov.br/edital-fapergs-07-2026-auxilio-para-organizacao-de-eventos-aoe',
+        linkPdf: 'https://fapergs.rs.gov.br/upload/arquivos/202612/15094021-edital-fapergs-07-2026-aoe.pdf',
+        nomeArquivoPdf: 'Ficha_FAPERGS_07_2026_Eventos.pdf'
+      },
+      {
+        id: 'fapesp-organizacao-reuniao',
+        titulo: 'FAPESP — Auxílio à Organização de Reunião Científica',
+        orgao: 'FAPESP',
+        connectorId: 'fapesp-eventos',
+        uf: 'SP',
+        esfera: 'Estadual - FAPs',
+        modalidade: MODALIDADE_EVENTOS,
+        status: 'Aberto',
+        fluxoContinuo: true,
+        conferidoEm: '15/12/2026',
+        duploCheck: {
+          aprovado: true,
+          abaOficialUrl: 'https://fapesp.br/auxilios/organizacao',
+          abaNome: 'Auxílios à Pesquisa > Organização de Reunião',
+          check1AbaAbertos: 'Modalidade vigente no site da FAPESP (normas desde 01/04/2024)',
+          check2VigenciaPdf: 'Fluxo contínuo: solicitação em qualquer época do ano',
+          dataCheck: '15/12/2026',
+          hashVerificacao: 'Conferido na fonte'
+        },
+        diasRestantes: 9999,
+        dataLimite: 'Fluxo contínuo',
+        cronograma: [
+          { etapa: 'Solicitação pelo SAGe', data: 'Qualquer época do ano' },
+          { etapa: 'Antecedência recomendada, evento presencial ou híbrido', data: '10 meses' },
+          { etapa: 'Antecedência recomendada, evento on-line', data: '3 meses' }
+        ],
+        tetoProjeto: 0,
+        minimoProjeto: 0,
+        recursoGlobal: 0,
+        exigeContrapartidaFinanceira: false,
+        resumoContrapartida: 'Apoio parcial ao evento',
+        detalhesContrapartida:
+          'A FAPESP apoia parcialmente a reunião; o restante do orçamento vem de outras fontes. Conferir as normas.',
+        parceriaIct: 'Pesquisador responsável vinculado à instituição sede',
+        trl: 'Não se aplica',
+        portes: ['ICT / Pesquisador'],
+        temas: ['Eventos Científicos', 'Congressos e Simpósios', 'Divulgação Científica'],
+        resumoObjetivo:
+          'Apoio parcial à organização de conferências, simpósios e congressos voltados à apresentação de resultados inéditos de pesquisa, com relevância para o estado de São Paulo.',
+        despesasFinanciaveis: [
+          'Transporte, diárias e taxa de inscrição de participantes apoiados',
+          'Seguro viagem de palestrantes convidados do exterior',
+          'Serviços de terceiros, como audiovisual e publicação de programas e resumos'
+        ],
+        pontosAtencao: [
+          'O pesquisador responsável deve ter doutorado e experiência internacional em pesquisa.',
+          'A FAPESP analisa uma única solicitação coletiva por reunião científica.',
+          'O período de realização esperado é de até 7 dias.'
+        ],
+        linkPortal: 'https://fapesp.br/auxilios/organizacao',
+        linkPdf: 'https://fapesp.br/auxilios/organizacao',
+        nomeArquivoPdf: 'Ficha_FAPESP_Reuniao_Cientifica.pdf'
+      },
       // 1. PETROBRAS CONEXÕES PARA INOVAÇÃO
       {
         id: 'petrobras-conexoes-2026',
@@ -1866,7 +2037,7 @@
         status: 'Aberto',
         duploCheck: {
           aprovado: true,
-          abaOficialUrl: 'https://fapemig.br/oportunidades/chamadas-e-editais?status=abertas',
+          abaOficialUrl: 'https://fapemig.br/oportunidades/chamadas-e-editais',
           abaNome: 'Chamadas Abertas e Oportunidades',
           check1AbaAbertos: 'Confirmado na aba "Chamadas Abertas" da FAPEMIG',
           check2VigenciaPdf: 'Vigência validada no PDF (submissão até 20/01/2027)',
@@ -1898,7 +2069,7 @@
         pontosAtencao: [
           'Empresa deve estar sediada em Minas Gerais e adimplente junto ao Estado.'
         ],
-        linkPortal: 'https://fapemig.br/oportunidades/chamadas-e-editais?status=abertas',
+        linkPortal: 'https://fapemig.br/oportunidades/chamadas-e-editais',
         linkPdf: 'https://fapemig.br/media/chamadas/Chamada_FAPEMIG_11_2026_Compete_Minas.pdf',
         nomeArquivoPdf: 'Chamada_FAPEMIG_11_2026_Compete_Minas.pdf'
       },
@@ -2184,11 +2355,11 @@
         ...wrapText(edital.titulo, 86),
         ``,
         `PARAMETROS FINANCEIROS E PRAZOS:`,
-        `- Faixa por Projeto: ${formatCurrency(edital.minimoProjeto)} ate ${formatCurrency(edital.tetoProjeto)}`,
+        `- Faixa por Projeto: ${edital.tetoProjeto ? `${formatCurrency(edital.minimoProjeto)} ate ${formatCurrency(edital.tetoProjeto)}` : 'ver normas da fonte'}`,
         `- Volume Global da Chamada: ${formatCurrency(edital.recursoGlobal)}`,
         `- Contrapartida: ${edital.resumoContrapartida}`,
         `- Parceria ICT: ${edital.parceriaIct}`,
-        `- Data Limite de Submissao: ${edital.dataLimite} (${edital.diasRestantes} dias restantes)`,
+        `- Data Limite de Submissao: ${edital.fluxoContinuo ? 'Fluxo continuo' : `${edital.dataLimite} (${edital.diasRestantes} dias restantes)`}`,
         `- Portes Elegiveis: ${edital.portes.join(', ')}`,
         ``,
         `RESUMO EXECUTIVO:`,
@@ -2332,6 +2503,7 @@
             }
 
             if (
+              edital.tetoProjeto &&
               tapData.orcamentoDesejado >= edital.minimoProjeto * 0.8 &&
               tapData.orcamentoDesejado <= edital.tetoProjeto * 1.15
             ) {
@@ -2339,7 +2511,7 @@
               motivos.push(
                 `Orçamento (${formatCompactCurrency(tapData.orcamentoDesejado)}) alinhado ao teto (${formatCompactCurrency(edital.tetoProjeto)})`
               );
-            } else if (tapData.orcamentoDesejado > edital.tetoProjeto) {
+            } else if (edital.tetoProjeto && tapData.orcamentoDesejado > edital.tetoProjeto) {
               score += 4;
               lacunas.push(
                 `Orçamento desejado supera o teto de ${formatCompactCurrency(edital.tetoProjeto)}`
@@ -2598,14 +2770,11 @@
             if (onlySaved && !savedIds.includes(edital.id)) return false;
 
             if (searchQuery.trim() !== '') {
-              const q = searchQuery.toLowerCase();
-              const matchText =
-                edital.titulo.toLowerCase().includes(q) ||
-                edital.orgao.toLowerCase().includes(q) ||
-                edital.uf.toLowerCase().includes(q) ||
-                edital.esfera.toLowerCase().includes(q) ||
-                edital.resumoObjetivo.toLowerCase().includes(q) ||
-                edital.temas.some((t) => t.toLowerCase().includes(q));
+              const semAcento = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+              const alvo = semAcento(
+                [edital.titulo, edital.orgao, edital.uf, edital.esfera, edital.modalidade, edital.resumoObjetivo, ...edital.temas].join(' ')
+              );
+              const matchText = semAcento(searchQuery).split(/\s+/).filter(Boolean).every((p) => alvo.includes(p));
               if (!matchText) return false;
             }
 
@@ -3070,6 +3239,7 @@
                 'SICT-RS',
                 'SDE-SP',
                 'FAPERGS',
+                'FAPEMIG',
                 'FAPESP',
                 'Sebrae / SENAI'
               ].map((orgao) => (
@@ -3101,7 +3271,8 @@
                 'Subvenção Econômica',
                 'Bolsas RHAE / MAI-DAI',
                 'Inovação Aberta / Sandbox',
-                'Crédito Subvencionado'
+                'Crédito Subvencionado',
+                MODALIDADE_EVENTOS
               ].map((mod) => (
                 <label key={mod} className="flex items-center gap-2 cursor-pointer text-slate-600">
                   <input
@@ -3538,7 +3709,7 @@
                           : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'
                       }`}
                     >
-                      <span>Agências Federais (4)</span>
+                      <span>Agências Federais ({editais.filter((e) => e.esfera === 'Federal').length})</span>
                     </button>
 
                     <button
@@ -3556,7 +3727,7 @@
                       }`}
                     >
                       <Icon name="landmark" className="w-3.5 h-3.5" />
-                      <span>Secretarias Estaduais (6)</span>
+                      <span>Secretarias Estaduais ({editais.filter((e) => e.esfera === 'Estadual - Secretarias de Desenvolvimento').length})</span>
                     </button>
 
                     <button
@@ -3569,7 +3740,21 @@
                           : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'
                       }`}
                     >
-                      <span>FAPs Estaduais (4)</span>
+                      <span>FAPs Estaduais ({editais.filter((e) => e.esfera === 'Estadual - FAPs').length})</span>
+                    </button>
+
+                    <button
+                      onClick={() =>
+                        toggleFilterItem(MODALIDADE_EVENTOS, selectedModalidades, setSelectedModalidades)
+                      }
+                      className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold border transition-all cursor-pointer ${
+                        selectedModalidades.includes(MODALIDADE_EVENTOS)
+                          ? 'bg-amber-600 text-white border-amber-600 shadow-xs'
+                          : 'bg-white text-amber-900 border-amber-200 hover:bg-amber-50'
+                      }`}
+                    >
+                      <Icon name="award" className="w-3.5 h-3.5" />
+                      <span>Eventos científicos ({editais.filter((e) => e.modalidade === MODALIDADE_EVENTOS).length})</span>
                     </button>
                   </div>
 
@@ -3674,6 +3859,15 @@
                                     </span>
                                   )}
 
+                                  {edital.conferidoEm ? (
+                                    <span
+                                      title="Prazos e valores conferidos na página oficial da fonte"
+                                      className="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-amber-50 text-amber-900 border border-amber-200 text-[11px] font-bold"
+                                    >
+                                      <Icon name="checkCircle" className="w-3.5 h-3.5 text-amber-600" />
+                                      Conferido na fonte em {edital.conferidoEm}
+                                    </span>
+                                  ) : (
                                   <span
                                     title={`Curadoria técnica por ${portfolioConfig.nomeCurador} (${portfolioConfig.empresa})`}
                                     className="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-cyan-50 text-cyan-900 border border-cyan-200/80 text-[11px] font-bold"
@@ -3681,6 +3875,7 @@
                                     <Icon name="stamp" className="w-3.5 h-3.5 text-cyan-700" />
                                     Curadoria: {portfolioConfig.empresa}
                                   </span>
+                                  )}
                                 </div>
 
                                 <button
@@ -3722,7 +3917,7 @@
                                 <div>
                                   <span className="text-slate-400 block">Teto por Projeto</span>
                                   <span className="font-bold text-slate-900 text-sm">
-                                    {formatCurrency(edital.tetoProjeto)}
+                                    {edital.tetoProjeto ? formatCurrency(edital.tetoProjeto) : 'Ver normas'}
                                   </span>
                                 </div>
                                 <div>
@@ -3732,7 +3927,7 @@
                                       edital.diasRestantes <= 25 ? 'text-amber-600' : 'text-slate-900'
                                     }`}
                                   >
-                                    {edital.dataLimite} ({edital.diasRestantes}d)
+                                    {edital.fluxoContinuo ? 'Fluxo contínuo' : `${edital.dataLimite} (${edital.diasRestantes}d)`}
                                   </span>
                                 </div>
                                 <div>
@@ -4033,7 +4228,7 @@
                                 {edital.esfera} • {edital.uf}
                               </span>
                               <span className="text-xs font-semibold text-slate-500">
-                                Teto: {formatCurrency(edital.tetoProjeto)} • Prazo:{' '}
+                                Teto: {edital.tetoProjeto ? formatCurrency(edital.tetoProjeto) : 'ver normas'} • Prazo:{' '}
                                 {edital.dataLimite}
                               </span>
                             </div>
@@ -5002,7 +5197,7 @@
                         <div className="p-3 rounded-xl bg-slate-100">
                           <span className="text-slate-500 block">Teto por Projeto</span>
                           <strong className="text-base text-slate-900">
-                            {formatCurrency(presentationModalData.edital.tetoProjeto)}
+                            {presentationModalData.edital.tetoProjeto ? formatCurrency(presentationModalData.edital.tetoProjeto) : 'Ver normas'}
                           </strong>
                         </div>
                         <div className="p-3 rounded-xl bg-slate-100">
@@ -5201,8 +5396,11 @@
                     <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
                       <span className="text-xs text-slate-500 block">Faixa por Projeto</span>
                       <strong className="text-sm text-slate-900">
-                        {formatCurrency(activeEdital.minimoProjeto)} a{' '}
-                        {formatCurrency(activeEdital.tetoProjeto)}
+                        {!activeEdital.tetoProjeto
+                          ? 'Ver normas'
+                          : activeEdital.minimoProjeto
+                            ? `${formatCurrency(activeEdital.minimoProjeto)} a ${formatCurrency(activeEdital.tetoProjeto)}`
+                            : `Até ${formatCurrency(activeEdital.tetoProjeto)}`}
                       </strong>
                     </div>
                     <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-200">

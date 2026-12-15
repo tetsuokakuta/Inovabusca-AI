@@ -45,6 +45,28 @@ def test_regulamento(monkeypatch):
     achados = collectors.collect({"id": "f", "url_aba": "http://f/abertos"})
     assert [i.url_pdf for i in achados] == ["http://f/doc/123.pdf"]
 
+def test_eventos_cientificos(monkeypatch):
+    ev = lambda t: extract.extract_fields("", t)["evento"]
+    assert ev("EDITAL FAPERGS 07/2026 – AUXÍLIO PARA ORGANIZAÇÃO DE EVENTOS (AOE)")
+    assert ev("007/2026 - Organização de Eventos de Caráter Técnico-Científico - OET 3ª Entrada")
+    assert ev("Chamada CNPq Nº 34/2026 - Auxílio à Promoção de Eventos Científicos, Tecnológicos e/ou de Inovação - ARC")
+    assert ev("FAPESP — Auxílio à Organização de Reunião Científica") and ev("Programa de Apoio a Eventos no País (PAEP)")
+    assert not ev("Chamada CT-HIDRO Nº 27/2026 – Vulnerabilidades em Eventos Climáticos Extremos")
+    assert not ev("EDITAL FAPERGS 08/2026 - AUXÍLIO RECÉM-DOUTOR ou RECÉM-CONTRATADO – ARD/ARC")
+    # cartão com link "Saiba Mais" e PDF atrás de visualizador, como na FAPEMIG
+    paginas = {"http://f/chamadas": '<div><div><span>Aberta</span><h2>007/2026 - Organização de Eventos - OET</h2></div><div><a href="/chamadas/oet">Saiba Mais</a></div></div>',
+               "http://f/chamadas/oet": '<a href="/files/x?title=c&url=https://api.f/chamada-07.pdf">Chamada 007/2026</a>'}
+    monkeypatch.setattr(collectors, "fetch", lambda u, r="http": paginas[u])
+    monkeypatch.setattr(collectors.time, "sleep", lambda s: None)
+    i, = collectors.collect({"id": "f", "url_aba": "http://f/chamadas"})
+    assert i.titulo.startswith("007/2026") and i.url_pdf == "https://api.f/chamada-07.pdf"
+
+def test_fluxo_continuo(monkeypatch):
+    monkeypatch.setattr(collectors, "fetch", lambda u, r="http": "<main>" + "A solicitação pode ser feita em qualquer época do ano. " * 10 + "</main>")
+    src = {"id": "fe", "url_aba": "http://f/aux", "pagina_unica": True, "titulo": "Auxílio à Organização de Reunião Científica"}
+    i, = collectors.collect(src); f = extract.extract_fields(i.texto, i.titulo)
+    assert f["evento"] and f["fluxo_continuo"] and doublecheck.run(i, f, "Aux", "http://u")["aprovado"]
+
 def test_fluxo_completo(tmp_path, monkeypatch):
     monkeypatch.setenv("RADAR_DB", str(tmp_path / "t.db")); monkeypatch.setenv("ADMIN_TOKEN", "segredo")
     from radar import config; importlib.reload(config)

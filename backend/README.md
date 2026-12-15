@@ -51,7 +51,9 @@ Entre em "Administrador" usando o `ADMIN_TOKEN` como senha. Publique a API em HT
 
 Cada portal tem HTML próprio. Para cada fonte: rode `python -m radar run --only <id>`, veja quantos itens
 vieram e ajuste `link_selector`/`include`/`exclude` no `sources.yaml`. Portais que montam a lista com JavaScript
-precisam de `render: js` + `pip install playwright && playwright install chromium`.
+precisam de `render: js` (hoje FAPERGS e FAPEMIG); fora do Docker, rode antes `playwright install chromium`.
+Páginas que são a própria oportunidade, em fluxo contínuo, usam `pagina_unica: true` + `titulo` (ex.: `fapesp-eventos`).
+Editais de apoio a eventos científicos são reconhecidos pelo título e classificados na modalidade "Apoio a Eventos Científicos".
 Onde existir API ou RSS oficial (FINEP, CNPq, FAPs maiores), prefira-o e escreva um coletor dedicado.
 
 ## Limites conhecidos

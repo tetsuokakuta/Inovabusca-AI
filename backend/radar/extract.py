@@ -12,6 +12,10 @@ TEMAS = {
  "Mineração": r"minera[cç][aã]o|min[eé]rio", "Economia Circular": r"economia circular|reciclagem|res[ií]duos", "Subsea": r"subsea|submarin|offshore",
  "Robótica": r"rob[oó]tica|automa[cç][aã]o industrial", "Energias Renováveis": r"solar|e[oó]lica|renov[aá]vel", "Materiais Avançados": r"materiais avan[cç]ados|nanomaterial|biomaterial",
 }
+# apoio à organização de eventos científicos (não confundir com "eventos climáticos")
+EVENTO = (r"(organiza|realiza|promo)[cç][aã]o de (eventos?|congressos?|reuni[aã]o|reuni[oõ]es)(?! (clim|extrem|advers))"
+          r"|apoio a eventos?(?! (clim|extrem|advers))|eventos? (de car[aá]ter )?(t[eé]cnico-)?cient[ií]fic|proeventos|\bPAEP\b")
+FLUXO = r"fluxo cont[ií]nuo|qualquer [eé]poca do ano"
 PORTES = {"MEI": r"\bMEI\b|microempreendedor", "ME": r"microempresa|\bME\b|startup", "EPP": r"pequeno porte|\bEPP\b|startup",
           "Média Empresa": r"m[eé]dia empresa|m[eé]dio porte", "Grande Empresa": r"grande empresa|grande porte",
           "ICT / Pesquisador": r"\bICT\b|institui[cç][oõ]es? de ci[eê]ncia|pesquisador|universidade"}
@@ -73,8 +77,12 @@ def extract_fields(text: str, titulo: str = "") -> dict:
     ict_obrig = re.search(r"(parceria|coopera[cç][aã]o|associa[cç][aã]o).{0,50}ICT.{0,50}obrigat|obrigatori\w+.{0,60}ICT", text, re.I | re.S)
     portes = [p for p, pat in PORTES.items() if re.search(pat, text, re.I)]
     ufs = sorted({u for u in UFS if re.search(rf"\b{u}\b", titulo)})
+    evento = bool(re.search(EVENTO, titulo, re.I))       # só o título: o corpo de qualquer edital cita eventos
+    temas = [t for t, pat in TEMAS.items() if re.search(pat, low)]
+    if evento: portes, temas = ["ICT / Pesquisador"], ["Eventos Científicos"] + temas
     return {
-        "deadline": deadline,
+        "deadline": deadline, "evento": evento,
+        "fluxo_continuo": deadline is None and bool(re.search(FLUXO, text, re.I)),
         "teto": _near(text, r"por projeto|por proposta|valor m[aá]ximo|limite|teto|at[eé] R\$", 10_000),
         "minimo": _near(text, r"m[ií]nimo", 10_000),
         "global": _near(text, r"total|global|dispon[ií]ve|recursos", 100_000),
@@ -82,7 +90,7 @@ def extract_fields(text: str, titulo: str = "") -> dict:
         "exige_contrapartida": bool(contra_sim and not contra_no),
         "parceria_ict_obrigatoria": bool(ict_obrig),
         "portes": portes or ["ME", "EPP", "Média Empresa", "ICT / Pesquisador"],
-        "temas": [t for t, pat in TEMAS.items() if re.search(pat, low)][:6],
+        "temas": temas[:6],
         "uf": ufs[0] if len(ufs) == 1 else "Nacional",
         "objetivo": (re.search(r"(?:objetivo|objeto)[:\s]+(.{60,400}?)\.\s", text, re.I | re.S) or [None, ""])[1].replace("\n", " ").strip(),
         "texto_ok": len(text.strip()) > 300,

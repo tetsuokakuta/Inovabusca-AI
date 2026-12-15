@@ -11,8 +11,8 @@ def build_payload(src: dict, item, f: dict, dc: dict, today: dt.date) -> dict:
     return {
         "id": f"{src['id']}-{hashlib.sha1(item.url_pagina.encode()).hexdigest()[:8]}",
         "titulo": item.titulo, "orgao": src["nome"], "connectorId": src["id"], "uf": f["uf"] if src["uf"] == "Nacional" else src["uf"],
-        "esfera": src["esfera"], "modalidade": "A classificar (curadoria)", "status": "Aberto", "duploCheck": dc,
-        "diasRestantes": (d - today).days if d else 0, "dataLimite": d.isoformat() if d else "",
+        "esfera": src["esfera"], "modalidade": "Apoio a Eventos Científicos" if f["evento"] else "A classificar (curadoria)", "status": "Aberto", "duploCheck": dc,
+        "fluxoContinuo": f["fluxo_continuo"], "diasRestantes": (d - today).days if d else 9999 if f["fluxo_continuo"] else 0, "dataLimite": d.isoformat() if d else "",
         "cronograma": [{"etapa": "Data Limite de Submissão de Propostas", "data": d.strftime("%d/%m/%Y")}] if d else [],
         "tetoProjeto": f["teto"], "minimoProjeto": f["minimo"], "recursoGlobal": f["global"],
         "exigeContrapartidaFinanceira": f["exige_contrapartida"],
@@ -45,7 +45,7 @@ def run_source(c, src: dict, today: dt.date) -> dict:
         if c.execute("SELECT 1 FROM editais WHERE id=?", (pid,)).fetchone():
             c.execute("UPDATE editais SET last_seen=? WHERE id=?", (now(), pid)); continue
         try:
-            text = extract.download_pdf_text(it.url_pdf) if it.url_pdf else ""
+            text = extract.download_pdf_text(it.url_pdf) if it.url_pdf else it.texto
         except Exception as e:
             log.warning("PDF falhou %s: %s", it.url_pdf, e); text = ""
         f = extract.extract_fields(text, it.titulo)

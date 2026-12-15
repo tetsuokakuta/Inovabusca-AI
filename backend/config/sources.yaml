@@ -270,7 +270,7 @@ sources:
   aba_monitorada: Editais > Editais Abertos
   url_aba: https://fapergs.rs.gov.br/abertos
   ativo: true
-  render: http
+  render: js
   link_selector: a
   include: null
   exclude: null
@@ -304,25 +304,23 @@ sources:
   esfera: Estadual - FAPs
   uf: MG
   aba_monitorada: Chamadas Abertas e Oportunidades
-  url_aba: https://fapemig.br/oportunidades/chamadas-e-editais?status=abertas
+  url_aba: https://fapemig.br/oportunidades/chamadas-e-editais
   ativo: true
-  render: http
+  render: js
   link_selector: a
   include: null
   exclude: null
-  max_itens: 15
-- id: faperj
-  nome: FAPERJ
+  max_itens: 25
+- id: fapesp-eventos
+  nome: FAPESP
   esfera: Estadual - FAPs
-  uf: RJ
-  aba_monitorada: Editais > Editais Abertos
-  url_aba: https://www.faperj.br/?id=28.5.7
+  uf: SP
+  aba_monitorada: Auxílios à Pesquisa > Organização de Reunião
+  url_aba: https://fapesp.br/auxilios/organizacao
   ativo: true
   render: http
-  link_selector: a
-  include: null
-  exclude: null
-  max_itens: 15
+  pagina_unica: true
+  titulo: FAPESP — Auxílio à Organização de Reunião Científica
 - id: fapesc
   nome: FAPESC
   esfera: Estadual - FAPs
