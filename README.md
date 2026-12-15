@@ -14,8 +14,7 @@ com dois perfis: **usuário** (consulta pelo projeto/TAP e recebe alertas) e **a
 
 Com o GitHub Pages ativo: `https://tetsuokakuta.github.io/Inovabusca-AI/`
 
-Em modo demonstração (`API_BASE` vazio no `index.html`) FINEP, CNPq, FAPs e eventos científicos trazem editais reais, conferidos na fonte em 15/12/2026;
-as demais fontes ainda são exemplos, com o selo "Exemplo: dados ilustrativos". As alterações ficam só no navegador.
+Em modo demonstração (`API_BASE` vazio no `index.html`) os editais são reais, conferidos em 15/12/2026, e não se atualizam sozinhos: sem o robô, é preciso editar o `index.html`. As alterações ficam só no navegador.
 Acesso de administrador na demonstração: senha `kakuta2026` (apenas demonstrativa, troque antes de divulgar).
 
 ## Ligar o robô

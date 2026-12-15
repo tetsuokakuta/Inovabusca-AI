@@ -757,7 +757,7 @@
     // CATÁLOGO COMPLETO DE EDITAIS VIGENTES (INCLUINDO 8 NOVAS FONTES PRIVADAS)
     // =========================================================================
     const MODALIDADE_EVENTOS = 'Apoio a Eventos Científicos';
-    const diasAte = (iso) => Math.max(0, Math.ceil((new Date(`${iso}T23:59:59`) - new Date()) / 86400000));
+    const diasAte = (iso) => Math.max(0, Math.floor((new Date(`${iso}T23:59:59`) - new Date()) / 86400000));
 
     const INITIAL_EDITAIS = [
       // FINEP, CNPq e FAPs — dados reais, conferidos na fonte em 15/12/2026
@@ -1948,875 +1948,1015 @@
         nomeArquivoPdf: 'Ficha_FAPESP_Reuniao_Cientifica.pdf'
       },
       // 1. PETROBRAS CONEXÕES PARA INOVAÇÃO
-      {
-        id: 'petrobras-conexoes-2026',
-        titulo: 'Petrobras Conexões para Inovação — Módulo Startups & ICTs (Transição Energética, Descarbonização e Subsea)',
-        orgao: 'Petrobras Conexões para Inovação',
-        connectorId: 'petrobras',
-        uf: 'Nacional',
-        esfera: 'Privado - Empresas & Institutos de P&D',
-        modalidade: 'P&D Regulado (ANP / ANEEL)',
-        status: 'Aberto',
-        duploCheck: {
-          aprovado: true,
-          abaOficialUrl: 'https://conexoes-inovacao.petrobras.com.br/conexoesinovacao/s/?language=pt_BR',
-          abaNome: 'Conexões para Inovação > Editais Abertos',
-          check1AbaAbertos: 'Confirmado na aba "Editais Abertos" do portal Petrobras Conexões',
-          check2VigenciaPdf: 'Vigência validada no regulamento P&D ANP (submissão até 12/01/2027)',
-          dataCheck: 'Hoje, 05:50',
-          hashVerificacao: 'SHA256:pb94a81f'
-        },
-        diasRestantes: 29,
-        dataLimite: '2027-01-12',
-        cronograma: [
-          { etapa: 'Abertura da Chamada de Desafios', data: '18/11/2026' },
-          { etapa: 'Data Limite de Submissão de Propostas', data: '12/01/2027' },
-          { etapa: 'Pitch Técnico & Contratação P&D', data: '26/02/2027' }
-        ],
-        tetoProjeto: 3500000,
-        minimoProjeto: 400000,
-        recursoGlobal: 120000000,
-        exigeContrapartidaFinanceira: false,
-        resumoContrapartida: 'Isento (0% financeira p/ Startups)',
-        detalhesContrapartida:
-          'Recurso 100% não-reembolsável oriundo da Cláusula de P&D da ANP para startups e ICTs; empresas de médio/grande porte aportam apenas horas técnicas.',
-        parceriaIct: 'Opcional (Startups podem submeter diretamente ou em co-execução com ICT)',
-        trl: 'TRL 3 a 7',
-        portes: ['MEI', 'ME', 'EPP', 'Média Empresa', 'ICT / Pesquisador'],
-        temas: ['Transição Energética', 'Descarbonização', 'Subsea', 'Hidrogênio Verde', 'Robótica'],
-        resumoObjetivo:
-          'Financiar projetos de pesquisa aplicada e desenvolvimento experimental voltados à descarbonização operacional, captura de carbono (CCUS), robótica submarina e energias renováveis offshore.',
-        despesasFinanciaveis: [
-          'Equipe técnica dedicada (engenheiros, pesquisadores, cientistas de dados)',
-          'Prototipagem, sensores submarinos, ensaios laboratoriais e testes em campo',
-          'Serviços tecnológicos especializados e propriedade intelectual compartilhada'
-        ],
-        pontosAtencao: [
-          'Propriedade intelectual negociada conforme regras da Resolução ANP nº 918/2023.',
-          'Exige demonstração de diferencial tecnológico e plano de validação em ambiente relevante.'
-        ],
-        linkPortal: 'https://conexoes-inovacao.petrobras.com.br/conexoesinovacao/s/?language=pt_BR',
-        linkPdf: 'https://conexoesinovacao.petrobras.com.br/arquivos/edital-conexoes-inovacao-2026-2027.pdf',
-        nomeArquivoPdf: 'Edital_Petrobras_Conexoes_Inovacao_2026.pdf'
-      },
 
       // 2. VALE VENTURES & INSTITUTO TECNOLÓGICO VALE (ITV)
-      {
-        id: 'vale-itv-mineracao-2026',
-        titulo: 'Vale Ventures & Instituto Tecnológico Vale (ITV) — Chamada de P&D em Mineração Circular e Materiais Críticos',
-        orgao: 'Vale Ventures & ITV',
-        connectorId: 'vale-itv',
-        uf: 'Nacional',
-        esfera: 'Privado - Empresas & Institutos de P&D',
-        modalidade: 'Pesquisa Aplicada Corporativa',
-        status: 'Aberto',
-        duploCheck: {
-          aprovado: true,
-          abaOficialUrl: 'https://vale.com/pt/vale-ventures',
-          abaNome: 'Inovação Aberta & P&D > Editais Abertos',
-          check1AbaAbertos: 'Confirmado na aba "Editais Abertos" da Vale / ITV',
-          check2VigenciaPdf: 'Vigência validada no edital ITV (submissão até 16/01/2027)',
-          dataCheck: 'Hoje, 05:52',
-          hashVerificacao: 'SHA256:vl72c09d'
-        },
-        diasRestantes: 33,
-        dataLimite: '2027-01-16',
-        cronograma: [
-          { etapa: 'Submissão de Propostas Técnicas', data: '16/01/2027' },
-          { etapa: 'Avaliação Conjunta ITV & Engenharia Vale', data: '20/02/2027' },
-          { etapa: 'Início dos Projetos Piloto', data: '15/03/2027' }
-        ],
-        tetoProjeto: 2500000,
-        minimoProjeto: 300000,
-        recursoGlobal: 85000000,
-        exigeContrapartidaFinanceira: false,
-        resumoContrapartida: 'Isento (Aporte direto P&D Vale)',
-        detalhesContrapartida:
-          'Financiamento via orçamento corporativo de P&D da Vale e infraestrutura laboratorial do Instituto Tecnológico Vale (ITV), sem exigência de aporte financeiro da startup/ICT.',
-        parceriaIct: 'Desejável (Co-execução com laboratórios do ITV ou ICTs parceiras)',
-        trl: 'TRL 3 a 6',
-        portes: ['MEI', 'ME', 'EPP', 'Média Empresa', 'ICT / Pesquisador'],
-        temas: ['Mineração Circular', 'Biotecnologia Ambiental', 'Materiais Críticos', 'Descarbonização'],
-        resumoObjetivo:
-          'Apoiar pesquisas aplicadas e deep techs no reaproveitamento de rejeitos minerários, recuperação de minerais críticos para transição energética e biorremediação ambiental.',
-        despesasFinanciaveis: [
-          'Bolsas e horas de pesquisadores, químicos, metalurgistas e engenheiros',
-          'Reagentes, ensaios em planta piloto, caracterização mineralógica e protótipos'
-        ],
-        pontosAtencao: [
-          'Soluções devem apresentar viabilidade de escalonamento industrial e segurança operacional.',
-          'Possibilidade de contrato comercial de fornecimento ou investimento via Vale Ventures após validação.'
-        ],
-        linkPortal: 'https://vale.com/pt/vale-ventures',
-        linkPdf: 'https://vale.com/documents/d/guest/chamada-itv-mineracao-circular-2026.pdf',
-        nomeArquivoPdf: 'Edital_Vale_ITV_Mineracao_Circular_2026.pdf'
-      },
 
       // 3. GRUPO BOTICÁRIO & FUNDAÇÃO GRUPO BOTICÁRIO
-      {
-        id: 'boticario-bioativos-2026',
-        titulo: 'Grupo Boticário & Fundação Grupo Boticário — Pesquisa Aplicada em Biodiversidade, Bioativos e Economia Circular',
-        orgao: 'Grupo Boticário / Fundação',
-        connectorId: 'boticario',
-        uf: 'Nacional',
-        esfera: 'Privado - Empresas & Institutos de P&D',
-        modalidade: 'Pesquisa Aplicada Corporativa',
-        status: 'Aberto',
-        duploCheck: {
-          aprovado: true,
-          abaOficialUrl: 'https://fundacaogrupoboticario.org.br/',
-          abaNome: 'Pesquisa & Biodiversidade > Editais Abertos',
-          check1AbaAbertos: 'Confirmado na aba "Editais Abertos" da Fundação Grupo Boticário',
-          check2VigenciaPdf: 'Vigência validada no PDF (submissão até 19/01/2027)',
-          dataCheck: 'Hoje, 05:54',
-          hashVerificacao: 'SHA256:gb38e41c'
-        },
-        diasRestantes: 36,
-        dataLimite: '2027-01-19',
-        cronograma: [
-          { etapa: 'Submissão Eletrônica de Projetos', data: '19/01/2027' },
-          { etapa: 'Banca Técnica de P&D Cosmético/Bio', data: '24/02/2027' }
-        ],
-        tetoProjeto: 800000,
-        minimoProjeto: 120000,
-        recursoGlobal: 24000000,
-        exigeContrapartidaFinanceira: false,
-        resumoContrapartida: 'Isento (100% não-reembolsável)',
-        detalhesContrapartida:
-          'Recurso 100% não-reembolsável concedido pelo Grupo Boticário e Fundação Grupo Boticário para grupos de pesquisa e startups de biotecnologia.',
-        parceriaIct: 'Desejável (Aberto a ICTs, universidades e startups deep tech)',
-        trl: 'TRL 2 a 5',
-        portes: ['MEI', 'ME', 'EPP', 'ICT / Pesquisador'],
-        temas: ['Biodiversidade', 'Bioativos', 'Economia Circular', 'Biotecnologia', 'Cosméticos Verdes'],
-        resumoObjetivo:
-          'Fomentar pesquisa aplicada na descoberta de novos bioativos da flora brasileira, química verde, bioembalagens compostáveis e conservação da biodiversidade.',
-        despesasFinanciaveis: [
-          'Insumos laboratoriais, extração de ativos, testes de eficácia e segurança in vitro',
-          'Bolsas de pesquisa, serviços analíticos e desenvolvimento de bioembalagens'
-        ],
-        pontosAtencao: [
-          'Vedado qualquer teste em animais; exigência estrita de rastreabilidade SisGen.'
-        ],
-        linkPortal: 'https://fundacaogrupoboticario.org.br/',
-        linkPdf: 'https://fundacaogrupoboticario.org.br/wp-content/uploads/2026/edital-bioativos-biodiversidade-2026.pdf',
-        nomeArquivoPdf: 'Edital_Grupo_Boticario_Bioativos_2026.pdf'
-      },
 
       // 4. NATURA CAMPUS — BIOINOVAÇÃO E AMAZÔNIA
-      {
-        id: 'natura-campus-amazonia-2026',
-        titulo: 'Natura Campus — Programa de Pesquisa Colaborativa em Bioinovação, Biomateriais e Amazônia',
-        orgao: 'Natura Campus',
-        connectorId: 'natura',
-        uf: 'Nacional',
-        esfera: 'Privado - Empresas & Institutos de P&D',
-        modalidade: 'Pesquisa Aplicada Corporativa',
-        status: 'Aberto',
-        duploCheck: {
-          aprovado: true,
-          abaOficialUrl: 'https://naturacampus.com.br/',
-          abaNome: 'Chamadas de Bioinovação > Editais Abertos',
-          check1AbaAbertos: 'Confirmado na aba "Chamadas Abertas" do Natura Campus',
-          check2VigenciaPdf: 'Vigência validada no edital 2026/2027 (até 23/01/2027)',
-          dataCheck: 'Hoje, 05:56',
-          hashVerificacao: 'SHA256:nt51b92a'
-        },
-        diasRestantes: 40,
-        dataLimite: '2027-01-23',
-        cronograma: [
-          { etapa: 'Envio de Propostas no Portal Natura Campus', data: '23/01/2027' },
-          { etapa: 'Co-criação de Plano de Trabalho P&D', data: '03/03/2027' }
-        ],
-        tetoProjeto: 1200000,
-        minimoProjeto: 200000,
-        recursoGlobal: 36000000,
-        exigeContrapartidaFinanceira: false,
-        resumoContrapartida: 'Isento (Fomento direto Natura P&D)',
-        detalhesContrapartida:
-          'Financiamento integral pela diretoria de Ciência, Tecnologia e Inovação da Natura, incluindo mentoria científica e acesso aos laboratórios de Cajamar e Benevides.',
-        parceriaIct: 'Desejável (ICTs amazônicas e nacionais ou startups de base científica)',
-        trl: 'TRL 2 a 6',
-        portes: ['MEI', 'ME', 'EPP', 'ICT / Pesquisador'],
-        temas: ['Bioinovação', 'Amazônia', 'Biomateriais', 'Ativos Naturais', 'Cadeias Regenerativas'],
-        resumoObjetivo:
-          'Desenvolver pesquisas colaborativas em bioativos amazônicos, biopolímeros regenerativos, processos de extração limpa e valoração de cadeias da sociobiodiversidade.',
-        despesasFinanciaveis: [
-          'Custeio de pesquisa, reagentes, análises fitoquímicas e escalonamento piloto',
-          'Equipe de pesquisadores e parcerias com cooperativas extrativistas'
-        ],
-        pontosAtencao: [
-          'Prioridade para projetos com impacto socioambiental mensurável na Pan-Amazônia e repartição justa de benefícios.'
-        ],
-        linkPortal: 'https://naturacampus.com.br/',
-        linkPdf: 'https://naturacampus.com.br/docs/chamada-natura-campus-bioinovacao-amazonia-2026.pdf',
-        nomeArquivoPdf: 'Edital_Natura_Campus_Amazonia_2026.pdf'
-      },
 
       // 5. ITAÚ UNIBANCO — FUNDAÇÃO ITAÚ & CUBO P&D TECH
-      {
-        id: 'itau-cubo-pd-2026',
-        titulo: 'Itaú Unibanco — Fundação Itaú & Cubo P&D Tech (IA Responsável, Cibersegurança e Inclusão Financeira)',
-        orgao: 'Itaú Unibanco & Cubo P&D',
-        connectorId: 'itau',
-        uf: 'Nacional',
-        esfera: 'Privado - Empresas & Institutos de P&D',
-        modalidade: 'Pesquisa Aplicada Corporativa',
-        status: 'Aberto',
-        duploCheck: {
-          aprovado: true,
-          abaOficialUrl: 'https://cubo.itau/',
-          abaNome: 'Pesquisa Aplicada & Tech > Editais Abertos',
-          check1AbaAbertos: 'Confirmado na aba "Editais Abertos" Cubo / Fundação Itaú',
-          check2VigenciaPdf: 'Vigência validada no regulamento (submissão até 26/01/2027)',
-          dataCheck: 'Hoje, 05:58',
-          hashVerificacao: 'SHA256:it64d18e'
-        },
-        diasRestantes: 43,
-        dataLimite: '2027-01-26',
-        cronograma: [
-          { etapa: 'Submissão de Propostas de Pesquisa', data: '26/01/2027' },
-          { etapa: 'Banca Técnica Itaú Tech & Academia', data: '05/03/2027' }
-        ],
-        tetoProjeto: 900000,
-        minimoProjeto: 150000,
-        recursoGlobal: 27000000,
-        exigeContrapartidaFinanceira: false,
-        resumoContrapartida: 'Isento (100% não-reembolsável)',
-        detalhesContrapartida:
-          'Aporte não-reembolsável de até R$ 900 mil por projeto sem diluição societária (equity-free), com apoio de especialistas em dados e segurança do Itaú.',
-        parceriaIct: 'Opcional (Startups, grupos universitários de IA e laboratórios de segurança)',
-        trl: 'TRL 3 a 6',
-        portes: ['MEI', 'ME', 'EPP', 'ICT / Pesquisador'],
-        temas: ['IA Responsável', 'Cibersegurança', 'Inclusão Financeira', 'Fintech', 'Privacidade'],
-        resumoObjetivo:
-          'Fomentar pesquisas aplicadas em explicabilidade e auditoria de modelos de IA, criptografia pós-quântica, prevenção a fraudes digitais e inclusão financeira.',
-        despesasFinanciaveis: [
-          'Cientistas de dados, pesquisadores em criptografia e engenheiros de ML',
-          'Infraestrutura computacional em nuvem, datasets sintéticos e auditorias técnicas'
-        ],
-        pontosAtencao: [
-          'Modelos desenvolvidos devem atender às diretrizes de ética, transparência e governança de dados.'
-        ],
-        linkPortal: 'https://cubo.itau/',
-        linkPdf: 'https://cubo.network/assets/pdfs/chamada-itau-cubo-pd-ia-ciberseguranca-2026.pdf',
-        nomeArquivoPdf: 'Edital_Itau_Cubo_PD_Tech_2026.pdf'
-      },
 
       // 6. NEOENERGIA / IBERDROLA — PROGRAMA P&D ANEEL
-      {
-        id: 'neoenergia-aneel-2026',
-        titulo: 'Neoenergia / Iberdrola — Programa P&D ANEEL (Redes Inteligentes, Armazenamento & Hidrogênio Verde)',
-        orgao: 'Neoenergia / Iberdrola (P&D ANEEL)',
-        connectorId: 'neoenergia',
-        uf: 'Nacional',
-        esfera: 'Privado - Empresas & Institutos de P&D',
-        modalidade: 'P&D Regulado (ANP / ANEEL)',
-        status: 'Aberto',
-        duploCheck: {
-          aprovado: true,
-          abaOficialUrl: 'https://www.neoenergia.com/pesquisa-desenvolvimento-inovacao',
-          abaNome: 'P&D Regulatório ANEEL > Chamadas Abertas',
-          check1AbaAbertos: 'Confirmado na aba "Chamadas Abertas" da Neoenergia',
-          check2VigenciaPdf: 'Vigência validada no Manual P&D ANEEL (até 02/02/2027)',
-          dataCheck: 'Hoje, 06:00',
-          hashVerificacao: 'SHA256:ne89f03b'
-        },
-        diasRestantes: 50,
-        dataLimite: '2027-02-02',
-        cronograma: [
-          { etapa: 'Submissão de Propostas P&D ANEEL', data: '02/02/2027' },
-          { etapa: 'Aprovação Regulatória & Início', data: '18/03/2027' }
-        ],
-        tetoProjeto: 4000000,
-        minimoProjeto: 500000,
-        recursoGlobal: 95000000,
-        exigeContrapartidaFinanceira: false,
-        resumoContrapartida: 'Isento (100% Recurso P&D ANEEL)',
-        detalhesContrapartida:
-          'Financiamento integral com recursos obrigatórios do Programa de P&D regulado pela ANEEL, sem desembolso financeiro da ICT ou startup parceira.',
-        parceriaIct: 'Obrigatória (Exige ICT credenciada ou consórcio ICT + Startup)',
-        trl: 'TRL 3 a 7',
-        portes: ['ME', 'EPP', 'Média Empresa', 'ICT / Pesquisador'],
-        temas: ['Redes Inteligentes', 'Hidrogênio Verde', 'Armazenamento de Energia', 'Transição Energética'],
-        resumoObjetivo:
-          'Desenvolver soluções tecnológicas de smart grids, baterias de longa duração, eletrólise verde e automação da distribuição elétrica sob regulação da ANEEL.',
-        despesasFinanciaveis: [
-          'Recursos humanos (pesquisadores, doutores, engenheiros elétricos)',
-          'Materiais, protótipos de campo, equipamentos laboratoriais e testes em subestações'
-        ],
-        pontosAtencao: [
-          'Execução deve seguir estritamente o Manual do Programa de P&D da ANEEL (PROP&D).'
-        ],
-        linkPortal: 'https://www.neoenergia.com/pesquisa-desenvolvimento-inovacao',
-        linkPdf: 'https://www.neoenergia.com/documents/chamada-publica-pd-aneel-neoenergia-2026.pdf',
-        nomeArquivoPdf: 'Edital_Neoenergia_PD_ANEEL_2026.pdf'
-      },
 
       // 7. BASF AGROSTART & P&D AGRICULTURA DIGITAL
-      {
-        id: 'basf-agrostart-2026',
-        titulo: 'BASF AgroStart & P&D Agricultura Digital — Bioinsumos, Sensores Agrícolas e Rastreabilidade de Carbono',
-        orgao: 'BASF AgroStart & P&D',
-        connectorId: 'basf',
-        uf: 'Nacional',
-        esfera: 'Privado - Empresas & Institutos de P&D',
-        modalidade: 'Inovação Aberta / Sandbox',
-        status: 'Aberto',
-        duploCheck: {
-          aprovado: true,
-          abaOficialUrl: 'https://agriculture.basf.com/global/en/innovations-for-agriculture/agrostart',
-          abaNome: 'AgroStart Desafios > Editais Abertos',
-          check1AbaAbertos: 'Confirmado na aba "Editais Abertos" do BASF AgroStart',
-          check2VigenciaPdf: 'Vigência validada no regulamento (submissão até 06/02/2027)',
-          dataCheck: 'Hoje, 06:02',
-          hashVerificacao: 'SHA256:bf45c77d'
-        },
-        diasRestantes: 54,
-        dataLimite: '2027-02-06',
-        cronograma: [
-          { etapa: 'Inscrição & Envio Técnico AgroStart', data: '06/02/2027' },
-          { etapa: 'Implantação de PoC Remunerada em Fazenda Experimental', data: '22/03/2027' }
-        ],
-        tetoProjeto: 750000,
-        minimoProjeto: 100000,
-        recursoGlobal: 22000000,
-        exigeContrapartidaFinanceira: false,
-        resumoContrapartida: 'Isento (Fomento + PoC Remunerada)',
-        detalhesContrapartida:
-          'Aporte de até R$ 750 mil para P&D conjunto e Prova de Conceito (PoC) remunerada nas estações experimentais da BASF no Brasil.',
-        parceriaIct: 'Opcional (Focado em agtechs, startups e grupos de pesquisa agronômica)',
-        trl: 'TRL 4 a 7',
-        portes: ['MEI', 'ME', 'EPP', 'Média Empresa', 'ICT / Pesquisador'],
-        temas: ['Bioinsumos', 'Sensores Agrícolas', 'Rastreabilidade de Carbono', 'AgroTech'],
-        resumoObjetivo:
-          'Acelerar a validação agronômica e tecnológica de bioinsumos de nova geração, sensores IoT de solo/clima e plataformas MRV para créditos de carbono agrícola.',
-        despesasFinanciaveis: [
-          'Ensaios de campo em estações experimentais, insumos biológicos e hardware IoT',
-          'Desenvolvimento de algoritmos agronômicos e integração via API'
-        ],
-        pontosAtencao: [
-          'Soluções devem possuir MVP funcional pronto para validação em safra ou bancada experimental.'
-        ],
-        linkPortal: 'https://agriculture.basf.com/global/en/innovations-for-agriculture/agrostart',
-        linkPdf: 'https://agrostart.basf.com/pdfs/regulamento-agrostart-pd-bioinsumos-2026.pdf',
-        nomeArquivoPdf: 'Edital_BASF_AgroStart_PD_2026.pdf'
-      },
 
       // 8. GERDAU NEXT & OPEN INNOVATION METALURGIA VERDE
-      {
-        id: 'gerdau-next-metalurgia-2026',
-        titulo: 'Gerdau Next & Open Innovation Metalurgia Verde — Descarbonização Siderúrgica, Reciclagem e Automação',
-        orgao: 'Gerdau Next & Open Innovation',
-        connectorId: 'gerdau',
-        uf: 'Nacional',
-        esfera: 'Privado - Empresas & Institutos de P&D',
-        modalidade: 'Pesquisa Aplicada Corporativa',
-        status: 'Aberto',
-        duploCheck: {
-          aprovado: true,
-          abaOficialUrl: 'https://www2.gerdau.com.br/',
-          abaNome: 'Desafios P&D Industrial > Editais Abertos',
-          check1AbaAbertos: 'Confirmado na aba "Editais Abertos" da Gerdau Next',
-          check2VigenciaPdf: 'Vigência validada no edital (submissão até 10/02/2027)',
-          dataCheck: 'Hoje, 06:04',
-          hashVerificacao: 'SHA256:gd19e63a'
-        },
-        diasRestantes: 58,
-        dataLimite: '2027-02-10',
-        cronograma: [
-          { etapa: 'Submissão de Propostas Técnicas', data: '10/02/2027' },
-          { etapa: 'Comitê Industrial & Piloto em Usina', data: '25/03/2027' }
-        ],
-        tetoProjeto: 1800000,
-        minimoProjeto: 250000,
-        recursoGlobal: 54000000,
-        exigeContrapartidaFinanceira: false,
-        resumoContrapartida: 'Isento (Co-desenvolvimento Gerdau)',
-        detalhesContrapartida:
-          'Financiamento direto de P&D e pilotos industriais nas usinas da Gerdau, sem exigência de contrapartida financeira das startups ou ICTs.',
-        parceriaIct: 'Desejável (Startups industriais, engenharias e ICTs de materiais)',
-        trl: 'TRL 4 a 7',
-        portes: ['ME', 'EPP', 'Média Empresa', 'ICT / Pesquisador'],
-        temas: ['Metalurgia Verde', 'Descarbonização', 'Reciclagem Avançada', 'Automação Industrial', 'Indústria 4.0'],
-        resumoObjetivo:
-          'Fomentar projetos de P&D voltados à redução de emissões na siderurgia, valorização de coprodutos/escórias, triagem inteligente de sucata e visão computacional industrial.',
-        despesasFinanciaveis: [
-          'Engenharia de processos, sensores industriais, robótica e visão computacional',
-          'Testes em planta industrial, caracterização metalúrgica e prototipagem'
-        ],
-        pontosAtencao: [
-          'Adequação rigorosa às normas de segurança industrial (NR-12/NR-22) para testes em planta.'
-        ],
-        linkPortal: 'https://www2.gerdau.com.br/',
-        linkPdf: 'https://gerdaunext.com/docs/edital-gerdau-next-metalurgia-verde-2026.pdf',
-        nomeArquivoPdf: 'Edital_Gerdau_Next_Metalurgia_Verde_2026.pdf'
-      },
 
       // EDITAIS PÚBLICOS & SISTEMA S EXISTENTES (FEDERAIS, FAPS, SECRETARIAS ESTADUAIS)
-      {
-        id: 'sict-rs-inova-2026',
-        titulo: 'Programa Inova RS — Editais de Subvenção para Ecossistemas Regionais e Desafios Tecnológicos',
-        orgao: 'SICT-RS',
-        connectorId: 'sict-rs',
-        uf: 'RS',
-        esfera: 'Estadual - Secretarias de Desenvolvimento',
-        modalidade: 'Subvenção Econômica',
-        status: 'Aberto',
-        duploCheck: {
-          aprovado: true,
-          abaOficialUrl: 'https://sict.rs.gov.br/editais-abertos',
-          abaNome: 'Editais e Chamadas > Editais Abertos',
-          check1AbaAbertos: 'Confirmado na aba "Editais Abertos" da SICT-RS',
-          check2VigenciaPdf: 'Vigência validada no PDF oficial (submissão até 28/12/2026)',
-          dataCheck: 'Hoje, 06:28',
-          hashVerificacao: 'SHA256:94b1e72c'
-        },
-        diasRestantes: 14,
-        dataLimite: '2026-12-28',
-        cronograma: [
-          { etapa: 'Abertura das Inscrições (Portal SICT-RS)', data: '10/11/2026' },
-          { etapa: 'Data Limite de Submissão', data: '28/12/2026' },
-          { etapa: 'Divulgação dos Projetos Aprovados', data: '15/02/2027' }
-        ],
-        tetoProjeto: 600000,
-        minimoProjeto: 150000,
-        recursoGlobal: 36000000,
-        exigeContrapartidaFinanceira: true,
-        resumoContrapartida: '5% (MPE) a 15% (Média/Grande)',
-        detalhesContrapartida:
-          'Contrapartida financeira de 5% para MEI/ME/EPP e 15% para Médias e Grandes empresas.',
-        parceriaIct: 'Desejável (articulação com Ecossistemas Regionais de Inovação)',
-        trl: 'TRL 3 a 6',
-        portes: ['MEI', 'ME', 'EPP', 'Média Empresa', 'ICT / Pesquisador'],
-        temas: ['AgroTech', 'Saúde Digital', 'Indústria 4.0', 'Transição Energética'],
-        resumoObjetivo:
-          'Fomentar soluções tecnológicas desenvolvidas por empresas gaúchas alinhadas às prioridades estratégicas dos 8 Ecossistemas Regionais de Inovação do Rio Grande do Sul.',
-        despesasFinanciaveis: [
-          'Material de consumo, componentes eletrônicos e insumos para protótipos',
-          'Serviços de terceiros PJ especializados em P&D e validação de campo'
-        ],
-        pontosAtencao: [
-          'Empresa deve comprovar domicílio fiscal e operação no Estado do Rio Grande do Sul.'
-        ],
-        linkPortal: 'https://sict.rs.gov.br/editais-abertos',
-        linkPdf: 'https://sict.rs.gov.br/upload/arquivos/202611/edital-inova-rs-subvencao-2026-2027.pdf',
-        nomeArquivoPdf: 'Edital_SICT_RS_InovaRS_2026.pdf'
-      },
 
+      // EDITAIS COMPLEMENTARES ESTADUAIS (FAPs & SECRETARIAS),
+
+      // Petrobras, Embrapii, CAPES, BNDES, SENAI, empresas e SECTI-PE — conferidos em 15/12/2026
       {
-        id: 'sebrae-catalisa-2026',
-        titulo: 'Edital Sebrae Catalisa ICT — Aceleração de Deep Techs e Spin-offs Acadêmicas',
-        orgao: 'Sebrae / SENAI',
-        connectorId: 'sebrae',
-        uf: 'Nacional',
-        esfera: 'Sistema S & Parceiros',
-        modalidade: 'Inovação Aberta / Sandbox',
-        status: 'Aberto',
+        id: "petrobras-aquisicao-17dez",
+        titulo: "Petrobras — Aquisição de Soluções: 4 desafios com prazo em 17/12",
+        orgao: "Petrobras Conexões para Inovação",
+        connectorId: "petrobras",
+        uf: "Nacional",
+        esfera: "Privado - Empresas & Institutos de P&D",
+        modalidade: "Inovação Aberta / Sandbox",
+        status: "Aberto",
+        conferidoEm: "15/12/2026",
         duploCheck: {
           aprovado: true,
-          abaOficialUrl: 'https://www.portaldaindustria.com.br/canais/plataforma-inovacao-para-industria/',
-          abaNome: 'Edital de Inovação > Editais Abertos',
-          check1AbaAbertos: 'Confirmado na aba "Editais Abertos"',
-          check2VigenciaPdf: 'Vigência validada no regulamento (até 02/01/2027)',
-          dataCheck: 'Hoje, 07:05',
-          hashVerificacao: 'SHA256:61d8e02f'
+          abaOficialUrl: "https://conexoes-inovacao.petrobras.com.br/conexoesinovacao/s/?language=pt_BR",
+          abaNome: "Desafios",
+          check1AbaAbertos: "Consta como aberta no site da Petrobras Conexões para Inovação",
+          check2VigenciaPdf: "Submissão até 17/12/2026",
+          dataCheck: "15/12/2026",
+          hashVerificacao: "Conferido na fonte"
         },
-        diasRestantes: 19,
-        dataLimite: '2027-01-02',
+        diasRestantes: diasAte('2026-12-17'),
+        dataLimite: "2026-12-17",
         cronograma: [
-          { etapa: 'Submissão do Plano de Negócios e P&D', data: '02/01/2027' },
-          { etapa: 'Banca de Pitch Técnico', data: '05/02/2027' }
+          {
+            etapa: "Data limite das propostas",
+            data: "17/12/2026"
+          }
         ],
-        tetoProjeto: 250000,
-        minimoProjeto: 80000,
-        recursoGlobal: 32000000,
+        tetoProjeto: 0,
+        minimoProjeto: 0,
+        recursoGlobal: 0,
         exigeContrapartidaFinanceira: false,
-        resumoContrapartida: 'Isento (10% econômica)',
-        detalhesContrapartida:
-          'Sem desembolso financeiro; exige apenas contrapartida econômica de 10% em horas técnicas.',
-        parceriaIct: 'Desejável (sócio pesquisador ou licença de ICT)',
-        trl: 'TRL 2 a 5',
-        portes: ['MEI', 'ME', 'EPP', 'ICT / Pesquisador'],
-        temas: ['Deep Tech', 'Spin-off', 'Saúde', 'Agronegócio', 'Novos Materiais'],
-        resumoObjetivo:
-          'Apoiar startups de base científica e tecnológica originadas de pesquisas acadêmicas a transformarem provas de conceito em MVPs.',
+        resumoContrapartida: "Não informada",
+        detalhesContrapartida: "Conferir o edital de cada desafio.",
+        parceriaIct: "Opcional",
+        trl: "Não informado",
+        portes: [
+          "ME",
+          "EPP",
+          "Média Empresa",
+          "Grande Empresa"
+        ],
+        temas: [
+          "Óleo e Gás",
+          "Offshore",
+          "Manufatura Aditiva",
+          "Segurança Operacional"
+        ],
+        resumoObjetivo: "Contratos para testar soluções inovadoras (CPSI): estabilização de cargas suspensas, manufatura aditiva metálica, remoção de bend stiffener e proteção anticorrosiva.",
         despesasFinanciaveis: [
-          'Bolsas de fomento tecnológico para sócios pesquisadores',
-          'Serviços especializados de engenharia, design e patentes'
+          "Teste da solução em ambiente real, conforme o edital"
         ],
         pontosAtencao: [
-          'Faturamento anual limitado a R$ 4,8 milhões.'
+          "Cada desafio tem edital próprio, publicado no Petronect.",
+          "Aberto a empresas e startups de todos os portes, sozinhas ou em consórcio."
         ],
-        linkPortal: 'https://www.portaldaindustria.com.br/canais/plataforma-inovacao-para-industria/',
-        linkPdf: 'https://www.sebrae.com.br/Sebrae/Portal%20Sebrae/Anexos/edital-catalisa-ict-2026.pdf',
-        nomeArquivoPdf: 'Edital_Sebrae_Catalisa_ICT_2026.pdf'
+        linkPortal: "https://conexoes-inovacao.petrobras.com.br/conexoesinovacao/s/aquisicao-de-solucoes?language=pt_BR",
+        linkPdf: "https://conexoes-inovacao.petrobras.com.br/conexoesinovacao/s/aquisicao-de-solucoes?language=pt_BR",
+        nomeArquivoPdf: "Ficha_petrobras_aquisicao_17dez.pdf"
       },
       {
-        id: 'sde-sp-tech-2026',
-        titulo: 'Chamada Pública SP Tech & Distritos de Inovação — Subvenção à P&D Empresarial',
-        orgao: 'SDE-SP',
-        connectorId: 'sde-sp',
-        uf: 'SP',
-        esfera: 'Estadual - Secretarias de Desenvolvimento',
-        modalidade: 'Subvenção Econômica',
-        status: 'Aberto',
+        id: "petrobras-ibc-fibc",
+        titulo: "Petrobras — Aquisição de Soluções: Prevenção de Quedas de IBC e FIBC",
+        orgao: "Petrobras Conexões para Inovação",
+        connectorId: "petrobras",
+        uf: "Nacional",
+        esfera: "Privado - Empresas & Institutos de P&D",
+        modalidade: "Inovação Aberta / Sandbox",
+        status: "Aberto",
+        conferidoEm: "15/12/2026",
         duploCheck: {
           aprovado: true,
-          abaOficialUrl: 'https://www.desenvolvimentoeconomico.sp.gov.br/DesenvolvimentoEconomico/transparencia/editais_e_deliberacoes',
-          abaNome: 'Inovação e Tecnologia > Editais Abertos',
-          check1AbaAbertos: 'Confirmado na aba "Editais Abertos" da SDE-SP',
-          check2VigenciaPdf: 'Vigência validada no PDF (submissão até 04/01/2027)',
-          dataCheck: 'Hoje, 06:30',
-          hashVerificacao: 'SHA256:81d0a44e'
+          abaOficialUrl: "https://conexoes-inovacao.petrobras.com.br/conexoesinovacao/s/?language=pt_BR",
+          abaNome: "Desafios",
+          check1AbaAbertos: "Consta como aberta no site da Petrobras Conexões para Inovação",
+          check2VigenciaPdf: "Submissão até 23/12/2026",
+          dataCheck: "15/12/2026",
+          hashVerificacao: "Conferido na fonte"
         },
-        diasRestantes: 21,
-        dataLimite: '2027-01-04',
+        diasRestantes: diasAte('2026-12-23'),
+        dataLimite: "2026-12-23",
         cronograma: [
-          { etapa: 'Protocolo Eletrônico SDE-SP', data: '04/01/2027' },
-          { etapa: 'Avaliação Técnica e Financeira', data: '19/02/2027' }
+          {
+            etapa: "Data limite das propostas",
+            data: "23/12/2026"
+          }
         ],
-        tetoProjeto: 1200000,
-        minimoProjeto: 300000,
-        recursoGlobal: 75000000,
-        exigeContrapartidaFinanceira: true,
-        resumoContrapartida: '10% (MPE) a 20% (Média/Grande)',
-        detalhesContrapartida:
-          'Coinvestimento direto da Secretaria de Desenvolvimento Econômico de SP.',
-        parceriaIct: 'Desejável (conexão com Parques Tecnológicos do Sistema Paulista)',
-        trl: 'TRL 4 a 7',
-        portes: ['ME', 'EPP', 'Média Empresa', 'Grande Empresa'],
-        temas: ['Semicondutores', 'Inteligência Artificial', 'Bioenergia', 'Manufatura Avançada'],
-        resumoObjetivo:
-          'Impulsionar projetos estruturantes de P&D em empresas sediadas nos Distritos e Parques Tecnológicos do Estado de São Paulo.',
-        despesasFinanciaveis: [
-          'Engenharia e desenvolvimento de hardware, chips e sistemas embarcados',
-          'Ensaios de certificação e infraestrutura laboratorial'
-        ],
-        pontosAtencao: [
-          'Empresa deve possuir operação ou unidade de P&D vinculada a parque/polo credenciado em SP.'
-        ],
-        linkPortal: 'https://www.desenvolvimentoeconomico.sp.gov.br/DesenvolvimentoEconomico/transparencia/editais_e_deliberacoes',
-        linkPdf: 'https://www.desenvolvimentoeconomico.sp.gov.br/wp-content/uploads/2026/11/edital-sp-tech-distritos-inovacao-2026.pdf',
-        nomeArquivoPdf: 'Edital_SDE_SP_Tech_Distritos_2026.pdf'
-      },
-
-      {
-        id: 'capes-maidai-2026',
-        titulo: 'Edital CAPES Nº 18/2026 — Programa MAI/DAI (Mestrado e Doutorado para Inovação)',
-        orgao: 'CAPES',
-        connectorId: 'capes',
-        uf: 'Nacional',
-        esfera: 'Federal',
-        modalidade: 'Bolsas RHAE / MAI-DAI',
-        status: 'Aberto',
-        duploCheck: {
-          aprovado: true,
-          abaOficialUrl: 'https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes',
-          abaNome: 'Editais e Chamadas > Editais Abertos',
-          check1AbaAbertos: 'Confirmado na aba "Editais Abertos" da CAPES',
-          check2VigenciaPdf: 'Vigência validada no PDF (submissão até 10/01/2027)',
-          dataCheck: 'Hoje, 06:15',
-          hashVerificacao: 'SHA256:4a17b89d'
-        },
-        diasRestantes: 27,
-        dataLimite: '2027-01-10',
-        cronograma: [
-          { etapa: 'Protocolo no SICAPES pela IES', data: '10/01/2027' },
-          { etapa: 'Início das Bolsas', data: '01/03/2027' }
-        ],
-        tetoProjeto: 680000,
-        minimoProjeto: 140000,
-        recursoGlobal: 75000000,
-        exigeContrapartidaFinanceira: true,
-        resumoContrapartida: 'Co-financiamento Empresa',
-        detalhesContrapartida:
-          'CAPES financia as bolsas de mestrado/doutorado; empresa parceira aporta custeio laboratorial.',
-        parceriaIct: 'Obrigatória (Submissão via PPG/IES)',
-        trl: 'TRL 2 a 5',
-        portes: ['ME', 'EPP', 'Média Empresa', 'Grande Empresa', 'ICT / Pesquisador'],
-        temas: ['P&D Cooperativo', 'Mestrado/Doutorado', 'Biotecnologia', 'Energia'],
-        resumoObjetivo:
-          'Fortalecer a pesquisa aplicada por meio de dissertações de mestrado e teses de doutorado orientadas a desafios tecnológicos empresariais.',
-        despesasFinanciaveis: [
-          'Bolsas MAI e DAI pagas pela CAPES',
-          'Taxa de bancada e custeio laboratorial'
-        ],
-        pontosAtencao: [
-          'Submissão realizada pela Instituição de Ensino Superior com Acordo de Cooperação assinado.'
-        ],
-        linkPortal: 'https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes',
-        linkPdf: 'https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital-capes-18-2026-mai-dai.pdf',
-        nomeArquivoPdf: 'Edital_CAPES_18_2026_MAI_DAI.pdf'
-      },
-
-      {
-        id: 'embrapii-bio-2026',
-        titulo: 'Chamada Contínua Embrapii — Bioeconomia, Materiais Avançados e Conectividade',
-        orgao: 'Embrapii',
-        connectorId: 'embrapii',
-        uf: 'Nacional',
-        esfera: 'Federal',
-        modalidade: 'Inovação Aberta / Sandbox',
-        status: 'Aberto',
-        duploCheck: {
-          aprovado: true,
-          abaOficialUrl: 'https://embrapii.org.br/transparencia/#chamadas',
-          abaNome: 'Chamadas Públicas > Abertas',
-          check1AbaAbertos: 'Confirmado na aba "Chamadas Abertas" da Embrapii',
-          check2VigenciaPdf: 'Vigência validada no regulamento (Janela 1 até 14/02/2027)',
-          dataCheck: 'Hoje, 06:20',
-          hashVerificacao: 'SHA256:1a94d66c'
-        },
-        diasRestantes: 62,
-        dataLimite: '2027-02-14',
-        cronograma: [
-          { etapa: 'Fechamento Janela 1 de Contratação', data: '14/02/2027' },
-          { etapa: 'Assinatura do Plano de Trabalho', data: '28/02/2027' }
-        ],
-        tetoProjeto: 1800000,
-        minimoProjeto: 150000,
-        recursoGlobal: 110000000,
-        exigeContrapartidaFinanceira: true,
-        resumoContrapartida: 'Mín. 33% (10% c/ bônus Sebrae)',
-        detalhesContrapartida:
-          'Embrapii aporta até 50% não reembolsável (chegando a 70% para startups/MPEs via bônus Sebrae).',
-        parceriaIct: 'Obrigatória (Unidade Credenciada Embrapii)',
-        trl: 'TRL 3 a 7',
-        portes: ['MEI', 'ME', 'EPP', 'Média Empresa', 'Grande Empresa'],
-        temas: ['Bioeconomia', 'Materiais Avançados', 'Conectividade', 'Indústria 4.0'],
-        resumoObjetivo:
-          'Execução ágil de projetos de P&D&I em parceria direta entre empresas industriais e Unidades Credenciadas Embrapii.',
-        despesasFinanciaveis: [
-          'Horas técnicas de pesquisadores da Unidade Embrapii',
-          'Uso de laboratórios, plantas piloto e insumos laboratoriais'
-        ],
-        pontosAtencao: [
-          'Recursos são geridos diretamente pela Unidade Embrapii executora.'
-        ],
-        linkPortal: 'https://embrapii.org.br/transparencia/#chamadas',
-        linkPdf: 'https://embrapii.org.br/wp-content/uploads/2026/11/chamada-continua-embrapii-bioeconomia-materiais-2026.pdf',
-        nomeArquivoPdf: 'Chamada_Embrapii_Bioeconomia_Materiais_2026.pdf'
-      },
-      {
-        id: 'bndes-mais-inovacao-2026',
-        titulo: 'BNDES Mais Inovação — Linha Subvenção + Crédito com Taxa TR + 1,5% a.a.',
-        orgao: 'BNDES',
-        connectorId: 'bndes',
-        uf: 'Nacional',
-        esfera: 'Federal',
-        modalidade: 'Crédito Subvencionado',
-        status: 'Aberto',
-        duploCheck: {
-          aprovado: true,
-          abaOficialUrl: 'https://www.bndes.gov.br/bndes-mais-inovacao/',
-          abaNome: 'Inovação > Chamadas Vigentes',
-          check1AbaAbertos: 'Confirmado na aba "Chamadas Vigentes" do BNDES',
-          check2VigenciaPdf: 'Vigência validada nas condições operacionais 2026/2027',
-          dataCheck: 'Hoje, 06:25',
-          hashVerificacao: 'SHA256:90c5b32e'
-        },
-        diasRestantes: 90,
-        dataLimite: '2027-03-14',
-        cronograma: [
-          { etapa: 'Protocolo de Consulta Prévia', data: '14/03/2027' },
-          { etapa: 'Análise de Crédito e Mérito', data: '30/04/2027' }
-        ],
-        tetoProjeto: 10000000,
-        minimoProjeto: 1000000,
-        recursoGlobal: 250000000,
-        exigeContrapartidaFinanceira: true,
-        resumoContrapartida: '10% a 20% do projeto',
-        detalhesContrapartida:
-          'Financiamento de até 90% dos itens financiáveis com carência de até 24 meses.',
-        parceriaIct: 'Desejável',
-        trl: 'TRL 6 a 9',
-        portes: ['Média Empresa', 'Grande Empresa'],
-        temas: ['Nova Indústria Brasil', 'Escalonamento Industrial', 'Descarbonização'],
-        resumoObjetivo:
-          'Financiar planos estruturados de investimento em PD&I, digitalização e implantação de primeiras unidades produtivas inovadoras.',
-        despesasFinanciaveis: [
-          'Engenharia e P&D interno, máquinas e sistemas industriais avançados',
-          'Obras civis vinculadas ao centro de P&D e capital de giro associado'
-        ],
-        pontosAtencao: [
-          'Exige garantias reais ou fiança bancária compatíveis com o porte da operação.'
-        ],
-        linkPortal: 'https://www.bndes.gov.br/bndes-mais-inovacao/',
-        linkPdf: 'https://www.bndes.gov.br/wps/wcm/connect/site/bndes-mais-inovacao-condicoes-operacionais-2026.pdf',
-        nomeArquivoPdf: 'Regulamento_BNDES_Mais_Inovacao_2026.pdf'
-      },
-
-      // EDITAIS COMPLEMENTARES ESTADUAIS (FAPs & SECRETARIAS)
-
-      {
-        id: 'sede-mg-inova-2026',
-        titulo: 'Edital SEDE-MG / Simi Nº 04/2026 — Aceleração de Ecossistemas e P&D Empresarial em Minas',
-        orgao: 'SEDE-MG',
-        connectorId: 'sede-mg',
-        uf: 'MG',
-        esfera: 'Estadual - Secretarias de Desenvolvimento',
-        modalidade: 'Subvenção Econômica',
-        status: 'Aberto',
-        duploCheck: {
-          aprovado: true,
-          abaOficialUrl: 'https://desenvolvimento.mg.gov.br/editais',
-          abaNome: 'Programas e Editais > Editais Abertos',
-          check1AbaAbertos: 'Confirmado na aba "Editais Abertos" da SEDE-MG',
-          check2VigenciaPdf: 'Vigência validada no edital (até 25/01/2027)',
-          dataCheck: 'Hoje, 06:32',
-          hashVerificacao: 'SHA256:smg12f04'
-        },
-        diasRestantes: 42,
-        dataLimite: '2027-01-25',
-        cronograma: [
-          { etapa: 'Protocolo Digital SEDE-MG', data: '25/01/2027' },
-          { etapa: 'Homologação', data: '10/03/2027' }
-        ],
-        tetoProjeto: 500000,
-        minimoProjeto: 100000,
-        recursoGlobal: 20000000,
+        tetoProjeto: 0,
+        minimoProjeto: 0,
+        recursoGlobal: 0,
         exigeContrapartidaFinanceira: false,
-        resumoContrapartida: 'Isento (0% financeira)',
-        detalhesContrapartida:
-          'Recurso não-reembolsável estadual para startups e hubs de inovação mineiros.',
-        parceriaIct: 'Opcional',
-        trl: 'TRL 3 a 6',
-        portes: ['MEI', 'ME', 'EPP'],
-        temas: ['Inovação Digital', 'Smart Cities', 'Bioeconomia'],
-        resumoObjetivo:
-          'Fomentar soluções inovadoras aplicadas aos desafios produtivos das regiões de Minas Gerais.',
-        despesasFinanciaveis: ['Prototipagem, serviços tecnológicos e validação de mercado'],
-        pontosAtencao: ['Domicílio fiscal ativo em Minas Gerais.'],
-        linkPortal: 'https://desenvolvimento.mg.gov.br/editais',
-        linkPdf: 'https://www.desenvolvimento.mg.gov.br/wp-content/uploads/2026/11/edital-sede-mg-simi-04-2026.pdf',
-        nomeArquivoPdf: 'Edital_SEDE_MG_04_2026.pdf'
+        resumoContrapartida: "Não informada",
+        detalhesContrapartida: "Conferir o edital no Petronect.",
+        parceriaIct: "Opcional",
+        trl: "Não informado",
+        portes: [
+          "ME",
+          "EPP",
+          "Média Empresa",
+          "Grande Empresa"
+        ],
+        temas: [
+          "Óleo e Gás",
+          "Segurança Operacional",
+          "Logística"
+        ],
+        resumoObjetivo: "Busca dispositivos ou interfaces de içamento que tornem mais seguro o manuseio e a elevação de contentores IBC e FIBC, com contenção secundária.",
+        despesasFinanciaveis: [
+          "Teste da solução em ambiente real, conforme o edital"
+        ],
+        pontosAtencao: [
+          "A proposta é enviada pelo Petronect, não pelo portal de desafios."
+        ],
+        linkPortal: "https://conexoes-inovacao.petrobras.com.br/conexoesinovacao/s/desafio/a6zU40000000MWnIAM/preven%C3%A7%C3%A3o-de-quedas-de-ibc-e-fibc",
+        linkPdf: "https://conexoes-inovacao.petrobras.com.br/conexoesinovacao/s/desafio/a6zU40000000MWnIAM/preven%C3%A7%C3%A3o-de-quedas-de-ibc-e-fibc",
+        nomeArquivoPdf: "Ficha_petrobras_ibc_fibc.pdf"
       },
       {
-        id: 'sedecti-rj-industria-2026',
-        titulo: 'Chamada SEDECTI-RJ Nº 06/2026 — Rio Indústria 4.0 & Transição Energética',
-        orgao: 'SEDECTI-RJ',
-        connectorId: 'sedecti-rj',
-        uf: 'RJ',
-        esfera: 'Estadual - Secretarias de Desenvolvimento',
-        modalidade: 'Subvenção Econômica',
-        status: 'Aberto',
+        id: "petrobras-radar-ciclo4",
+        titulo: "Petrobras Startups — Radar de Soluções, Ciclo 4 de 2026",
+        orgao: "Petrobras Conexões para Inovação",
+        connectorId: "petrobras",
+        uf: "Nacional",
+        esfera: "Privado - Empresas & Institutos de P&D",
+        modalidade: "Inovação Aberta / Sandbox",
+        status: "Aberto",
+        conferidoEm: "15/12/2026",
         duploCheck: {
           aprovado: true,
-          abaOficialUrl: 'https://www.secti.rj.gov.br/oportunidades',
-          abaNome: 'Chamadas Públicas > Editais Abertos',
-          check1AbaAbertos: 'Confirmado na aba "Editais Abertos" da SEDECTI-RJ',
-          check2VigenciaPdf: 'Vigência validada no regulamento (até 28/01/2027)',
-          dataCheck: 'Hoje, 06:34',
-          hashVerificacao: 'SHA256:srj88d31'
+          abaOficialUrl: "https://conexoes-inovacao.petrobras.com.br/conexoesinovacao/s/?language=pt_BR",
+          abaNome: "Desafios",
+          check1AbaAbertos: "Consta como aberta no site da Petrobras Conexões para Inovação",
+          check2VigenciaPdf: "Submissão até 31/12/2026",
+          dataCheck: "15/12/2026",
+          hashVerificacao: "Conferido na fonte"
         },
-        diasRestantes: 45,
-        dataLimite: '2027-01-28',
+        diasRestantes: diasAte('2026-12-31'),
+        dataLimite: "2026-12-31",
         cronograma: [
-          { etapa: 'Submissão Eletrônica SEDECTI-RJ', data: '28/01/2027' },
-          { etapa: 'Resultado Final', data: '12/03/2027' }
+          {
+            etapa: "Data limite do ciclo 4",
+            data: "31/12/2026"
+          }
         ],
-        tetoProjeto: 750000,
-        minimoProjeto: 150000,
-        recursoGlobal: 30000000,
+        tetoProjeto: 0,
+        minimoProjeto: 0,
+        recursoGlobal: 0,
+        exigeContrapartidaFinanceira: false,
+        resumoContrapartida: "Não se aplica",
+        detalhesContrapartida: "É um cadastro de soluções, sem repasse previsto nesta etapa.",
+        parceriaIct: "Opcional",
+        trl: "Não informado",
+        portes: [
+          "ME",
+          "EPP"
+        ],
+        temas: [
+          "Óleo e Gás",
+          "Startups",
+          "Tecnologias Digitais",
+          "Robótica"
+        ],
+        resumoObjetivo: "Cadastro de soluções de startups para conexão com as áreas de PD&I da Petrobras.",
+        despesasFinanciaveis: [
+          "Não há repasse nesta etapa"
+        ],
+        pontosAtencao: [
+          "Só vale para produtos que envolvam pesquisa, desenvolvimento e inovação.",
+          "Antes de enviar, verifique a aderência aos portfólios descritos."
+        ],
+        linkPortal: "https://conexoes-inovacao.petrobras.com.br/conexoesinovacao/s/startups?language=pt_BR",
+        linkPdf: "https://conexoes-inovacao.petrobras.com.br/conexoesinovacao/s/startups?language=pt_BR",
+        nomeArquivoPdf: "Ficha_petrobras_radar_ciclo4.pdf"
+      },
+      {
+        id: "petrobras-cooperacoes-jan",
+        titulo: "Petrobras — Cooperações Tecnológicas: 4 desafios com prazo em janeiro",
+        orgao: "Petrobras Conexões para Inovação",
+        connectorId: "petrobras",
+        uf: "Nacional",
+        esfera: "Privado - Empresas & Institutos de P&D",
+        modalidade: "P&D Regulado (ANP / ANEEL)",
+        status: "Aberto",
+        conferidoEm: "15/12/2026",
+        duploCheck: {
+          aprovado: true,
+          abaOficialUrl: "https://conexoes-inovacao.petrobras.com.br/conexoesinovacao/s/?language=pt_BR",
+          abaNome: "Desafios",
+          check1AbaAbertos: "Consta como aberta no site da Petrobras Conexões para Inovação",
+          check2VigenciaPdf: "Submissão até 11/01/2027",
+          dataCheck: "15/12/2026",
+          hashVerificacao: "Conferido na fonte"
+        },
+        diasRestantes: diasAte('2027-01-11'),
+        dataLimite: "2027-01-11",
+        cronograma: [
+          {
+            etapa: "Geohazards da tectônica salífera",
+            data: "03/01/2027"
+          },
+          {
+            etapa: "Reservatórios em sistemas fluviais",
+            data: "06/01/2027"
+          },
+          {
+            etapa: "Urânio em dolomitas",
+            data: "06/01/2027"
+          },
+          {
+            etapa: "Inspeção de umbilicais de serviço",
+            data: "11/01/2027"
+          }
+        ],
+        tetoProjeto: 0,
+        minimoProjeto: 0,
+        recursoGlobal: 0,
+        exigeContrapartidaFinanceira: false,
+        resumoContrapartida: "Não informada",
+        detalhesContrapartida: "Conferir cada oportunidade.",
+        parceriaIct: "Voltada a parcerias com instituições de ciência e tecnologia",
+        trl: "Não informado",
+        portes: [
+          "ICT / Pesquisador"
+        ],
+        temas: [
+          "Óleo e Gás",
+          "Geologia",
+          "Offshore",
+          "Modelagem"
+        ],
+        resumoObjetivo: "Parcerias de pesquisa em geohazards, reservatórios em sistemas fluviais, mobilidade do urânio em dolomitas e inspeção de umbilicais de serviço.",
+        despesasFinanciaveis: [
+          "Conforme o plano de trabalho de cada oportunidade"
+        ],
+        pontosAtencao: [
+          "Os prazos são diferentes: o primeiro vence em 03/01/2027.",
+          "A proposta é enviada pelo sistema indicado em cada desafio."
+        ],
+        linkPortal: "https://conexoes-inovacao.petrobras.com.br/conexoesinovacao/s/cooperacoes-tecnologicas?language=pt_BR",
+        linkPdf: "https://conexoes-inovacao.petrobras.com.br/conexoesinovacao/s/cooperacoes-tecnologicas?language=pt_BR",
+        nomeArquivoPdf: "Ficha_petrobras_cooperacoes_jan.pdf"
+      },
+      {
+        id: "embrapii-petrobras-circular",
+        titulo: "Embrapii/Petrobras — Projetos de Alto Impacto em Economia Circular",
+        orgao: "Embrapii",
+        connectorId: "embrapii",
+        uf: "Nacional",
+        esfera: "Federal",
+        modalidade: "Inovação Aberta / Sandbox",
+        status: "Aberto",
+        conferidoEm: "15/12/2026",
+        duploCheck: {
+          aprovado: true,
+          abaOficialUrl: "https://embrapii.org.br/transparencia/#chamadas",
+          abaNome: "Transparência > Chamadas Públicas",
+          check1AbaAbertos: "Consta como aberta no site da Embrapii",
+          check2VigenciaPdf: "Submissão até 12/02/2027",
+          dataCheck: "15/12/2026",
+          hashVerificacao: "Conferido na fonte"
+        },
+        diasRestantes: diasAte('2027-02-12'),
+        dataLimite: "2027-02-12",
+        cronograma: [
+          {
+            etapa: "Submissão das pré-propostas",
+            data: "18/11/2026 a 12/02/2027"
+          },
+          {
+            etapa: "Banca de seleção",
+            data: "24/03/2027"
+          },
+          {
+            etapa: "Propostas finais",
+            data: "30/03 a 12/04/2027"
+          }
+        ],
+        tetoProjeto: 0,
+        minimoProjeto: 0,
+        recursoGlobal: 12000000,
+        exigeContrapartidaFinanceira: false,
+        resumoContrapartida: "Petrobras paga ao menos 70%",
+        detalhesContrapartida: "Embrapii aporta até 20% e Petrobras no mínimo 70%. O restante cabe às Unidades Embrapii e às empresas da aliança.",
+        parceriaIct: "Obrigatória: ao menos duas Unidades Embrapii e uma empresa ou startup",
+        trl: "TRL 3 a 7",
+        portes: [
+          "ME",
+          "EPP",
+          "Média Empresa",
+          "Grande Empresa",
+          "ICT / Pesquisador"
+        ],
+        temas: [
+          "Economia Circular",
+          "Óleo e Gás",
+          "Estruturas Submarinas",
+          "Materiais"
+        ],
+        resumoObjetivo: "Projetos de PD&I para reuso e revalorização de linhas flexíveis e acessórios submarinos, executados por alianças entre Unidades Embrapii e empresas.",
+        despesasFinanciaveis: [
+          "Despesas do projeto no modelo de operação da Embrapii"
+        ],
+        pontosAtencao: [
+          "Quem envia a pré-proposta é a Unidade Embrapii: a empresa precisa se associar a uma.",
+          "Não há teto definido por projeto."
+        ],
+        linkPortal: "https://embrapii.org.br/chamadas-publicas/chamada-publica-n02-2026-para-projetos-de-alto-impacto-em-economia-circular/",
+        linkPdf: "https://storage.googleapis.com/uploads-site-embrapii/2026/12/50eb830e-chamada-projetos-de-alto-impacto-em-economia-circular-petrobras_versao-1.1_09.12.26.pdf",
+        nomeArquivoPdf: "Ficha_embrapii_petrobras_circular.pdf"
+      },
+      {
+        id: "embrapii-cc-ia",
+        titulo: "Embrapii — Centro de Competência em Inteligência Artificial para Produtividade Industrial",
+        orgao: "Embrapii",
+        connectorId: "embrapii",
+        uf: "Nacional",
+        esfera: "Federal",
+        modalidade: "Auxílio à Pesquisa",
+        status: "Aberto",
+        conferidoEm: "15/12/2026",
+        duploCheck: {
+          aprovado: true,
+          abaOficialUrl: "https://embrapii.org.br/transparencia/#chamadas",
+          abaNome: "Transparência > Chamadas Públicas",
+          check1AbaAbertos: "Consta como aberta no site da Embrapii",
+          check2VigenciaPdf: "Submissão até 19/02/2027",
+          dataCheck: "15/12/2026",
+          hashVerificacao: "Conferido na fonte"
+        },
+        diasRestantes: diasAte('2027-02-19'),
+        dataLimite: "2027-02-19",
+        cronograma: [
+          {
+            etapa: "Etapa 1",
+            data: "19/02/2027"
+          },
+          {
+            etapa: "Etapa 2",
+            data: "14/05/2027"
+          },
+          {
+            etapa: "Resultado final",
+            data: "27/08/2027"
+          }
+        ],
+        tetoProjeto: 60000000,
+        minimoProjeto: 0,
+        recursoGlobal: 60000000,
         exigeContrapartidaFinanceira: true,
-        resumoContrapartida: '5% (MPE) a 10% (Média)',
-        detalhesContrapartida: 'Coinvestimento estadual para modernização e P&D industrial no RJ.',
-        parceriaIct: 'Desejável',
-        trl: 'TRL 4 a 7',
-        portes: ['ME', 'EPP', 'Média Empresa'],
-        temas: ['Indústria 4.0', 'Óleo & Gás', 'Transição Energética', 'Automação'],
-        resumoObjetivo:
-          'Apoiar projetos de P&D voltados à cadeia energética, naval e industrial do Estado do Rio de Janeiro.',
-        despesasFinanciaveis: ['Sensores, automação, protótipos e serviços de engenharia'],
-        pontosAtencao: ['Operação industrial ou base de P&D no Estado do RJ.'],
-        linkPortal: 'https://www.secti.rj.gov.br/oportunidades',
-        linkPdf: 'https://www.rj.gov.br/sedecti/sites/default/files/chamada-sedecti-rj-06-2026-industria40.pdf',
-        nomeArquivoPdf: 'Chamada_SEDECTI_RJ_06_2026.pdf'
+        resumoContrapartida: "Setor privado: mínimo de 10%",
+        detalhesContrapartida: "A associação tecnológica exige aporte privado de ao menos 10% do valor da Embrapii/MCTI.",
+        parceriaIct: "Proponente deve ser grupo de pesquisa de ICT brasileira",
+        trl: "Não informado",
+        portes: [
+          "ICT / Pesquisador"
+        ],
+        temas: [
+          "Inteligência Artificial",
+          "Indústria 4.0",
+          "Produtividade Industrial"
+        ],
+        resumoObjetivo: "Credencia um Centro de Competência em IA para a indústria, com até R$ 60 milhões até novembro de 2030.",
+        despesasFinanciaveis: [
+          "Pesquisa e desenvolvimento: mínimo de 30%",
+          "Formação de pessoas e apoio a startups: mínimo de 10% cada",
+          "Infraestrutura física: máximo de 40%"
+        ],
+        pontosAtencao: [
+          "Só um centro será selecionado.",
+          "Exige projetos contratados que somem ao menos R$ 40 milhões entre outubro de 2021 e setembro de 2026.",
+          "Exige cartas de ao menos 5 empresas interessadas."
+        ],
+        linkPortal: "https://embrapii.org.br/chamadas-publicas/chamada-publica-centro-de-competencia-embrapii-no-02-2026/",
+        linkPdf: "https://storage.googleapis.com/uploads-site-embrapii/2026/12/88aee682-chamada-centro-competencia-02_2026-inteligencia-artificial-v.0.pdf",
+        nomeArquivoPdf: "Ficha_embrapii_cc_ia.pdf"
       },
       {
-        id: 'sde-ba-inovadora-2026',
-        titulo: 'Edital SDE-BA Nº 05/2026 — Bahia Inovadora (Energias Renováveis e Bioeconomia)',
-        orgao: 'SDE-BA',
-        connectorId: 'sde-ba',
-        uf: 'BA',
-        esfera: 'Estadual - Secretarias de Desenvolvimento',
-        modalidade: 'Subvenção Econômica',
-        status: 'Aberto',
+        id: "embrapii-cc-minerais",
+        titulo: "Embrapii — Centro de Competência em Minerais Críticos para Transição Energética",
+        orgao: "Embrapii",
+        connectorId: "embrapii",
+        uf: "Nacional",
+        esfera: "Federal",
+        modalidade: "Auxílio à Pesquisa",
+        status: "Aberto",
+        conferidoEm: "15/12/2026",
         duploCheck: {
           aprovado: true,
-          abaOficialUrl: 'https://www.ba.gov.br/sde/institucional/editais-e-licitacoes',
-          abaNome: 'Fomento e Inovação > Editais Abertos',
-          check1AbaAbertos: 'Confirmado na aba "Editais Abertos" da SDE-BA',
-          check2VigenciaPdf: 'Vigência validada no PDF (submissão até 03/02/2027)',
-          dataCheck: 'Hoje, 06:36',
-          hashVerificacao: 'SHA256:sba52e77'
+          abaOficialUrl: "https://embrapii.org.br/transparencia/#chamadas",
+          abaNome: "Transparência > Chamadas Públicas",
+          check1AbaAbertos: "Consta como aberta no site da Embrapii",
+          check2VigenciaPdf: "Submissão até 05/03/2027",
+          dataCheck: "15/12/2026",
+          hashVerificacao: "Conferido na fonte"
         },
-        diasRestantes: 51,
-        dataLimite: '2027-02-03',
+        diasRestantes: diasAte('2027-03-05'),
+        dataLimite: "2027-03-05",
         cronograma: [
-          { etapa: 'Inscrição no Portal SDE-BA', data: '03/02/2027' },
-          { etapa: 'Contratação', data: '19/03/2027' }
+          {
+            etapa: "Etapa 1",
+            data: "05/03/2027"
+          },
+          {
+            etapa: "Etapa 2",
+            data: "26/05/2027"
+          },
+          {
+            etapa: "Resultado final",
+            data: "30/09/2027"
+          }
         ],
-        tetoProjeto: 650000,
-        minimoProjeto: 120000,
-        recursoGlobal: 26000000,
+        tetoProjeto: 0,
+        minimoProjeto: 0,
+        recursoGlobal: 0,
         exigeContrapartidaFinanceira: false,
-        resumoContrapartida: 'Isento (0% financeira)',
-        detalhesContrapartida: 'Subvenção integral estadual para projetos baianos de inovação.',
-        parceriaIct: 'Desejável',
-        trl: 'TRL 3 a 6',
-        portes: ['MEI', 'ME', 'EPP', 'ICT / Pesquisador'],
-        temas: ['Energia Solar & Eólica', 'Hidrogênio Verde', 'Bioeconomia', 'AgroTech'],
-        resumoObjetivo:
-          'Fomentar pesquisa aplicada e desenvolvimento de soluções em transição energética e bioeconomia na Bahia.',
-        despesasFinanciaveis: ['Insumos, protótipos, testes de campo e consultoria tecnológica'],
-        pontosAtencao: ['Empresa ou ICT sediada no Estado da Bahia.'],
-        linkPortal: 'https://www.ba.gov.br/sde/institucional/editais-e-licitacoes',
-        linkPdf: 'https://www.sde.ba.gov.br/arquivos/File/Edital_SDE_BA_05_2026_Bahia_Inovadora.pdf',
-        nomeArquivoPdf: 'Edital_SDE_BA_05_2026_Bahia_Inovadora.pdf'
+        resumoContrapartida: "Ver chamada",
+        detalhesContrapartida: "Conferir na chamada.",
+        parceriaIct: "Proponente deve ser ICT",
+        trl: "Não informado",
+        portes: [
+          "ICT / Pesquisador"
+        ],
+        temas: [
+          "Mineração",
+          "Minerais Críticos",
+          "Transição Energética"
+        ],
+        resumoObjetivo: "Credencia um Centro de Competência em minerais críticos, com vigência até novembro de 2030, para pesquisa, formação de pessoas e atração de startups.",
+        despesasFinanciaveis: [
+          "Conferir na chamada"
+        ],
+        pontosAtencao: [
+          "Só um centro será selecionado.",
+          "Valores não conferidos nesta ficha: consultar o PDF da chamada."
+        ],
+        linkPortal: "https://embrapii.org.br/chamadas-publicas/chamada-publica-centro-de-competencia-embrapii-no-01-2026/",
+        linkPdf: "https://storage.googleapis.com/uploads-site-embrapii/2026/12/67ade353-chamada-centro-competencia-01_2026-minerais-criticos-rev0.pdf",
+        nomeArquivoPdf: "Ficha_embrapii_cc_minerais.pdf"
       },
       {
-        id: 'secti-pe-digital-2026',
-        titulo: 'Chamada SECTI-PE / FACEPE Nº 09/2026 — Pernambuco Digital & Saúde Inteligente',
-        orgao: 'SECTI-PE',
-        connectorId: 'secti-pe',
-        uf: 'PE',
-        esfera: 'Estadual - Secretarias de Desenvolvimento',
-        modalidade: 'Subvenção Econômica',
-        status: 'Aberto',
+        id: "embrapii-unidades-if",
+        titulo: "Embrapii/MEC 01/2026 — Credenciamento de Unidades em Institutos Federais",
+        orgao: "Embrapii",
+        connectorId: "embrapii",
+        uf: "Nacional",
+        esfera: "Federal",
+        modalidade: "Auxílio à Pesquisa",
+        status: "Aberto",
+        conferidoEm: "15/12/2026",
         duploCheck: {
           aprovado: true,
-          abaOficialUrl: 'https://www.secti.pe.gov.br/editais',
-          abaNome: 'Editais > Editais Abertos',
-          check1AbaAbertos: 'Confirmado na aba "Editais Abertos" da SECTI-PE',
-          check2VigenciaPdf: 'Vigência validada no edital (submissão até 08/02/2027)',
-          dataCheck: 'Hoje, 06:38',
-          hashVerificacao: 'SHA256:spe69c18'
+          abaOficialUrl: "https://embrapii.org.br/transparencia/#chamadas",
+          abaNome: "Transparência > Chamadas Públicas",
+          check1AbaAbertos: "Consta como aberta no site da Embrapii",
+          check2VigenciaPdf: "Submissão até 22/01/2027",
+          dataCheck: "15/12/2026",
+          hashVerificacao: "Conferido na fonte"
         },
-        diasRestantes: 56,
-        dataLimite: '2027-02-08',
+        diasRestantes: diasAte('2027-01-22'),
+        dataLimite: "2027-01-22",
         cronograma: [
-          { etapa: 'Submissão via AgilFAP / SECTI-PE', data: '08/02/2027' },
-          { etapa: 'Divulgação dos Aprovados', data: '24/03/2027' }
+          {
+            etapa: "Etapa 1",
+            data: "22/01/2027"
+          },
+          {
+            etapa: "Etapa 2",
+            data: "19/03/2027"
+          },
+          {
+            etapa: "Resultado final",
+            data: "28/05/2027"
+          }
         ],
-        tetoProjeto: 550000,
-        minimoProjeto: 100000,
-        recursoGlobal: 22000000,
+        tetoProjeto: 0,
+        minimoProjeto: 0,
+        recursoGlobal: 0,
         exigeContrapartidaFinanceira: false,
-        resumoContrapartida: 'Isento (0% financeira)',
-        detalhesContrapartida: 'Recurso não-reembolsável para empresas de tecnologia em Pernambuco.',
-        parceriaIct: 'Desejável',
-        trl: 'TRL 3 a 6',
-        portes: ['MEI', 'ME', 'EPP'],
-        temas: ['Software', 'Inteligência Artificial', 'Saúde Digital', 'Cidades Inteligentes'],
-        resumoObjetivo:
-          'Impulsionar o ecossistema de TIC e saúde digital em Pernambuco com foco em exportação de tecnologia.',
-        despesasFinanciaveis: ['Bolsas de P&D, computação em nuvem e validação piloto'],
-        pontosAtencao: ['Sede fiscal em Pernambuco.'],
-        linkPortal: 'https://www.secti.pe.gov.br/editais',
-        linkPdf: 'https://www.secti.pe.gov.br/images/editais/Chamada_SECTI_PE_FACEPE_09_2026.pdf',
-        nomeArquivoPdf: 'Chamada_SECTI_PE_09_2026.pdf'
-      }
+        resumoContrapartida: "Ver chamada",
+        detalhesContrapartida: "Conferir na chamada.",
+        parceriaIct: "Proponente deve ser grupo de pesquisa de Instituto Federal",
+        trl: "Não informado",
+        portes: [
+          "ICT / Pesquisador"
+        ],
+        temas: [
+          "Institutos Federais",
+          "Inovação Industrial"
+        ],
+        resumoObjetivo: "Credencia até 3 grupos de pesquisa de Institutos Federais como Unidades Embrapii, para executar projetos de inovação com empresas industriais.",
+        despesasFinanciaveis: [
+          "Prospecção e execução de projetos de PD&I com a indústria"
+        ],
+        pontosAtencao: [
+          "Outros 3 grupos formam cadastro de reserva."
+        ],
+        linkPortal: "https://embrapii.org.br/chamadas-publicas/chamada-publica-de-unidades-embrapii-no-01-2026/",
+        linkPdf: "https://embrapii.org.br/chamadas-publicas/chamada-publica-de-unidades-embrapii-no-01-2026/",
+        nomeArquivoPdf: "Ficha_embrapii_unidades_if.pdf"
+      },
+      {
+        id: "capes-jorge-amado",
+        titulo: "CAPES 11/2026 — Programa Cátedra Jorge Amado (Universidade de Havana)",
+        orgao: "CAPES",
+        connectorId: "capes",
+        uf: "Nacional",
+        esfera: "Federal",
+        modalidade: "Bolsas RHAE / MAI-DAI",
+        status: "Aberto",
+        conferidoEm: "15/12/2026",
+        duploCheck: {
+          aprovado: true,
+          abaOficialUrl: "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+          abaNome: "Editais Abertos",
+          check1AbaAbertos: "Consta como aberta no site da CAPES",
+          check2VigenciaPdf: "Submissão até 30/12/2026",
+          dataCheck: "15/12/2026",
+          hashVerificacao: "Conferido na fonte"
+        },
+        diasRestantes: diasAte('2026-12-30'),
+        dataLimite: "2026-12-30",
+        cronograma: [
+          {
+            etapa: "Data limite da inscrição (17h)",
+            data: "30/12/2026"
+          },
+          {
+            etapa: "Resultado final",
+            data: "Até 30/06/2027"
+          }
+        ],
+        tetoProjeto: 0,
+        minimoProjeto: 0,
+        recursoGlobal: 0,
+        exigeContrapartidaFinanceira: false,
+        resumoContrapartida: "Não se aplica",
+        detalhesContrapartida: "Bolsa individual.",
+        parceriaIct: "Cooperação com a Universidade de Havana",
+        trl: "Não informado",
+        portes: [
+          "ICT / Pesquisador"
+        ],
+        temas: [
+          "Cooperação Internacional",
+          "Pós-Graduação"
+        ],
+        resumoObjetivo: "Bolsas de cátedra, pós-doutorado, doutorado-sanduíche e professor visitante, de 6 a 12 meses, entre Brasil e Cuba.",
+        despesasFinanciaveis: [
+          "Mensalidade, deslocamento, instalação e seguro-saúde"
+        ],
+        pontosAtencao: [
+          "Pedido de cadastro de instituição no sistema da CAPES só até 28/12/2026."
+        ],
+        linkPortal: "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/programa-catedra-jorge-amado",
+        linkPdf: "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/programa-catedra-jorge-amado",
+        nomeArquivoPdf: "Ficha_capes_jorge_amado.pdf"
+      },
+      {
+        id: "bndes-mais-inovacao",
+        titulo: "BNDES Mais Inovação — Crédito para Inovação e Digitalização",
+        orgao: "BNDES",
+        connectorId: "bndes",
+        uf: "Nacional",
+        esfera: "Federal",
+        modalidade: "Crédito Subvencionado",
+        status: "Aberto",
+        conferidoEm: "15/12/2026",
+        duploCheck: {
+          aprovado: true,
+          abaOficialUrl: "https://www.bndes.gov.br/bndes-mais-inovacao/",
+          abaNome: "BNDES Mais Inovação",
+          check1AbaAbertos: "Consta como aberta no site da BNDES",
+          check2VigenciaPdf: "Linha contínua; crédito direto em TR só se aprovado até 31/12/2026",
+          dataCheck: "15/12/2026",
+          hashVerificacao: "Conferido na fonte"
+        },
+        diasRestantes: 9999,
+        dataLimite: "Fluxo contínuo",
+        cronograma: [
+          {
+            etapa: "Aprovação do crédito direto em TR",
+            data: "Até 31/12/2026"
+          }
+        ],
+        tetoProjeto: 300000000,
+        minimoProjeto: 0,
+        recursoGlobal: 0,
+        exigeContrapartidaFinanceira: false,
+        resumoContrapartida: "Crédito reembolsável",
+        detalhesContrapartida: "É financiamento, não subvenção.",
+        parceriaIct: "Não exigida",
+        trl: "Não informado",
+        portes: [
+          "EPP",
+          "Média Empresa",
+          "Grande Empresa"
+        ],
+        temas: [
+          "Inovação Empresarial",
+          "Digitalização",
+          "Indústria 4.0",
+          "Crédito"
+        ],
+        resumoObjetivo: "Financia P&D, plantas pioneiras, digitalização e equipamentos inovadores. O teto é por grupo econômico ao ano e varia conforme o subprograma.",
+        despesasFinanciaveis: [
+          "P&D e plantas pioneiras",
+          "Digitalização e serviços tecnológicos",
+          "Máquinas e equipamentos inovadores"
+        ],
+        pontosAtencao: [
+          "Crédito direto com taxa TR precisa ser aprovado até 31/12/2026, e a demanda já protocolada é alta.",
+          "Crédito direto parte de R$ 10 milhões no Norte e Nordeste e de R$ 20 milhões nas demais regiões."
+        ],
+        linkPortal: "https://www.bndes.gov.br/bndes-mais-inovacao/",
+        linkPdf: "https://www.bndes.gov.br/bndes-mais-inovacao/",
+        nomeArquivoPdf: "Ficha_bndes_mais_inovacao.pdf",
+        fluxoContinuo: true
+      },
+      {
+        id: "senai-smart-factory-finep",
+        titulo: "SENAI/FINEP 2026 — Chamada B+P Smart Factory, 3ª Janela",
+        orgao: "Sebrae / SENAI",
+        connectorId: "sebrae",
+        uf: "Nacional",
+        esfera: "Sistema S & Parceiros",
+        modalidade: "Subvenção Econômica",
+        status: "Aberto",
+        conferidoEm: "15/12/2026",
+        duploCheck: {
+          aprovado: true,
+          abaOficialUrl: "https://www.portaldaindustria.com.br/canais/plataforma-inovacao-para-industria/",
+          abaNome: "Plataforma Inovação para a Indústria",
+          check1AbaAbertos: "Consta como aberta no site da Sebrae / SENAI",
+          check2VigenciaPdf: "Submissão até 22/01/2027",
+          dataCheck: "15/12/2026",
+          hashVerificacao: "Conferido na fonte"
+        },
+        diasRestantes: diasAte('2027-01-22'),
+        dataLimite: "2027-01-22",
+        cronograma: [
+          {
+            etapa: "3ª janela (até 18h)",
+            data: "20/11/2026 a 22/01/2027"
+          },
+          {
+            etapa: "Resultado da 3ª janela",
+            data: "05/02/2027"
+          },
+          {
+            etapa: "4ª janela, se houver recurso",
+            data: "22/01 a 26/02/2027"
+          }
+        ],
+        tetoProjeto: 800000,
+        minimoProjeto: 0,
+        recursoGlobal: 47532626,
+        exigeContrapartidaFinanceira: true,
+        resumoContrapartida: "Mínimo de 30%",
+        detalhesContrapartida: "Micro, pequenas e médias: ao menos 10% em dinheiro, e até 20% econômica. Grandes: 30% em dinheiro.",
+        parceriaIct: "Obrigatória: coordenação de Instituto SENAI",
+        trl: "TRL 6 a 9",
+        portes: [
+          "ME",
+          "EPP",
+          "Média Empresa",
+          "Grande Empresa"
+        ],
+        temas: [
+          "Indústria 4.0",
+          "Digitalização",
+          "Manufatura"
+        ],
+        resumoObjetivo: "Apoio a soluções da Indústria 4.0, financiando até 70% do projeto, com coordenação de um Instituto SENAI e validação em indústrias.",
+        despesasFinanciaveis: [
+          "Desenvolvimento de software, hardware ou solução integrada"
+        ],
+        pontosAtencao: [
+          "Esta janela depende de haver recurso remanescente: confirmar antes de preparar a proposta.",
+          "Exige 8 empresas validadoras para hardware ou solução integrada, ou 12 para software."
+        ],
+        linkPortal: "https://www.portaldaindustria.com.br/canais/plataforma-inovacao-para-industria/",
+        linkPdf: "https://static.portaldaindustria.com.br/media/filer_public/55/da/55da02cf-7fbb-44ac-8245-5289eaaaf331/plataforma_inovacao_2026_30032026_-_atualizacao_30092026.pdf",
+        nomeArquivoPdf: "Ficha_senai_smart_factory_finep.pdf"
+      },
+      {
+        id: "itau-desenrola-inova",
+        titulo: "Itaú/Cubo — Desafio Desenrola Inova: Educação Financeira",
+        orgao: "Itaú Unibanco & Cubo P&D",
+        connectorId: "itau",
+        uf: "Nacional",
+        esfera: "Privado - Empresas & Institutos de P&D",
+        modalidade: "Inovação Aberta / Sandbox",
+        status: "Aberto",
+        conferidoEm: "15/12/2026",
+        duploCheck: {
+          aprovado: true,
+          abaOficialUrl: "https://lp.cubo.itau/desafio-desenrola-inova",
+          abaNome: "Desafio Desenrola Inova",
+          check1AbaAbertos: "Consta como aberta no site da Itaú Unibanco & Cubo P&D",
+          check2VigenciaPdf: "Submissão até 15/01/2027",
+          dataCheck: "15/12/2026",
+          hashVerificacao: "Conferido na fonte"
+        },
+        diasRestantes: diasAte('2027-01-15'),
+        dataLimite: "2027-01-15",
+        cronograma: [
+          {
+            etapa: "Inscrições",
+            data: "07/12/2026 a 15/01/2027"
+          },
+          {
+            etapa: "Imersão presencial (previsão)",
+            data: "27 e 28/02/2027"
+          }
+        ],
+        tetoProjeto: 373300,
+        minimoProjeto: 0,
+        recursoGlobal: 1435000,
+        exigeContrapartidaFinanceira: false,
+        resumoContrapartida: "Não exige",
+        detalhesContrapartida: "Participação gratuita.",
+        parceriaIct: "Opcional: universidades e centros de pesquisa também podem participar",
+        trl: "Não informado",
+        portes: [
+          "ME",
+          "EPP",
+          "ICT / Pesquisador"
+        ],
+        temas: [
+          "Fintech",
+          "Educação Financeira",
+          "Dados"
+        ],
+        resumoObjetivo: "Seleciona até 10 organizações para criar soluções digitais de educação financeira; três vencem e recebem contrato de R$ 373 mil cada.",
+        despesasFinanciaveis: [
+          "Contrato de desenvolvimento pago por entregas",
+          "Prêmios de R$ 50 mil, R$ 30 mil e R$ 20 mil"
+        ],
+        pontosAtencao: [
+          "Equipe de 3 a 5 pessoas e CNPJ ativo.",
+          "Imersão presencial no Cubo, em São Paulo."
+        ],
+        linkPortal: "https://lp.cubo.itau/desafio-desenrola-inova",
+        linkPdf: "https://lp.cubo.itau/desafio-desenrola-inova",
+        nomeArquivoPdf: "Ficha_itau_desenrola_inova.pdf"
+      },
+      {
+        id: "neoenergia-cpp-2026",
+        titulo: "Neoenergia — Chamada Pública de Projetos de Eficiência Energética 2026",
+        orgao: "Neoenergia / Iberdrola (P&D ANEEL)",
+        connectorId: "neoenergia",
+        uf: "Nacional",
+        esfera: "Privado - Empresas & Institutos de P&D",
+        modalidade: "P&D Regulado (ANP / ANEEL)",
+        status: "Aberto",
+        conferidoEm: "15/12/2026",
+        duploCheck: {
+          aprovado: true,
+          abaOficialUrl: "https://www.neoenergia.com/w/edital-155-milhoes-financiamento-no-df-e-cinco-estados",
+          abaNome: "Chamada Pública de Projetos",
+          check1AbaAbertos: "Consta como aberta no site da Neoenergia / Iberdrola (P&D ANEEL)",
+          check2VigenciaPdf: "Submissão até 14/01/2027",
+          dataCheck: "15/12/2026",
+          hashVerificacao: "Conferido na fonte"
+        },
+        diasRestantes: diasAte('2027-01-14'),
+        dataLimite: "2027-01-14",
+        cronograma: [
+          {
+            etapa: "Dúvidas pelo portal",
+            data: "Até 07/01/2027"
+          },
+          {
+            etapa: "Data limite das propostas",
+            data: "14/01/2027"
+          }
+        ],
+        tetoProjeto: 0,
+        minimoProjeto: 0,
+        recursoGlobal: 155000000,
+        exigeContrapartidaFinanceira: false,
+        resumoContrapartida: "Ver edital",
+        detalhesContrapartida: "As condições de contrapartida estão no edital.",
+        parceriaIct: "Não informada",
+        trl: "Não informado",
+        portes: [
+          "ME",
+          "EPP",
+          "Média Empresa",
+          "Grande Empresa"
+        ],
+        temas: [
+          "Eficiência Energética",
+          "Energia Solar",
+          "Armazenamento de Energia"
+        ],
+        resumoObjetivo: "R$ 155 milhões para projetos de eficiência energética, geração solar e baterias em indústria, comércio, poder público, área rural e condomínios.",
+        despesasFinanciaveis: [
+          "Melhoria de instalações elétricas e iluminação LED",
+          "Geração solar e armazenamento em baterias"
+        ],
+        pontosAtencao: [
+          "Só para as áreas atendidas pela Neoenergia: BA, PE, RN, DF, SP e MS.",
+          "É eficiência energética, não pesquisa e desenvolvimento."
+        ],
+        linkPortal: "https://www.neoenergia.com/w/edital-155-milhoes-financiamento-no-df-e-cinco-estados",
+        linkPdf: "https://www.neoenergia.com/w/edital-155-milhoes-financiamento-no-df-e-cinco-estados",
+        nomeArquivoPdf: "Ficha_neoenergia_cpp_2026.pdf"
+      },
+      {
+        id: "natura-inove",
+        titulo: "Natura Campus — Inove com a Gente (inscrição de soluções)",
+        orgao: "Natura Campus",
+        connectorId: "natura",
+        uf: "Nacional",
+        esfera: "Privado - Empresas & Institutos de P&D",
+        modalidade: "Inovação Aberta / Sandbox",
+        status: "Aberto",
+        conferidoEm: "15/12/2026",
+        duploCheck: {
+          aprovado: true,
+          abaOficialUrl: "https://naturacampus.com.br/",
+          abaNome: "Inove com a gente",
+          check1AbaAbertos: "Consta como aberta no site da Natura Campus",
+          check2VigenciaPdf: "Formulário de inscrição aberto, sem prazo informado",
+          dataCheck: "15/12/2026",
+          hashVerificacao: "Conferido na fonte"
+        },
+        diasRestantes: 9999,
+        dataLimite: "Fluxo contínuo",
+        cronograma: [
+          {
+            etapa: "Inscrição",
+            data: "Formulário aberto, sem prazo informado"
+          }
+        ],
+        tetoProjeto: 0,
+        minimoProjeto: 0,
+        recursoGlobal: 0,
+        exigeContrapartidaFinanceira: false,
+        resumoContrapartida: "Não se aplica",
+        detalhesContrapartida: "Canal de conexão, sem valor de apoio divulgado.",
+        parceriaIct: "Opcional",
+        trl: "Não informado",
+        portes: [
+          "ME",
+          "EPP",
+          "Média Empresa",
+          "Grande Empresa",
+          "ICT / Pesquisador"
+        ],
+        temas: [
+          "Bioinovação",
+          "Amazônia",
+          "Cosméticos",
+          "Embalagens"
+        ],
+        resumoObjetivo: "Canal permanente para empresas, startups, universidades e ONGs apresentarem soluções aos desafios de inovação da Natura.",
+        despesasFinanciaveis: [
+          "Não há valor de apoio divulgado"
+        ],
+        pontosAtencao: [
+          "Não é um edital com recursos definidos."
+        ],
+        linkPortal: "https://naturacampus.com.br/",
+        linkPdf: "https://naturacampus.com.br/",
+        nomeArquivoPdf: "Ficha_natura_inove.pdf",
+        fluxoContinuo: true
+      },
+      {
+        id: "basf-agrostart",
+        titulo: "BASF AgroStart — Parcerias em Agricultura Digital",
+        orgao: "BASF AgroStart & P&D",
+        connectorId: "basf",
+        uf: "Nacional",
+        esfera: "Privado - Empresas & Institutos de P&D",
+        modalidade: "Inovação Aberta / Sandbox",
+        status: "Aberto",
+        conferidoEm: "15/12/2026",
+        duploCheck: {
+          aprovado: true,
+          abaOficialUrl: "https://agriculture.basf.com/global/en/innovations-for-agriculture/agrostart",
+          abaNome: "AgroStart",
+          check1AbaAbertos: "Consta como aberta no site da BASF AgroStart & P&D",
+          check2VigenciaPdf: "Programa contínuo, sem prazo informado",
+          dataCheck: "15/12/2026",
+          hashVerificacao: "Conferido na fonte"
+        },
+        diasRestantes: 9999,
+        dataLimite: "Fluxo contínuo",
+        cronograma: [
+          {
+            etapa: "Inscrição",
+            data: "Contínua"
+          }
+        ],
+        tetoProjeto: 0,
+        minimoProjeto: 0,
+        recursoGlobal: 0,
+        exigeContrapartidaFinanceira: false,
+        resumoContrapartida: "Não se aplica",
+        detalhesContrapartida: "Programa de parceria, sem valor de apoio divulgado.",
+        parceriaIct: "Não informada",
+        trl: "Não informado",
+        portes: [
+          "ME",
+          "EPP",
+          "Média Empresa",
+          "Grande Empresa"
+        ],
+        temas: [
+          "Agricultura Digital",
+          "AgroTech",
+          "Dados"
+        ],
+        resumoObjetivo: "Programa contínuo de parceria para validar e escalar soluções digitais para agricultura na América do Sul, com acesso a especialistas e fazendas-piloto.",
+        despesasFinanciaveis: [
+          "Não há valor de apoio divulgado"
+        ],
+        pontosAtencao: [
+          "Não é um edital com recursos definidos.",
+          "Página e inscrição em inglês."
+        ],
+        linkPortal: "https://agriculture.basf.com/global/en/innovations-for-agriculture/agrostart",
+        linkPdf: "https://agriculture.basf.com/global/en/innovations-for-agriculture/agrostart",
+        nomeArquivoPdf: "Ficha_basf_agrostart.pdf",
+        fluxoContinuo: true
+      },
+      {
+        id: "facepe-33-2026",
+        titulo: "FACEPE/SECTI-PE 33/2026 — Pró-Startups Operação, fases MVP e Produto",
+        orgao: "SECTI-PE",
+        connectorId: "secti-pe",
+        uf: "PE",
+        esfera: "Estadual - Secretarias de Desenvolvimento",
+        modalidade: "Subvenção Econômica",
+        status: "Aberto",
+        conferidoEm: "15/12/2026",
+        fonteSecundaria: true,
+        duploCheck: {
+          aprovado: true,
+          abaOficialUrl: "https://www.secti.pe.gov.br/editais",
+          abaNome: "Editais FACEPE/SECTI abertos",
+          check1AbaAbertos: "Edital publicado pela FACEPE",
+          check2VigenciaPdf: "Próxima janela de 22/03 a 19/04/2027 (confirmar no edital)",
+          dataCheck: "15/12/2026",
+          hashVerificacao: "Fonte secundária"
+        },
+        diasRestantes: diasAte('2027-04-19'),
+        dataLimite: "2027-04-19",
+        cronograma: [
+          {
+            etapa: "Fase MVP",
+            data: "22/03/2027 a 19/04/2027"
+          },
+          {
+            etapa: "Fase Produto",
+            data: "02/08/2027 a 30/08/2027"
+          }
+        ],
+        tetoProjeto: 60000,
+        minimoProjeto: 0,
+        recursoGlobal: 1500000,
+        exigeContrapartidaFinanceira: true,
+        resumoContrapartida: "Mínimo de 5%",
+        detalhesContrapartida: "Contrapartida mínima de 5% do valor solicitado nas fases MVP e Produto.",
+        parceriaIct: "Vínculo com incubadora",
+        trl: "Não informado",
+        portes: [
+          "ME",
+          "EPP"
+        ],
+        temas: [
+          "Startups",
+          "Empreendedorismo Inovador"
+        ],
+        resumoObjetivo: "Subvenção a startups pernambucanas: até R$ 30 mil na fase MVP e até R$ 60 mil na fase Produto. A fase Protótipo já encerrou.",
+        despesasFinanciaveis: [
+          "Custeio e capital para evoluir protótipo, MVP e produto"
+        ],
+        pontosAtencao: [
+          "A próxima janela (MVP) só abre em 22/03/2027.",
+          "O portal da FACEPE estava fora do ar em 15/12/2026. Contato: (81) 3181-4600.",
+          "Datas e valores vêm de um resumo de terceiros: confirmar no edital da FACEPE.",
+          "Startup deve ter sede em Pernambuco."
+        ],
+        linkPortal: "https://www.secti.pe.gov.br/editais",
+        linkPdf: "https://www2.facepe.br/wp-content/uploads/2026/10/2026.10.22-Pro-Startups-Operacao-Atualizado.pdf",
+        nomeArquivoPdf: "Ficha_facepe_33_2026.pdf"
+      },
     ];
 
     // =========================================================================
@@ -3164,7 +3304,7 @@
 
       // Navegação e Modais
       const [activeMainTab, setActiveMainTab] = useState('buscador'); // 'buscador' | 'tap' | 'portfolio'
-      const [savedIds, setSavedIds] = useState(['petrobras-conexoes-2026', 'vale-itv-mineracao-2026']);
+      const [savedIds, setSavedIds] = useState([]);
       const [activeEdital, setActiveEdital] = useState(null);
       const [isMobileFilterOpen, setIsMobileFilterOpen] = useState(false);
 
@@ -4453,11 +4593,11 @@
 
                                   {edital.conferidoEm ? (
                                     <span
-                                      title="Prazos e valores conferidos na página oficial da fonte"
+                                      title={edital.fonteSecundaria ? 'Dados de resumo publicado por terceiros' : 'Prazos e valores conferidos na página oficial da fonte'}
                                       className="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-amber-50 text-amber-900 border border-amber-200 text-[11px] font-bold"
                                     >
                                       <Icon name="checkCircle" className="w-3.5 h-3.5 text-amber-600" />
-                                      Conferido na fonte em {edital.conferidoEm}
+                                      {edital.fonteSecundaria ? 'Fonte secundária: confirmar no edital' : `Conferido na fonte em ${edital.conferidoEm}`}
                                     </span>
                                   ) : ehExemplo(edital) ? null : (
                                   <span
@@ -4594,6 +4734,36 @@
                       })}
                     </div>
                   )}
+
+                  {(() => {
+                    const semEdital = connectors.filter(
+                      (c, i) =>
+                        c.ativo &&
+                        connectors.findIndex((x) => x.id === c.id) === i &&
+                        !editais.some((e) => e.connectorId === c.id && !ehExemplo(e))
+                    );
+                    if (API_BASE || semEdital.length === 0) return null;
+                    return (
+                      <section className="bg-white rounded-2xl border border-slate-200/80 p-5 space-y-3">
+                        <h3 className="font-bold text-slate-900 text-sm">Fontes sem edital de inovação aberto localizado em 15/12/2026</h3>
+                        <p className="text-xs text-slate-500">Consulte a página oficial para verificar novas chamadas.</p>
+                        <div className="flex flex-wrap gap-2">
+                          {semEdital.map((c) => (
+                            <a
+                              key={c.id}
+                              href={c.urlAba}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-slate-50 hover:bg-slate-100 text-slate-700 border border-slate-200 text-xs font-semibold"
+                            >
+                              <span>{c.nome}</span>
+                              <Icon name="externalLink" className="w-3 h-3" />
+                            </a>
+                          ))}
+                        </div>
+                      </section>
+                    );
+                  })()}
                 </div>
               </div>
             ) : tab === 'tap' ? (
