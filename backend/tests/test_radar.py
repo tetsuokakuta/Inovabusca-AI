@@ -37,6 +37,14 @@ def test_match():
     tap = {"uf": "RJ", "porte": "EPP", "orcamentoDesejado": 1_600_000, "possuiParceriaIct": True, "palavrasChave": "Descarbonização, Subsea", "titulo": "", "descricao": ""}
     assert match.score_edital(ed, tap)["score"] >= 90
 
+def test_regulamento(monkeypatch):
+    paginas = {"http://f/abertos": '<li><a href="/apoio">Regulamento do apoio 2027</a></li>',
+               "http://f/apoio": '<a href="/doc/anexo.pdf">Anexo I</a><a href="/doc/123.pdf">Regulamento</a>'}
+    monkeypatch.setattr(collectors, "fetch", lambda u, r="http": paginas[u])
+    monkeypatch.setattr(collectors.time, "sleep", lambda s: None)
+    achados = collectors.collect({"id": "f", "url_aba": "http://f/abertos"})
+    assert [i.url_pdf for i in achados] == ["http://f/doc/123.pdf"]
+
 def test_fluxo_completo(tmp_path, monkeypatch):
     monkeypatch.setenv("RADAR_DB", str(tmp_path / "t.db")); monkeypatch.setenv("ADMIN_TOKEN", "segredo")
     from radar import config; importlib.reload(config)

@@ -4,7 +4,7 @@ sources:
   esfera: Privado - Empresas & Institutos de P&D
   uf: Nacional
   aba_monitorada: Conexões para Inovação > Editais Abertos
-  url_aba: https://conexoesinovacao.petrobras.com.br/editais-abertos
+  url_aba: https://conexoes-inovacao.petrobras.com.br/conexoesinovacao/s/?language=pt_BR
   ativo: true
   render: http
   link_selector: a
@@ -16,7 +16,7 @@ sources:
   esfera: Privado - Empresas & Institutos de P&D
   uf: Nacional
   aba_monitorada: Inovação Aberta & P&D > Editais Abertos
-  url_aba: https://vale.com/pt/inovacao/editais-abertos
+  url_aba: https://vale.com/pt/vale-ventures
   ativo: true
   render: http
   link_selector: a
@@ -28,7 +28,7 @@ sources:
   esfera: Privado - Empresas & Institutos de P&D
   uf: Nacional
   aba_monitorada: Pesquisa & Biodiversidade > Editais Abertos
-  url_aba: https://fundacaogrupoboticario.org.br/editais-abertos
+  url_aba: https://fundacaogrupoboticario.org.br/
   ativo: true
   render: http
   link_selector: a
@@ -40,7 +40,7 @@ sources:
   esfera: Privado - Empresas & Institutos de P&D
   uf: Nacional
   aba_monitorada: Chamadas de Bioinovação > Editais Abertos
-  url_aba: https://naturacampus.com.br/chamadas-abertas
+  url_aba: https://naturacampus.com.br/
   ativo: true
   render: http
   link_selector: a
@@ -52,7 +52,7 @@ sources:
   esfera: Privado - Empresas & Institutos de P&D
   uf: Nacional
   aba_monitorada: Pesquisa Aplicada & Tech > Editais Abertos
-  url_aba: https://cubo.network/chamadas-pd-abertas
+  url_aba: https://cubo.itau/
   ativo: true
   render: http
   link_selector: a
@@ -64,7 +64,7 @@ sources:
   esfera: Privado - Empresas & Institutos de P&D
   uf: Nacional
   aba_monitorada: P&D Regulatório ANEEL > Chamadas Abertas
-  url_aba: https://www.neoenergia.com/inovacao/editais-abertos
+  url_aba: https://www.neoenergia.com/pesquisa-desenvolvimento-inovacao
   ativo: true
   render: http
   link_selector: a
@@ -76,7 +76,7 @@ sources:
   esfera: Privado - Empresas & Institutos de P&D
   uf: Nacional
   aba_monitorada: AgroStart Desafios > Editais Abertos
-  url_aba: https://agrostart.basf.com/editais-abertos
+  url_aba: https://agriculture.basf.com/global/en/innovations-for-agriculture/agrostart
   ativo: true
   render: http
   link_selector: a
@@ -88,7 +88,7 @@ sources:
   esfera: Privado - Empresas & Institutos de P&D
   uf: Nacional
   aba_monitorada: Desafios P&D Industrial > Editais Abertos
-  url_aba: https://gerdaunext.com/editais-abertos
+  url_aba: https://www2.gerdau.com.br/
   ativo: true
   render: http
   link_selector: a
@@ -100,7 +100,7 @@ sources:
   esfera: Privado - Empresas & Institutos de P&D
   uf: Nacional
   aba_monitorada: Desafios Aeroespaciais > Editais Abertos
-  url_aba: https://embraer.com/inovacao/editais-abertos
+  url_aba: https://embraer.com/
   ativo: true
   render: http
   link_selector: a
@@ -112,7 +112,7 @@ sources:
   esfera: Privado - Empresas & Institutos de P&D
   uf: Nacional
   aba_monitorada: Inovação & Eficiência > Editais Abertos
-  url_aba: https://www.weg.net/inovacao/editais-abertos
+  url_aba: https://www.weg.net/institutional/BR/pt/
   ativo: true
   render: http
   link_selector: a
@@ -124,7 +124,7 @@ sources:
   esfera: Federal
   uf: Nacional
   aba_monitorada: 'Chamadas Públicas > Situação: Aberta'
-  url_aba: http://www.finep.gov.br/chamadas-publicas?situacao=aberta
+  url_aba: https://www.finep.gov.br/oportunidades
   ativo: true
   render: http
   link_selector: a
@@ -136,7 +136,7 @@ sources:
   esfera: Federal
   uf: Nacional
   aba_monitorada: Chamadas Públicas > Abertas
-  url_aba: https://www.gov.br/cnpq/pt-br/acesso-a-informacao/acoes-e-programas/chamadas-publicas#abertas
+  url_aba: https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao
   ativo: true
   render: http
   link_selector: a
@@ -148,7 +148,7 @@ sources:
   esfera: Federal
   uf: Nacional
   aba_monitorada: Editais e Chamadas > Editais Abertos
-  url_aba: https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/editais-abertos
+  url_aba: https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes
   ativo: true
   render: http
   link_selector: a
@@ -160,7 +160,7 @@ sources:
   esfera: Federal
   uf: Nacional
   aba_monitorada: Chamadas Públicas > Abertas
-  url_aba: https://embrapii.org.br/chamadas-publicas/#abertas
+  url_aba: https://embrapii.org.br/transparencia/#chamadas
   ativo: true
   render: http
   link_selector: a
@@ -172,7 +172,7 @@ sources:
   esfera: Federal
   uf: Nacional
   aba_monitorada: Inovação > Chamadas Vigentes
-  url_aba: https://www.bndes.gov.br/inovacao#chamadas-vigentes
+  url_aba: https://www.bndes.gov.br/bndes-mais-inovacao/
   ativo: true
   render: http
   link_selector: a
@@ -196,7 +196,7 @@ sources:
   esfera: Estadual - Secretarias de Desenvolvimento
   uf: SP
   aba_monitorada: Inovação e Tecnologia > Editais Abertos
-  url_aba: https://www.desenvolvimentoeconomico.sp.gov.br/editais-abertos
+  url_aba: https://www.desenvolvimentoeconomico.sp.gov.br/DesenvolvimentoEconomico/transparencia/editais_e_deliberacoes
   ativo: true
   render: http
   link_selector: a
@@ -208,7 +208,7 @@ sources:
   esfera: Estadual - Secretarias de Desenvolvimento
   uf: MG
   aba_monitorada: Programas e Editais > Editais Abertos
-  url_aba: https://www.desenvolvimento.mg.gov.br/editais-abertos
+  url_aba: https://desenvolvimento.mg.gov.br/editais
   ativo: true
   render: http
   link_selector: a
@@ -220,7 +220,7 @@ sources:
   esfera: Estadual - Secretarias de Desenvolvimento
   uf: RJ
   aba_monitorada: Chamadas Públicas > Editais Abertos
-  url_aba: https://www.rj.gov.br/sedecti/editais-abertos
+  url_aba: https://www.secti.rj.gov.br/oportunidades
   ativo: true
   render: http
   link_selector: a
@@ -232,7 +232,7 @@ sources:
   esfera: Estadual - Secretarias de Desenvolvimento
   uf: BA
   aba_monitorada: Fomento e Inovação > Editais Abertos
-  url_aba: https://www.sde.ba.gov.br/editais-abertos
+  url_aba: https://www.ba.gov.br/sde/institucional/editais-e-licitacoes
   ativo: true
   render: http
   link_selector: a
@@ -244,7 +244,7 @@ sources:
   esfera: Estadual - Secretarias de Desenvolvimento
   uf: PE
   aba_monitorada: Editais > Editais Abertos
-  url_aba: https://www.secti.pe.gov.br/editais-abertos
+  url_aba: https://www.secti.pe.gov.br/editais
   ativo: true
   render: http
   link_selector: a
@@ -256,7 +256,7 @@ sources:
   esfera: Estadual - Secretarias de Desenvolvimento
   uf: PR
   aba_monitorada: Chamadas Públicas > Editais Abertos
-  url_aba: https://www.ciencia.pr.gov.br/editais-abertos
+  url_aba: https://www.seti.pr.gov.br/Pagina/Editais
   ativo: true
   render: http
   link_selector: a
@@ -268,7 +268,7 @@ sources:
   esfera: Estadual - FAPs
   uf: RS
   aba_monitorada: Editais > Editais Abertos
-  url_aba: https://fapergs.rs.gov.br/editais-abertos
+  url_aba: https://fapergs.rs.gov.br/abertos
   ativo: true
   render: http
   link_selector: a
@@ -280,7 +280,7 @@ sources:
   esfera: Estadual - FAPs
   uf: SP
   aba_monitorada: Oportunidades > Chamadas Abertas
-  url_aba: https://fapesp.br/oportunidades#chamadas-abertas
+  url_aba: https://fapesp.br/chamadas/
   ativo: true
   render: http
   link_selector: a
@@ -292,7 +292,7 @@ sources:
   esfera: Estadual - FAPs
   uf: RJ
   aba_monitorada: Editais > Editais Abertos
-  url_aba: https://www.faperj.br/?id=28.5.7#editais-abertos
+  url_aba: https://www.faperj.br/?id=28.5.7
   ativo: true
   render: http
   link_selector: a
@@ -304,7 +304,7 @@ sources:
   esfera: Estadual - FAPs
   uf: MG
   aba_monitorada: Chamadas Abertas e Oportunidades
-  url_aba: https://fapemig.br/pt/chamadas_abertas_oportunidades_fapemig/
+  url_aba: https://fapemig.br/oportunidades/chamadas-e-editais?status=abertas
   ativo: true
   render: http
   link_selector: a
@@ -316,7 +316,7 @@ sources:
   esfera: Estadual - FAPs
   uf: RJ
   aba_monitorada: Editais > Editais Abertos
-  url_aba: https://www.faperj.br/?id=28.5.7#editais-abertos
+  url_aba: https://www.faperj.br/?id=28.5.7
   ativo: true
   render: http
   link_selector: a
@@ -340,7 +340,7 @@ sources:
   esfera: Estadual - FAPs
   uf: Nacional
   aba_monitorada: Editais > Chamadas Abertas
-  url_aba: https://confap.org.br/news/category/editais/
+  url_aba: https://news.confap.org.br/tag/editais/
   ativo: true
   render: http
   link_selector: a
@@ -352,7 +352,7 @@ sources:
   esfera: Sistema S & Parceiros
   uf: Nacional
   aba_monitorada: Edital de Inovação > Editais Abertos
-  url_aba: https://www.portaldaindustria.com.br/senai/canais/edital-de-inovacao/#abertos
+  url_aba: https://www.portaldaindustria.com.br/canais/plataforma-inovacao-para-industria/
   ativo: true
   render: http
   link_selector: a

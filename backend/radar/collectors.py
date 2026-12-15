@@ -8,7 +8,7 @@ from bs4 import BeautifulSoup
 from . import config
 
 log = logging.getLogger("radar.collect")
-INCLUDE = r"edital|chamada|chamamento|sele[cç][aã]o p[uú]blica|desafio|programa|call"
+INCLUDE = r"edital|editais|regulamento|chamada|chamamento|sele[cç][aã]o p[uú]blica|desafio|programa|call"
 EXCLUDE = r"resultado|homologa|retifica|errata|encerrad|anterior|cookie|login|privacidade|acessibilidade|mapa do site"
 _robots = {}
 
@@ -50,8 +50,10 @@ def fetch(url: str, render: str = "http", tries: int = 3) -> str:
 
 def _pdf_in(html: str, base: str) -> str | None:
     soup = BeautifulSoup(html, "html.parser")
-    pdfs = [urljoin(base, a["href"]) for a in soup.find_all("a", href=True) if ".pdf" in a["href"].lower()]
-    pref = [u for u in pdfs if re.search(r"edital|chamada|regulamento|chamamento", u, re.I)]
+    links = [(urljoin(base, a["href"]), a.get_text(" ", strip=True)) for a in soup.find_all("a", href=True) if ".pdf" in a["href"].lower()]
+    pdfs = [u for u, _ in links]
+    # algumas fontes chamam o documento de "regulamento": vale o nome do arquivo ou o texto do link
+    pref = [u for u, t in links if re.search(r"edital|chamada|regulamento|chamamento", u + " " + t, re.I)]
     return (pref or pdfs or [None])[0]
 
 def collect(src: dict) -> list[RawItem]:
