@@ -1,0 +1,63 @@
+import datetime as dt, os, importlib
+import pytest
+from radar import extract, doublecheck, match, collectors
+
+TEXTO = """CHAMADA PÚBLICA FINEP 2026 - Bioeconomia. Objetivo: apoiar projetos de pesquisa aplicada em bioeconomia e biodiversidade
+com foco em economia circular e resíduos. O valor máximo por projeto é de R$ 3,5 milhões. Recursos totais disponíveis: R$ 120 milhões.
+Valor mínimo de R$ 400.000,00. Poderão participar ME, EPP e ICT. É dispensada contrapartida financeira. Nível de maturidade TRL 3 a 7.
+O prazo para submissão de propostas vai até 21/01/2027. Divulgação do resultado em 15/03/2027. """ + "x" * 300
+
+def test_extract():
+    f = extract.extract_fields(TEXTO, "Chamada FINEP Bioeconomia")
+    assert f["deadline"] == dt.date(2027, 1, 21)
+    assert f["teto"] == 3_500_000 and f["global"] == 120_000_000 and f["minimo"] == 400_000
+    assert not f["exige_contrapartida"] and f["trl"] == "TRL 3 a 7"
+    assert {"ME", "EPP", "ICT / Pesquisador"} <= set(f["portes"]) and "Bioeconomia" in f["temas"]
+
+def test_data_por_extenso():
+    assert extract.find_deadline("Inscrições até 12 de janeiro de 2027.") == dt.date(2027, 1, 12)
+
+def item(ctx="Chamada aberta"):
+    return collectors.RawItem("finep", "Chamada X", "http://x/p", "http://x/a.pdf", ctx)
+
+def test_doublecheck_ok_e_bloqueios():
+    hoje = dt.date(2026, 12, 15)
+    ok = doublecheck.run(item(), extract.extract_fields(TEXTO), "Abertas", "http://u", hoje)
+    assert ok["aprovado"]
+    vencido = doublecheck.run(item(), extract.extract_fields(TEXTO), "Abertas", "http://u", dt.date(2027, 2, 1))
+    assert not vencido["aprovado"] and "vencido" in vencido["motivoBloqueio"]
+    semdata = doublecheck.run(item(), extract.extract_fields("sem datas " * 80), "Abertas", "http://u", hoje)
+    assert not semdata["aprovado"]
+    enc = doublecheck.run(item("Edital ENCERRADO"), extract.extract_fields(TEXTO), "Abertas", "http://u", hoje)
+    assert not enc["aprovado"]
+
+def test_match():
+    ed = {"uf": "Nacional", "portes": ["EPP"], "minimoProjeto": 400000, "tetoProjeto": 3500000, "exigeContrapartidaFinanceira": False,
+          "parceriaIct": "Opcional", "temas": ["Subsea", "Descarbonização"]}
+    tap = {"uf": "RJ", "porte": "EPP", "orcamentoDesejado": 1_600_000, "possuiParceriaIct": True, "palavrasChave": "Descarbonização, Subsea", "titulo": "", "descricao": ""}
+    assert match.score_edital(ed, tap)["score"] >= 90
+
+def test_fluxo_completo(tmp_path, monkeypatch):
+    monkeypatch.setenv("RADAR_DB", str(tmp_path / "t.db")); monkeypatch.setenv("ADMIN_TOKEN", "segredo")
+    from radar import config; importlib.reload(config)
+    from radar import db, pipeline, api; [importlib.reload(m) for m in (db, pipeline, api)]
+    from fastapi.testclient import TestClient
+    amanha = (dt.date.today() + dt.timedelta(days=40)).strftime("%d/%m/%Y")
+    texto = TEXTO.replace("21/01/2027", amanha)
+    monkeypatch.setattr(pipeline.collectors, "collect", lambda src: [collectors.RawItem(src["id"], "Chamada Bioeconomia FINEP", "http://f/1", "http://f/1.pdf", "aberta")])
+    monkeypatch.setattr(pipeline.extract, "download_pdf_text", lambda u: texto)
+    with TestClient(api.app) as cl:
+        H = {"Authorization": "Bearer segredo"}
+        tap = {"uf": "SP", "porte": "ME", "orcamentoDesejado": 800000, "possuiParceriaIct": True, "palavrasChave": "Bioeconomia, Biodiversidade", "titulo": "Bio", "descricao": ""}
+        tk = cl.post("/api/subscribers", json={"nome": "Ana", "email": "Ana@x.com", "nomeProjeto": "Bio", "tap": tap, "minScore": 70}).json()["token"]
+        assert cl.get("/api/admin/overview").status_code == 401
+        pipeline.run_all(["finep"])
+        ov = cl.get("/api/admin/overview", headers=H).json(); assert len(ov["pending"]) == 1
+        assert cl.get("/api/public").json()["editais"] == []          # nada público antes da curadoria
+        eid = ov["pending"][0]["id"]
+        assert cl.post(f"/api/admin/pending/{eid}/approve", headers=H, json={"parecer": "ok", "curador": "Tetsuo"}).status_code == 200
+        assert len(cl.get("/api/public").json()["editais"]) == 1
+        al = cl.get("/api/alerts", params={"email": "ana@x.com", "token": tk}).json()
+        assert len(al) == 1 and al[0]["score"] >= 70
+        assert cl.get("/api/alerts", params={"email": "ana@x.com", "token": "errado"}).status_code == 401
+        pipeline.run_all(["finep"]); assert len(cl.get("/api/alerts", params={"email": "ana@x.com", "token": tk}).json()) == 1  # sem duplicar

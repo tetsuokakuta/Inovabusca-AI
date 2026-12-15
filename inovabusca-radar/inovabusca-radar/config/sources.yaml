@@ -1,0 +1,361 @@
+sources:
+- id: petrobras
+  nome: Petrobras Conexões para Inovação
+  esfera: Privado - Empresas & Institutos de P&D
+  uf: Nacional
+  aba_monitorada: Conexões para Inovação > Editais Abertos
+  url_aba: https://conexoesinovacao.petrobras.com.br/editais-abertos
+  ativo: true
+  render: http
+  link_selector: a
+  include: null
+  exclude: null
+  max_itens: 15
+- id: vale-itv
+  nome: Vale Ventures & ITV
+  esfera: Privado - Empresas & Institutos de P&D
+  uf: Nacional
+  aba_monitorada: Inovação Aberta & P&D > Editais Abertos
+  url_aba: https://vale.com/pt/inovacao/editais-abertos
+  ativo: true
+  render: http
+  link_selector: a
+  include: null
+  exclude: null
+  max_itens: 15
+- id: boticario
+  nome: Grupo Boticário / Fundação
+  esfera: Privado - Empresas & Institutos de P&D
+  uf: Nacional
+  aba_monitorada: Pesquisa & Biodiversidade > Editais Abertos
+  url_aba: https://fundacaogrupoboticario.org.br/editais-abertos
+  ativo: true
+  render: http
+  link_selector: a
+  include: null
+  exclude: null
+  max_itens: 15
+- id: natura
+  nome: Natura Campus
+  esfera: Privado - Empresas & Institutos de P&D
+  uf: Nacional
+  aba_monitorada: Chamadas de Bioinovação > Editais Abertos
+  url_aba: https://naturacampus.com.br/chamadas-abertas
+  ativo: true
+  render: http
+  link_selector: a
+  include: null
+  exclude: null
+  max_itens: 15
+- id: itau
+  nome: Itaú Unibanco & Cubo P&D
+  esfera: Privado - Empresas & Institutos de P&D
+  uf: Nacional
+  aba_monitorada: Pesquisa Aplicada & Tech > Editais Abertos
+  url_aba: https://cubo.network/chamadas-pd-abertas
+  ativo: true
+  render: http
+  link_selector: a
+  include: null
+  exclude: null
+  max_itens: 15
+- id: neoenergia
+  nome: Neoenergia / Iberdrola (P&D ANEEL)
+  esfera: Privado - Empresas & Institutos de P&D
+  uf: Nacional
+  aba_monitorada: P&D Regulatório ANEEL > Chamadas Abertas
+  url_aba: https://www.neoenergia.com/inovacao/editais-abertos
+  ativo: true
+  render: http
+  link_selector: a
+  include: null
+  exclude: null
+  max_itens: 15
+- id: basf
+  nome: BASF AgroStart & P&D
+  esfera: Privado - Empresas & Institutos de P&D
+  uf: Nacional
+  aba_monitorada: AgroStart Desafios > Editais Abertos
+  url_aba: https://agrostart.basf.com/editais-abertos
+  ativo: true
+  render: http
+  link_selector: a
+  include: null
+  exclude: null
+  max_itens: 15
+- id: gerdau
+  nome: Gerdau Next & Open Innovation
+  esfera: Privado - Empresas & Institutos de P&D
+  uf: Nacional
+  aba_monitorada: Desafios P&D Industrial > Editais Abertos
+  url_aba: https://gerdaunext.com/editais-abertos
+  ativo: true
+  render: http
+  link_selector: a
+  include: null
+  exclude: null
+  max_itens: 15
+- id: embraer-pd
+  nome: Embraer Open Innovation / P&D
+  esfera: Privado - Empresas & Institutos de P&D
+  uf: Nacional
+  aba_monitorada: Desafios Aeroespaciais > Editais Abertos
+  url_aba: https://embraer.com/inovacao/editais-abertos
+  ativo: true
+  render: http
+  link_selector: a
+  include: null
+  exclude: null
+  max_itens: 15
+- id: weg-ventures
+  nome: Weg Ventures / P&D Industrial
+  esfera: Privado - Empresas & Institutos de P&D
+  uf: Nacional
+  aba_monitorada: Inovação & Eficiência > Editais Abertos
+  url_aba: https://www.weg.net/inovacao/editais-abertos
+  ativo: true
+  render: http
+  link_selector: a
+  include: null
+  exclude: null
+  max_itens: 15
+- id: finep
+  nome: FINEP
+  esfera: Federal
+  uf: Nacional
+  aba_monitorada: 'Chamadas Públicas > Situação: Aberta'
+  url_aba: http://www.finep.gov.br/chamadas-publicas?situacao=aberta
+  ativo: true
+  render: http
+  link_selector: a
+  include: null
+  exclude: null
+  max_itens: 15
+- id: cnpq
+  nome: CNPq
+  esfera: Federal
+  uf: Nacional
+  aba_monitorada: Chamadas Públicas > Abertas
+  url_aba: https://www.gov.br/cnpq/pt-br/acesso-a-informacao/acoes-e-programas/chamadas-publicas#abertas
+  ativo: true
+  render: http
+  link_selector: a
+  include: null
+  exclude: null
+  max_itens: 15
+- id: capes
+  nome: CAPES
+  esfera: Federal
+  uf: Nacional
+  aba_monitorada: Editais e Chamadas > Editais Abertos
+  url_aba: https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/editais-abertos
+  ativo: true
+  render: http
+  link_selector: a
+  include: null
+  exclude: null
+  max_itens: 15
+- id: embrapii
+  nome: Embrapii
+  esfera: Federal
+  uf: Nacional
+  aba_monitorada: Chamadas Públicas > Abertas
+  url_aba: https://embrapii.org.br/chamadas-publicas/#abertas
+  ativo: true
+  render: http
+  link_selector: a
+  include: null
+  exclude: null
+  max_itens: 15
+- id: bndes
+  nome: BNDES
+  esfera: Federal
+  uf: Nacional
+  aba_monitorada: Inovação > Chamadas Vigentes
+  url_aba: https://www.bndes.gov.br/inovacao#chamadas-vigentes
+  ativo: true
+  render: http
+  link_selector: a
+  include: null
+  exclude: null
+  max_itens: 15
+- id: sict-rs
+  nome: SICT-RS
+  esfera: Estadual - Secretarias de Desenvolvimento
+  uf: RS
+  aba_monitorada: Editais e Chamadas > Editais Abertos
+  url_aba: https://sict.rs.gov.br/editais-abertos
+  ativo: true
+  render: http
+  link_selector: a
+  include: null
+  exclude: null
+  max_itens: 15
+- id: sde-sp
+  nome: SDE-SP
+  esfera: Estadual - Secretarias de Desenvolvimento
+  uf: SP
+  aba_monitorada: Inovação e Tecnologia > Editais Abertos
+  url_aba: https://www.desenvolvimentoeconomico.sp.gov.br/editais-abertos
+  ativo: true
+  render: http
+  link_selector: a
+  include: null
+  exclude: null
+  max_itens: 15
+- id: sede-mg
+  nome: SEDE-MG
+  esfera: Estadual - Secretarias de Desenvolvimento
+  uf: MG
+  aba_monitorada: Programas e Editais > Editais Abertos
+  url_aba: https://www.desenvolvimento.mg.gov.br/editais-abertos
+  ativo: true
+  render: http
+  link_selector: a
+  include: null
+  exclude: null
+  max_itens: 15
+- id: sedecti-rj
+  nome: SEDECTI-RJ
+  esfera: Estadual - Secretarias de Desenvolvimento
+  uf: RJ
+  aba_monitorada: Chamadas Públicas > Editais Abertos
+  url_aba: https://www.rj.gov.br/sedecti/editais-abertos
+  ativo: true
+  render: http
+  link_selector: a
+  include: null
+  exclude: null
+  max_itens: 15
+- id: sde-ba
+  nome: SDE-BA
+  esfera: Estadual - Secretarias de Desenvolvimento
+  uf: BA
+  aba_monitorada: Fomento e Inovação > Editais Abertos
+  url_aba: https://www.sde.ba.gov.br/editais-abertos
+  ativo: true
+  render: http
+  link_selector: a
+  include: null
+  exclude: null
+  max_itens: 15
+- id: secti-pe
+  nome: SECTI-PE
+  esfera: Estadual - Secretarias de Desenvolvimento
+  uf: PE
+  aba_monitorada: Editais > Editais Abertos
+  url_aba: https://www.secti.pe.gov.br/editais-abertos
+  ativo: true
+  render: http
+  link_selector: a
+  include: null
+  exclude: null
+  max_itens: 15
+- id: sict-pr
+  nome: SICT-PR
+  esfera: Estadual - Secretarias de Desenvolvimento
+  uf: PR
+  aba_monitorada: Chamadas Públicas > Editais Abertos
+  url_aba: https://www.ciencia.pr.gov.br/editais-abertos
+  ativo: true
+  render: http
+  link_selector: a
+  include: null
+  exclude: null
+  max_itens: 15
+- id: fapergs
+  nome: FAPERGS
+  esfera: Estadual - FAPs
+  uf: RS
+  aba_monitorada: Editais > Editais Abertos
+  url_aba: https://fapergs.rs.gov.br/editais-abertos
+  ativo: true
+  render: http
+  link_selector: a
+  include: null
+  exclude: null
+  max_itens: 15
+- id: fapesp
+  nome: FAPESP
+  esfera: Estadual - FAPs
+  uf: SP
+  aba_monitorada: Oportunidades > Chamadas Abertas
+  url_aba: https://fapesp.br/oportunidades#chamadas-abertas
+  ativo: true
+  render: http
+  link_selector: a
+  include: null
+  exclude: null
+  max_itens: 15
+- id: faperj
+  nome: FAPERJ
+  esfera: Estadual - FAPs
+  uf: RJ
+  aba_monitorada: Editais > Editais Abertos
+  url_aba: https://www.faperj.br/?id=28.5.7#editais-abertos
+  ativo: true
+  render: http
+  link_selector: a
+  include: null
+  exclude: null
+  max_itens: 15
+- id: fapemig
+  nome: FAPEMIG
+  esfera: Estadual - FAPs
+  uf: MG
+  aba_monitorada: Chamadas Abertas e Oportunidades
+  url_aba: https://fapemig.br/pt/chamadas_abertas_oportunidades_fapemig/
+  ativo: true
+  render: http
+  link_selector: a
+  include: null
+  exclude: null
+  max_itens: 15
+- id: faperj
+  nome: FAPERJ
+  esfera: Estadual - FAPs
+  uf: RJ
+  aba_monitorada: Editais > Editais Abertos
+  url_aba: https://www.faperj.br/?id=28.5.7#editais-abertos
+  ativo: true
+  render: http
+  link_selector: a
+  include: null
+  exclude: null
+  max_itens: 15
+- id: fapesc
+  nome: FAPESC
+  esfera: Estadual - FAPs
+  uf: SC
+  aba_monitorada: Chamadas Públicas > Editais Abertos
+  url_aba: https://fapesc.sc.gov.br/chamadas-abertas/
+  ativo: true
+  render: http
+  link_selector: a
+  include: null
+  exclude: null
+  max_itens: 15
+- id: confap
+  nome: CONFAP (Chamadas Nacionais)
+  esfera: Estadual - FAPs
+  uf: Nacional
+  aba_monitorada: Editais > Chamadas Abertas
+  url_aba: https://confap.org.br/news/category/editais/
+  ativo: true
+  render: http
+  link_selector: a
+  include: null
+  exclude: null
+  max_itens: 15
+- id: sebrae
+  nome: Sebrae / SENAI
+  esfera: Sistema S & Parceiros
+  uf: Nacional
+  aba_monitorada: Edital de Inovação > Editais Abertos
+  url_aba: https://www.portaldaindustria.com.br/senai/canais/edital-de-inovacao/#abertos
+  ativo: true
+  render: http
+  link_selector: a
+  include: null
+  exclude: null
+  max_itens: 15

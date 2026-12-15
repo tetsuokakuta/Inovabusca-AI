@@ -1,0 +1,7 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+requests>=2.31
+beautifulsoup4>=4.12
+pypdf>=4.0
+apscheduler>=3.10
+pyyaml>=6.0
