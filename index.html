@@ -398,114 +398,7 @@
       embedHeight: '860'
     };
 
-    const INITIAL_PENDING_CURATION = [
-      {
-        id: 'pend-finep-bio-2026',
-        titulo: 'Chamada Pública FINEP / MCTI — Bioeconomia e Cadeias Sustentáveis da Amazônia e Sul',
-        orgao: 'FINEP',
-        connectorId: 'finep',
-        uf: 'Nacional',
-        esfera: 'Federal',
-        modalidade: 'Subvenção Econômica',
-        status: 'Aberto',
-        duploCheck: {
-          aprovado: true,
-          abaOficialUrl: 'https://www.finep.gov.br/oportunidades',
-          abaNome: 'Chamadas Públicas > Situação: Aberta',
-          check1AbaAbertos: 'Confirmado na aba "Chamadas Abertas" da FINEP',
-          check2VigenciaPdf: 'Vigência validada no PDF (submissão até 21/01/2027)',
-          dataCheck: 'Hoje, 07:10',
-          hashVerificacao: 'SHA256:88f1c20a'
-        },
-        diasRestantes: 38,
-        dataLimite: '2027-01-21',
-        cronograma: [
-          { etapa: 'Abertura do Sistema FAP / FINEP', data: '05/12/2026' },
-          { etapa: 'Data Limite de Submissão Eletrônica', data: '21/01/2027' },
-          { etapa: 'Divulgação do Resultado Preliminar', data: '04/03/2027' }
-        ],
-        tetoProjeto: 2500000,
-        minimoProjeto: 400000,
-        recursoGlobal: 90000000,
-        exigeContrapartidaFinanceira: true,
-        resumoContrapartida: '5% (MPE) a 15% (Média/Grande)',
-        detalhesContrapartida:
-          'Contrapartida financeira obrigatória de 5% para Micro e Pequenas Empresas, 10% para Médias e 15% para Grandes Empresas.',
-        parceriaIct: 'Desejável (bônus de 1,5 ponto na avaliação)',
-        trl: 'TRL 4 a 7',
-        portes: ['ME', 'EPP', 'Média Empresa', 'Grande Empresa'],
-        temas: ['Bioeconomia', 'Insumos Verdes', 'Biotecnologia', 'Sustentabilidade', 'Agronegócio'],
-        resumoObjetivo:
-          'Apoiar o desenvolvimento de bioprodutos, bioinsumos e processos industriais sustentáveis baseados na biodiversidade brasileira com alto potencial de escala comercial.',
-        despesasFinanciaveis: [
-          'Custeio: Reagentes, insumos biológicos e matéria-prima',
-          'Pessoal próprio CLT alocado diretamente no P&D',
-          'Serviços de terceiros (escalonamento piloto e certificações ambientais)'
-        ],
-        pontosAtencao: [
-          'Exige cadastro regular no SisGen caso envolva acesso ao patrimônio genético brasileiro.',
-          'Faturamento mínimo de R$ 1,2 milhão comprovado no último exercício fiscal.'
-        ],
-        parecerCuradorSugerido:
-          'Excelente janela para empresas de biotecnologia e agritech com protótipo laboratorial validado (TRL 4+). Recomendo estruturar parceria com ICT para garantir o bônus de pontuação.',
-        linkPortal: 'https://www.finep.gov.br/oportunidades',
-        linkPdf: 'https://www.finep.gov.br/chamadas-publicas/bioeconomia-2026.pdf',
-        nomeArquivoPdf: 'Edital_FINEP_Bioeconomia_2026.pdf'
-      },
-      {
-        id: 'pend-cnpq-quantum-2026',
-        titulo: 'Chamada CNPq Nº 29/2026 — Inserção de Doutores em Startups de Hardware e Fotônica',
-        orgao: 'CNPq',
-        connectorId: 'cnpq',
-        uf: 'Nacional',
-        esfera: 'Federal',
-        modalidade: 'Bolsas RHAE / MAI-DAI',
-        status: 'Aberto',
-        duploCheck: {
-          aprovado: true,
-          abaOficialUrl:
-            'https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao',
-          abaNome: 'Chamadas Públicas > Abertas',
-          check1AbaAbertos: 'Confirmado na aba "Chamadas Abertas" do CNPq',
-          check2VigenciaPdf: 'Vigência validada no PDF (submissão até 19/01/2027)',
-          dataCheck: 'Hoje, 07:18',
-          hashVerificacao: 'SHA256:51b9e77c'
-        },
-        diasRestantes: 36,
-        dataLimite: '2027-01-19',
-        cronograma: [
-          { etapa: 'Submissão na Plataforma Carlos Chagas', data: '19/01/2027' },
-          { etapa: 'Análise de Mérito Técnico', data: '18/02/2027' }
-        ],
-        tetoProjeto: 380000,
-        minimoProjeto: 100000,
-        recursoGlobal: 30000000,
-        exigeContrapartidaFinanceira: false,
-        resumoContrapartida: 'Isento (100% bolsas SET-A/B)',
-        detalhesContrapartida:
-          'Financiamento integral via bolsas de Desenvolvimento Tecnológico Industrial (SET-A e SET-B) por até 24 meses sem contrapartida financeira.',
-        parceriaIct: 'Opcional (alocação direta na startup)',
-        trl: 'TRL 3 a 6',
-        portes: ['MEI', 'ME', 'EPP'],
-        temas: ['Hardware', 'Fotônica', 'Sensores', 'Semicondutores', 'Deep Tech'],
-        resumoObjetivo:
-          'Acelerar o desenvolvimento de componentes eletrônicos, sensores ópticos e dispositivos de hardware nacional por meio da fixação de doutores em startups.',
-        despesasFinanciaveis: [
-          'Bolsas SET-A (R$ 8.500/mês) e SET-B (R$ 6.500/mês) por 24 meses',
-          'Auxílio bancada para aquisição de componentes eletrônicos de prototipagem'
-        ],
-        pontosAtencao: [
-          'O doutor indicado não pode ser sócio majoritário da empresa proponente.',
-          'Empresa deve possuir CNPJ ativo há pelo menos 6 meses.'
-        ],
-        parecerCuradorSugerido:
-          'Oportunidade de baixíssimo risco financeiro para startups de hardware reduzirem custo de folha sênior em P&D. Atenção à vedação de vínculo societário majoritário do bolsista.',
-        linkPortal:
-          'https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao',
-        linkPdf: 'https://www.gov.br/cnpq/chamada-29-2026-hardware.pdf',
-        nomeArquivoPdf: 'Chamada_CNPq_29_2026_Hardware.pdf'
-      }
-    ];
+    const INITIAL_PENDING_CURATION = [];
 
     const INITIAL_CONNECTORS = [
       // Empresas Privadas & Institutos Corporativos de P&D
@@ -853,66 +746,11 @@
     // FILA DE QUARENTENA (BLOQUEADOS PELO DUPLO CHECK NA ABA EDITAIS ABERTOS)
     // =========================================================================
     const INITIAL_QUARANTINE_ITEMS = [
-      {
-        id: 'q-shell-anp-01',
-        orgao: 'Shell Brasil P&D ANP',
-        uf: 'Nacional',
-        titulo: 'Shell Brasil P&D ANP — Chamada Descarbonização & Captura de Carbono 2026 (Encerrada)',
-        abaVerificada: 'https://www.shell.com.br/inovacao/editais-abertos',
-        check1Status: 'FALHOU (Removido da aba "Editais Abertos" da Shell Brasil)',
-        check2Status: 'FALHOU (Prazo de submissão encerrado em 01/12/2026)',
-        motivoBloqueio: 'Chamada privada de P&D regulado encerrada e fora da aba de editais abertos.',
-        timestamp: 'Hoje, 06:01',
-        acaoTomada: 'Não Publicado (Bloqueado)'
-      },
-      {
-        id: 'q-natura-2025-02',
-        orgao: 'Natura Campus',
-        uf: 'Nacional',
-        titulo: 'Natura Campus — Edital 2025 Embalagens Regenerativas & Economia Circular (Encerrado)',
-        abaVerificada: 'https://naturacampus.com.br/',
-        check1Status: 'FALHOU (Movido para histórico de chamadas anteriores)',
-        check2Status: 'FALHOU (Ciclo 2025/2026 encerrado; projetos já contratados)',
-        motivoBloqueio: 'Ausente da aba "Chamadas Abertas" e vigência encerrada.',
-        timestamp: 'Hoje, 05:56',
-        acaoTomada: 'Não Publicado (Bloqueado)'
-      },
-      {
-        id: 'q-sdece-03',
-        orgao: 'SDE-CE',
-        uf: 'CE',
-        titulo: 'Edital SDE-CE Nº 07/2026 — Hub de Hidrogênio Verde e Energias Renováveis do Pecém',
-        abaVerificada: 'https://www.sde.ce.gov.br/editais-abertos',
-        check1Status: 'FALHOU (Removido da aba "Editais Abertos" da SDE-CE)',
-        check2Status: 'FALHOU (Prazo de submissão encerrado em 05/12/2026)',
-        motivoBloqueio: 'Edital estadual encerrado e ausente da aba de editais abertos.',
-        timestamp: 'Hoje, 06:42',
-        acaoTomada: 'Não Publicado (Bloqueado)'
-      },
-      {
-        id: 'q-finep-04',
-        orgao: 'FINEP',
-        uf: 'Nacional',
-        titulo: 'Chamada Pública FINEP / MCTI — Tecnologias Quânticas e Fotônica 2026',
-        abaVerificada: 'https://www.finep.gov.br/oportunidades',
-        check1Status: 'FALHOU (Listada apenas na aba "Encerradas")',
-        check2Status: 'FALHOU (Prazo encerrado em 28/11/2026)',
-        motivoBloqueio: 'Ausente da aba "Chamadas Abertas" e prazo final expirado.',
-        timestamp: 'Hoje, 06:08',
-        acaoTomada: 'Não Publicado (Bloqueado)'
-      },
-      {
-        id: 'q-fapesc-05',
-        orgao: 'FAPESC',
-        uf: 'SC',
-        titulo: 'Edital de Chamada Pública FAPESC Nº 14/2026 — Mulheres na Inovação SC',
-        abaVerificada: 'https://fapesc.sc.gov.br/chamadas-abertas/',
-        check1Status: 'FALHOU (Aba "Editais Abertos" sem registros vigentes)',
-        check2Status: 'FALHOU (Status: Homologação de Resultado Final)',
-        motivoBloqueio: 'Portal sem editais abertos na aba oficial; chamada em fase de resultado.',
-        timestamp: 'Hoje, 06:55',
-        acaoTomada: 'Não Publicado (Bloqueado)'
-      }
+      { id: 'q-finep-mineral', orgao: 'FINEP', uf: 'Nacional', titulo: 'FINEP Mais Inovação Brasil, Rodada 2 — Transformação Mineral', abaVerificada: 'https://www.finep.gov.br/oportunidades', check1Status: 'PASSOU (ainda listada como aberta na fonte)', check2Status: 'FALHOU (Prazo encerrado em 30/11/2026)', motivoBloqueio: 'A fonte mantém a chamada na lista de abertas, mas o prazo de submissão já venceu.', timestamp: '15/12/2026', acaoTomada: 'Não Publicado (Bloqueado)' },
+      { id: 'q-finep-semic', orgao: 'FINEP', uf: 'Nacional', titulo: 'FINEP Mais Inovação Brasil, Rodada 2 — Semicondutores', abaVerificada: 'https://www.finep.gov.br/oportunidades', check1Status: 'PASSOU (ainda listada como aberta na fonte)', check2Status: 'FALHOU (Prazo encerrado em 25/11/2026)', motivoBloqueio: 'A fonte mantém a chamada na lista de abertas, mas o prazo de submissão já venceu.', timestamp: '15/12/2026', acaoTomada: 'Não Publicado (Bloqueado)' },
+      { id: 'q-finep-coop-ict', orgao: 'FINEP', uf: 'Nacional', titulo: 'FINEP COOPERAMAIS Tecnologia — ICT', abaVerificada: 'https://www.finep.gov.br/oportunidades', check1Status: 'PASSOU (ainda listada como aberta na fonte)', check2Status: 'FALHOU (Prazo encerrado em 11/12/2026)', motivoBloqueio: 'A fonte mantém a chamada na lista de abertas, mas o prazo de submissão já venceu.', timestamp: '15/12/2026', acaoTomada: 'Não Publicado (Bloqueado)' },
+      { id: 'q-cnpq-arc', orgao: 'CNPq', uf: 'Nacional', titulo: 'Chamada CNPq 34/2026 — Auxílio à Promoção de Eventos Científicos (ARC)', abaVerificada: 'https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao', check1Status: 'PASSOU (ainda listada como aberta na fonte)', check2Status: 'FALHOU (Prazo encerrado em 04/12/2026)', motivoBloqueio: 'A fonte mantém a chamada na lista de abertas, mas o prazo de submissão já venceu.', timestamp: '15/12/2026', acaoTomada: 'Não Publicado (Bloqueado)' },
+      { id: 'q-fapesp-edu', orgao: 'FAPESP', uf: 'SP', titulo: 'FAPESP PIPE Jornada Tecnológica — Tecnologias Educacionais, Fase 1', abaVerificada: 'https://fapesp.br/chamadas/', check1Status: 'PASSOU (ainda listada como aberta na fonte)', check2Status: 'FALHOU (Prazo encerrado em 12/11/2026)', motivoBloqueio: 'A fonte mantém a chamada na lista de abertas, mas o prazo de submissão já venceu.', timestamp: '15/12/2026', acaoTomada: 'Não Publicado (Bloqueado)' }
     ];
 
     // =========================================================================
@@ -922,6 +760,1025 @@
     const diasAte = (iso) => Math.max(0, Math.ceil((new Date(`${iso}T23:59:59`) - new Date()) / 86400000));
 
     const INITIAL_EDITAIS = [
+      // FINEP, CNPq e FAPs — dados reais, conferidos na fonte em 15/12/2026
+      {
+        id: "finep-cooperamais-empresas",
+        titulo: "FINEP COOPERAMAIS Brasil Tecnologias — Empresas",
+        orgao: "FINEP",
+        connectorId: "finep",
+        uf: "Nacional",
+        esfera: "Federal",
+        modalidade: "Subvenção Econômica",
+        status: "Aberto",
+        conferidoEm: "15/12/2026",
+        duploCheck: {
+          aprovado: true,
+          abaOficialUrl: "https://www.finep.gov.br/oportunidades",
+          abaNome: "Oportunidades > Inscrição Aberta",
+          check1AbaAbertos: "Consta como aberta no site da FINEP",
+          check2VigenciaPdf: "Submissão até 30/04/2027",
+          dataCheck: "15/12/2026",
+          hashVerificacao: "Conferido na fonte"
+        },
+        diasRestantes: diasAte('2027-04-30'),
+        dataLimite: "2027-04-30",
+        cronograma: [
+          {
+            etapa: "Publicação",
+            data: "22/09/2026"
+          },
+          {
+            etapa: "Data limite de submissão (17h)",
+            data: "30/04/2027"
+          }
+        ],
+        tetoProjeto: 20000000,
+        minimoProjeto: 5000000,
+        recursoGlobal: 120000000,
+        exigeContrapartidaFinanceira: true,
+        resumoContrapartida: "Financeira, conforme a receita",
+        detalhesContrapartida: "Contrapartida financeira com percentual definido pela receita bruta da empresa. Conferir o regulamento.",
+        parceriaIct: "Desejável; parceria com cooperativa do CAF é obrigatória",
+        trl: "Não informado",
+        portes: [
+          "ME",
+          "EPP",
+          "Média Empresa",
+          "Grande Empresa"
+        ],
+        temas: [
+          "Agricultura Familiar",
+          "Agroindústria",
+          "Máquinas e Equipamentos",
+          "AgroTech"
+        ],
+        resumoObjetivo: "Subvenção a empresas que desenvolvam produtos ou processos inovadores para a agroindústria, em parceria com cooperativas da agricultura familiar.",
+        despesasFinanciaveis: [
+          "Conferir as despesas apoiáveis no regulamento da chamada"
+        ],
+        pontosAtencao: [
+          "Cooperativa parceira deve estar no CAF e ter ao menos 70% de agricultores familiares entre os associados.",
+          "Fluxo contínuo até o prazo: os recursos podem se esgotar antes.",
+          "Limites de R$ 5 mi a R$ 20 mi divulgados por fontes secundárias: confirmar no Anexo 1 do regulamento."
+        ],
+        linkPortal: "https://www.finep.gov.br/l/1060720",
+        linkPdf: "https://www.finep.gov.br/l/1060720",
+        nomeArquivoPdf: "Ficha_finep_cooperamais_empresas.pdf"
+      },
+      {
+        id: "finep-proninc-2026",
+        titulo: "FINEP Proninc 2026 — Tecnologias e Inovação Social em Economia Solidária",
+        orgao: "FINEP",
+        connectorId: "finep",
+        uf: "Nacional",
+        esfera: "Federal",
+        modalidade: "Auxílio à Pesquisa",
+        status: "Aberto",
+        conferidoEm: "15/12/2026",
+        duploCheck: {
+          aprovado: true,
+          abaOficialUrl: "https://www.finep.gov.br/oportunidades",
+          abaNome: "Oportunidades > Inscrição Aberta",
+          check1AbaAbertos: "Consta como aberta no site da FINEP",
+          check2VigenciaPdf: "Submissão até 14/01/2027",
+          dataCheck: "15/12/2026",
+          hashVerificacao: "Conferido na fonte"
+        },
+        diasRestantes: diasAte('2027-01-14'),
+        dataLimite: "2027-01-14",
+        cronograma: [
+          {
+            etapa: "Fim do cadastro no SISGON",
+            data: "17/11/2026"
+          },
+          {
+            etapa: "Data limite da proposta (17h)",
+            data: "14/01/2027"
+          },
+          {
+            etapa: "Resultado final de mérito",
+            data: "A partir de 10/06/2027"
+          }
+        ],
+        tetoProjeto: 5000000,
+        minimoProjeto: 2000000,
+        recursoGlobal: 100000000,
+        exigeContrapartidaFinanceira: false,
+        resumoContrapartida: "Isenta para ICT federal e privada",
+        detalhesContrapartida: "ICTs federais e privadas sem fins lucrativos são isentas. Convenentes estaduais, municipais e do DF têm contrapartida financeira.",
+        parceriaIct: "Executora deve ser ICT, com incubadora de cooperativas (ITCP) e NIT",
+        trl: "Não informado",
+        portes: [
+          "ICT / Pesquisador"
+        ],
+        temas: [
+          "Economia Solidária",
+          "Inovação Social",
+          "Energias Renováveis",
+          "Saneamento",
+          "Agroecologia"
+        ],
+        resumoObjetivo: "Apoio não reembolsável a projetos de ICTs que desenvolvam ou adaptem tecnologias para empreendimentos da economia solidária, em até 36 meses.",
+        despesasFinanciaveis: [
+          "Pagamento de pessoal, até 30% do valor solicitado",
+          "Diárias e passagens, até 10% da proposta"
+        ],
+        pontosAtencao: [
+          "O cadastro das instituições no SISGON encerrou em 17/11/2026: só segue quem já se cadastrou.",
+          "Exige atuação conjunta de ITCP e NIT."
+        ],
+        linkPortal: "https://www.finep.gov.br/l/1057230",
+        linkPdf: "https://www.finep.gov.br/l/1057230",
+        nomeArquivoPdf: "Ficha_finep_proninc_2026.pdf"
+      },
+      {
+        id: "finep-pesquisa-clinica-sus",
+        titulo: "FINEP — Pesquisa Não Clínica e Clínica Estratégica para o SUS",
+        orgao: "FINEP",
+        connectorId: "finep",
+        uf: "Nacional",
+        esfera: "Federal",
+        modalidade: "Auxílio à Pesquisa",
+        status: "Aberto",
+        conferidoEm: "15/12/2026",
+        duploCheck: {
+          aprovado: true,
+          abaOficialUrl: "https://www.finep.gov.br/oportunidades",
+          abaNome: "Oportunidades > Inscrição Aberta",
+          check1AbaAbertos: "Consta como aberta no site da FINEP",
+          check2VigenciaPdf: "Submissão até 04/03/2027",
+          dataCheck: "15/12/2026",
+          hashVerificacao: "Conferido na fonte"
+        },
+        diasRestantes: diasAte('2027-03-04'),
+        dataLimite: "2027-03-04",
+        cronograma: [
+          {
+            etapa: "Fim do cadastro no SISGON (18h)",
+            data: "15/01/2027"
+          },
+          {
+            etapa: "Data limite da proposta",
+            data: "04/03/2027"
+          }
+        ],
+        tetoProjeto: 20000000,
+        minimoProjeto: 5000000,
+        recursoGlobal: 120000000,
+        exigeContrapartidaFinanceira: true,
+        resumoContrapartida: "Ver edital",
+        detalhesContrapartida: "As regras de contrapartida variam conforme a instituição. Conferir o edital.",
+        parceriaIct: "Proponente deve ser ICT; empresas entram como cofinanciadoras",
+        trl: "Não informado",
+        portes: [
+          "ICT / Pesquisador"
+        ],
+        temas: [
+          "Saúde",
+          "Biotecnologia",
+          "Ensaios Clínicos",
+          "Inteligência Artificial"
+        ],
+        resumoObjetivo: "Recursos não reembolsáveis para plataformas não clínicas (até R$ 15 mi), ensaios clínicos de fases 1 e 2 (até R$ 20 mi) e IA aplicada a estudos clínicos (até R$ 10 mi).",
+        despesasFinanciaveis: [
+          "Desenvolvimento não clínico de medicamentos",
+          "Ensaios clínicos de fases 1 e 2",
+          "Ferramentas digitais e IA para estudos clínicos"
+        ],
+        pontosAtencao: [
+          "O cadastro na plataforma SISGON deve ser enviado até 15/01/2027, às 18h.",
+          "Ao menos 30% dos recursos vão para Norte, Nordeste e Centro-Oeste."
+        ],
+        linkPortal: "https://www.finep.gov.br/l/1171625",
+        linkPdf: "https://www.finep.gov.br/l/1171625",
+        nomeArquivoPdf: "Ficha_finep_pesquisa_clinica_sus.pdf"
+      },
+      {
+        id: "finep-inovacred",
+        titulo: "FINEP Inovacred — Crédito para Inovação em Empresas",
+        orgao: "FINEP",
+        connectorId: "finep",
+        uf: "Nacional",
+        esfera: "Federal",
+        modalidade: "Crédito Subvencionado",
+        status: "Aberto",
+        conferidoEm: "15/12/2026",
+        duploCheck: {
+          aprovado: true,
+          abaOficialUrl: "https://www.finep.gov.br/oportunidades",
+          abaNome: "Oportunidades > Inscrição Aberta",
+          check1AbaAbertos: "Consta como aberta no site da FINEP",
+          check2VigenciaPdf: "Linha de crédito contínua, sem data limite informada",
+          dataCheck: "15/12/2026",
+          hashVerificacao: "Conferido na fonte"
+        },
+        diasRestantes: 9999,
+        dataLimite: "Fluxo contínuo",
+        cronograma: [
+          {
+            etapa: "Solicitação",
+            data: "Contínua, pelos agentes parceiros"
+          }
+        ],
+        tetoProjeto: 30000000,
+        minimoProjeto: 0,
+        recursoGlobal: 0,
+        exigeContrapartidaFinanceira: false,
+        resumoContrapartida: "Crédito reembolsável",
+        detalhesContrapartida: "É financiamento, não subvenção: o valor é devolvido com juros.",
+        parceriaIct: "Não informada",
+        trl: "Não informado",
+        portes: [
+          "ME",
+          "EPP",
+          "Média Empresa"
+        ],
+        temas: [
+          "Inovação Empresarial",
+          "Crédito",
+          "Indústria 4.0"
+        ],
+        resumoObjetivo: "Financiamento de atividades inovativas de empresas brasileiras, em projetos de até R$ 30 milhões, com taxa informada de TR + 6,068% a 6,605% ao ano.",
+        despesasFinanciaveis: [
+          "Atividades de inovação previstas no plano da empresa"
+        ],
+        pontosAtencao: [
+          "Operação indireta: a contratação é feita com os agentes financeiros parceiros da FINEP.",
+          "Taxas podem mudar; confirmar com o agente."
+        ],
+        linkPortal: "https://www.finep.gov.br/oportunidades",
+        linkPdf: "https://www.finep.gov.br/oportunidades",
+        nomeArquivoPdf: "Ficha_finep_inovacred.pdf",
+        fluxoContinuo: true
+      },
+      {
+        id: "cnpq-39-2026",
+        titulo: "Chamada CNPq/Embrapii 39/2026 — Mestrado e Doutorado para Inovação (MAI/DAI)",
+        orgao: "CNPq",
+        connectorId: "cnpq",
+        uf: "Nacional",
+        esfera: "Federal",
+        modalidade: "Bolsas RHAE / MAI-DAI",
+        status: "Aberto",
+        conferidoEm: "15/12/2026",
+        duploCheck: {
+          aprovado: true,
+          abaOficialUrl: "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+          abaNome: "Chamadas > Abertas para Submissão",
+          check1AbaAbertos: "Consta como aberta no site do CNPq",
+          check2VigenciaPdf: "Submissão até 12/02/2027",
+          dataCheck: "15/12/2026",
+          hashVerificacao: "Conferido na fonte"
+        },
+        diasRestantes: diasAte('2027-02-12'),
+        dataLimite: "2027-02-12",
+        cronograma: [
+          {
+            etapa: "Início das submissões",
+            data: "02/12/2026"
+          },
+          {
+            etapa: "Data limite de submissão (23h59)",
+            data: "12/02/2027"
+          },
+          {
+            etapa: "Decisão final",
+            data: "Abril de 2027"
+          }
+        ],
+        tetoProjeto: 0,
+        minimoProjeto: 0,
+        recursoGlobal: 8875776,
+        exigeContrapartidaFinanceira: true,
+        resumoContrapartida: "Empresa: a partir de R$ 50,4 mil por bolsa",
+        detalhesContrapartida: "A empresa parceira aporta no mínimo R$ 50.400,00 por bolsa de mestrado e R$ 171.494,40 por bolsa de doutorado, em dinheiro.",
+        parceriaIct: "Obrigatória: proposta parte de Unidade Embrapii ou Centro de Competência",
+        trl: "Não informado",
+        portes: [
+          "ICT / Pesquisador"
+        ],
+        temas: [
+          "Formação de Recursos Humanos",
+          "P&D Empresarial",
+          "Inovação Industrial"
+        ],
+        resumoObjetivo: "Bolsas de mestrado e doutorado em projetos de interesse de empresas parceiras, executados em Unidades Embrapii e Centros de Competência.",
+        despesasFinanciaveis: [
+          "Até 4 bolsas de mestrado (24 meses)",
+          "Até 4 bolsas de doutorado (48 meses)"
+        ],
+        pontosAtencao: [
+          "Apenas uma proposta por estrutura credenciada.",
+          "Contrapartida não financeira não é aceita."
+        ],
+        linkPortal: "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/chamada-publica-cnpq-N-39-2026",
+        linkPdf: "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/ChamadaPblica39_2026CNPqEmbrapii.pdf",
+        nomeArquivoPdf: "Ficha_cnpq_39_2026.pdf"
+      },
+      {
+        id: "cnpq-27-2026",
+        titulo: "Chamada CNPq/MCTI/FNDCT CT-HIDRO 27/2026 — Vulnerabilidades em Eventos Climáticos Extremos",
+        orgao: "CNPq",
+        connectorId: "cnpq",
+        uf: "Nacional",
+        esfera: "Federal",
+        modalidade: "Auxílio à Pesquisa",
+        status: "Aberto",
+        conferidoEm: "15/12/2026",
+        duploCheck: {
+          aprovado: true,
+          abaOficialUrl: "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+          abaNome: "Chamadas > Abertas para Submissão",
+          check1AbaAbertos: "Consta como aberta no site do CNPq",
+          check2VigenciaPdf: "Submissão até 01/02/2027",
+          dataCheck: "15/12/2026",
+          hashVerificacao: "Conferido na fonte"
+        },
+        diasRestantes: diasAte('2027-02-01'),
+        dataLimite: "2027-02-01",
+        cronograma: [
+          {
+            etapa: "Início das submissões",
+            data: "04/12/2026"
+          },
+          {
+            etapa: "Data limite de submissão (18h30)",
+            data: "01/02/2027"
+          },
+          {
+            etapa: "Decisão final",
+            data: "25/05/2027"
+          }
+        ],
+        tetoProjeto: 5000000,
+        minimoProjeto: 2000000,
+        recursoGlobal: 150900000,
+        exigeContrapartidaFinanceira: false,
+        resumoContrapartida: "Infraestrutura da executora",
+        detalhesContrapartida: "Não exige aporte financeiro da prefeitura. Contas de consumo e obras civis ficam com a instituição executora.",
+        parceriaIct: "Obrigatória: rede com outra instituição de PD&I e município",
+        trl: "Não informado",
+        portes: [
+          "ICT / Pesquisador"
+        ],
+        temas: [
+          "Mudanças Climáticas",
+          "Recursos Hídricos",
+          "Gestão de Riscos",
+          "Cidades"
+        ],
+        resumoObjetivo: "Projetos de PD&I que dimensionem vulnerabilidades locais a eventos climáticos extremos e desenvolvam soluções, em consórcio entre academia e municípios.",
+        despesasFinanciaveis: [
+          "Material de consumo, serviços de terceiros, diárias e passagens",
+          "Equipamentos e material permanente",
+          "Bolsas em modalidades do CNPq"
+        ],
+        pontosAtencao: [
+          "Coordenador deve ser doutor com vínculo com a instituição executora.",
+          "Cada proponente pode enviar uma só proposta.",
+          "Falta de documento obrigatório leva ao indeferimento."
+        ],
+        linkPortal: "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/chamada-publica-cnpq-N-27-2026",
+        linkPdf: "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/Chamada_27_2026___Vulnerabilidades.pdf",
+        nomeArquivoPdf: "Ficha_cnpq_27_2026.pdf"
+      },
+      {
+        id: "cnpq-32-2026",
+        titulo: "Chamada MCTI/CNPq/ANR 32/2026 — Cooperação Brasil–França em Saúde e Tecnologias Digitais",
+        orgao: "CNPq",
+        connectorId: "cnpq",
+        uf: "Nacional",
+        esfera: "Federal",
+        modalidade: "Auxílio à Pesquisa",
+        status: "Aberto",
+        conferidoEm: "15/12/2026",
+        duploCheck: {
+          aprovado: true,
+          abaOficialUrl: "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+          abaNome: "Chamadas > Abertas para Submissão",
+          check1AbaAbertos: "Consta como aberta no site do CNPq",
+          check2VigenciaPdf: "Submissão até 31/03/2027",
+          dataCheck: "15/12/2026",
+          hashVerificacao: "Conferido na fonte"
+        },
+        diasRestantes: diasAte('2027-03-31'),
+        dataLimite: "2027-03-31",
+        cronograma: [
+          {
+            etapa: "Data limite de submissão (23h59)",
+            data: "31/03/2027"
+          },
+          {
+            etapa: "Resultado",
+            data: "A partir de outubro de 2027"
+          }
+        ],
+        tetoProjeto: 1500000,
+        minimoProjeto: 0,
+        recursoGlobal: 6000000,
+        exigeContrapartidaFinanceira: false,
+        resumoContrapartida: "Infraestrutura da instituição",
+        detalhesContrapartida: "Despesas de rotina e obras civis são contrapartida da instituição. Cada agência financia a equipe do seu país.",
+        parceriaIct: "Projeto conjunto com grupo de pesquisa francês",
+        trl: "Não informado",
+        portes: [
+          "ICT / Pesquisador",
+          "Média Empresa",
+          "Grande Empresa"
+        ],
+        temas: [
+          "Saúde",
+          "Tecnologias Quânticas",
+          "Computação de Alto Desempenho",
+          "Cooperação Internacional"
+        ],
+        resumoObjetivo: "Seleção de até 4 projetos conjuntos entre grupos brasileiros e franceses em Uma Só Saúde e no contínuo digital, incluindo tecnologias quânticas.",
+        despesasFinanciaveis: [
+          "Material de consumo e serviços de terceiros",
+          "Missões Brasil–França de até 15 dias"
+        ],
+        pontosAtencao: [
+          "Coordenador deve ser doutor com vínculo com a instituição executora.",
+          "Execução de no máximo 48 meses, sem prorrogação."
+        ],
+        linkPortal: "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-32-2026/chamada-publica-cnpq-N-32-2026",
+        linkPdf: "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-32-2026/ChamadaPblicaANR322026_2766435.pdf",
+        nomeArquivoPdf: "Ficha_cnpq_32_2026.pdf"
+      },
+      {
+        id: "cnpq-37-2026",
+        titulo: "Chamada MCTI/CNPq/CISB/SAAB 37/2026 — Bolsas Brasil–Suécia",
+        orgao: "CNPq",
+        connectorId: "cnpq",
+        uf: "Nacional",
+        esfera: "Federal",
+        modalidade: "Bolsas RHAE / MAI-DAI",
+        status: "Aberto",
+        conferidoEm: "15/12/2026",
+        duploCheck: {
+          aprovado: true,
+          abaOficialUrl: "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+          abaNome: "Chamadas > Abertas para Submissão",
+          check1AbaAbertos: "Consta como aberta no site do CNPq",
+          check2VigenciaPdf: "Submissão até 12/03/2027",
+          dataCheck: "15/12/2026",
+          hashVerificacao: "Conferido na fonte"
+        },
+        diasRestantes: diasAte('2027-03-12'),
+        dataLimite: "2027-03-12",
+        cronograma: [
+          {
+            etapa: "Início das submissões",
+            data: "11/11/2026"
+          },
+          {
+            etapa: "Data limite de submissão (23h59)",
+            data: "12/03/2027"
+          },
+          {
+            etapa: "Decisão final",
+            data: "Julho de 2027"
+          }
+        ],
+        tetoProjeto: 0,
+        minimoProjeto: 0,
+        recursoGlobal: 1500000,
+        exigeContrapartidaFinanceira: false,
+        resumoContrapartida: "Não exige do proponente",
+        detalhesContrapartida: "O CISB, com apoio da SAAB, concede adicional de 50% sobre a mensalidade das bolsas.",
+        parceriaIct: "Estágio de pesquisa na Suécia",
+        trl: "Não informado",
+        portes: [
+          "ICT / Pesquisador"
+        ],
+        temas: [
+          "Aeronáutica",
+          "Sistemas Autônomos",
+          "Materiais",
+          "Cooperação Internacional"
+        ],
+        resumoObjetivo: "Bolsas para parte do doutorado (até 3) ou pós-doutorado (até 7) na Suécia, em áreas como sistemas autônomos, engenharia aeronáutica e materiais.",
+        despesasFinanciaveis: [
+          "Bolsas de doutorado-sanduíche e de pós-doutorado no exterior"
+        ],
+        pontosAtencao: [
+          "Anexo da proposta deve estar todo em inglês e incluir concordância da SAAB AB.",
+          "Entrevista obrigatória na avaliação."
+        ],
+        linkPortal: "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-37-2026/chamada-publica-cnpq-N-37-2026",
+        linkPdf: "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-37-2026/chamadapublica372026_2829991.pdf",
+        nomeArquivoPdf: "Ficha_cnpq_37_2026.pdf"
+      },
+      {
+        id: "fapergs-08-2026",
+        titulo: "Edital FAPERGS 08/2026 — Auxílio Recém-Doutor ou Recém-Contratado (ARD/ARC)",
+        orgao: "FAPERGS",
+        connectorId: "fapergs",
+        uf: "RS",
+        esfera: "Estadual - FAPs",
+        modalidade: "Auxílio à Pesquisa",
+        status: "Aberto",
+        conferidoEm: "15/12/2026",
+        duploCheck: {
+          aprovado: true,
+          abaOficialUrl: "https://fapergs.rs.gov.br/abertos",
+          abaNome: "Editais Abertos",
+          check1AbaAbertos: "Consta como aberta no site da FAPERGS",
+          check2VigenciaPdf: "Submissão até 30/04/2027",
+          dataCheck: "15/12/2026",
+          hashVerificacao: "Conferido na fonte"
+        },
+        diasRestantes: diasAte('2027-04-30'),
+        dataLimite: "2027-04-30",
+        cronograma: [
+          {
+            etapa: "Submissão pelo SigFapergs",
+            data: "16/12/2026 a 30/04/2027"
+          },
+          {
+            etapa: "Resultado final",
+            data: "A partir de 02/07/2027"
+          }
+        ],
+        tetoProjeto: 50000,
+        minimoProjeto: 0,
+        recursoGlobal: 6500000,
+        exigeContrapartidaFinanceira: false,
+        resumoContrapartida: "Material e pessoal da ICT",
+        detalhesContrapartida: "A ICT copartícipe oferece contrapartida em recursos materiais e humanos.",
+        parceriaIct: "Proponente deve ter vínculo efetivo com ICT do RS",
+        trl: "Não informado",
+        portes: [
+          "ICT / Pesquisador"
+        ],
+        temas: [
+          "Pesquisa Científica",
+          "Jovens Doutores",
+          "Tecnologia e Inovação"
+        ],
+        resumoObjetivo: "Apoio a projetos de pesquisa coordenados por doutores titulados ou contratados a partir de 2021 em ICTs do Rio Grande do Sul.",
+        despesasFinanciaveis: [
+          "Material de consumo, serviços de terceiros, diárias e passagens",
+          "Bolsas de iniciação científica, até 20 meses",
+          "Equipamentos específicos da pesquisa"
+        ],
+        pontosAtencao: [
+          "Não pode ter coordenado projeto em edições anteriores de ARD, ARD/ARC ou PqG.",
+          "Submissões abrem em 16/12/2026."
+        ],
+        linkPortal: "https://fapergs.rs.gov.br/edital-fapergs-08-2026-auxilio-recem-doutor-ou-recem-contratado-ard-arc",
+        linkPdf: "https://fapergs.rs.gov.br/upload/arquivos/202612/15093858-edital-fapergs-08-2026-ard-arc.pdf",
+        nomeArquivoPdf: "Ficha_fapergs_08_2026.pdf"
+      },
+      {
+        id: "fapemig-18-2026",
+        titulo: "Chamada FAPEMIG/SEDE 18/2026 — HubMG Gov: Desafios Públicos por Inovação Aberta",
+        orgao: "FAPEMIG",
+        connectorId: "fapemig",
+        uf: "MG",
+        esfera: "Estadual - FAPs",
+        modalidade: "Inovação Aberta / Sandbox",
+        status: "Aberto",
+        conferidoEm: "15/12/2026",
+        duploCheck: {
+          aprovado: true,
+          abaOficialUrl: "https://fapemig.br/oportunidades/chamadas-e-editais",
+          abaNome: "Chamadas e Editais",
+          check1AbaAbertos: "Consta como aberta no site da FAPEMIG",
+          check2VigenciaPdf: "Submissão até 21/12/2026",
+          dataCheck: "15/12/2026",
+          hashVerificacao: "Conferido na fonte"
+        },
+        diasRestantes: diasAte('2026-12-21'),
+        dataLimite: "2026-12-21",
+        cronograma: [
+          {
+            etapa: "Envio da proposta ao órgão demandante",
+            data: "21/12/2026"
+          },
+          {
+            etapa: "Manifestação de Interesse do órgão",
+            data: "05/01/2027"
+          },
+          {
+            etapa: "Submissão eletrônica na FAPEMIG",
+            data: "18/01/2027"
+          },
+          {
+            etapa: "Resultado (previsão)",
+            data: "27/04/2027"
+          }
+        ],
+        tetoProjeto: 2000000,
+        minimoProjeto: 0,
+        recursoGlobal: 20000000,
+        exigeContrapartidaFinanceira: true,
+        resumoContrapartida: "10%",
+        detalhesContrapartida: "Contrapartida de 10% nas duas categorias.",
+        parceriaIct: "Opcional: ICTs mineiras também podem propor",
+        trl: "Não informado",
+        portes: [
+          "ME",
+          "EPP",
+          "Média Empresa",
+          "Grande Empresa",
+          "ICT / Pesquisador"
+        ],
+        temas: [
+          "Govtech",
+          "Setor Público",
+          "Inovação Aberta"
+        ],
+        resumoObjetivo: "Financia pesquisa (até R$ 1 milhão) ou desenvolvimento tecnológico (até R$ 2 milhões) para resolver desafios de órgãos públicos de Minas Gerais.",
+        despesasFinanciaveis: [
+          "Equipamentos, material de consumo e software",
+          "Serviços de terceiros e bolsas",
+          "Diárias, passagens e propriedade intelectual"
+        ],
+        pontosAtencao: [
+          "Até 21/12/2026 a proposta vai ao órgão demandante; a submissão eletrônica na FAPEMIG vai até 18/01/2027.",
+          "Exige Manifestação de Interesse do órgão responsável pelo desafio."
+        ],
+        linkPortal: "https://fapemig.br/oportunidades/chamadas-e-editais/chamada-fapemig-sede-018-2026-hubmg-gov-resolucao-de-desafios-publicos-por-meio-de-inovacao-aberta",
+        linkPdf: "https://fapemig.br/oportunidades/chamadas-e-editais/chamada-fapemig-sede-018-2026-hubmg-gov-resolucao-de-desafios-publicos-por-meio-de-inovacao-aberta",
+        nomeArquivoPdf: "Ficha_fapemig_18_2026.pdf"
+      },
+      {
+        id: "fapemig-19-2026",
+        titulo: "Chamada FAPEMIG 19/2026 — Minas para o Mundo: Internacionalização da CT&I",
+        orgao: "FAPEMIG",
+        connectorId: "fapemig",
+        uf: "MG",
+        esfera: "Estadual - FAPs",
+        modalidade: "Auxílio à Pesquisa",
+        status: "Aberto",
+        conferidoEm: "15/12/2026",
+        duploCheck: {
+          aprovado: true,
+          abaOficialUrl: "https://fapemig.br/oportunidades/chamadas-e-editais",
+          abaNome: "Chamadas e Editais",
+          check1AbaAbertos: "Consta como aberta no site da FAPEMIG",
+          check2VigenciaPdf: "Submissão até 12/02/2027",
+          dataCheck: "15/12/2026",
+          hashVerificacao: "Conferido na fonte"
+        },
+        diasRestantes: diasAte('2027-02-12'),
+        dataLimite: "2027-02-12",
+        cronograma: [
+          {
+            etapa: "Lançamento",
+            data: "16/11/2026"
+          },
+          {
+            etapa: "Data limite de submissão",
+            data: "12/02/2027"
+          },
+          {
+            etapa: "Resultado (previsão)",
+            data: "14/05/2027"
+          }
+        ],
+        tetoProjeto: 6000000,
+        minimoProjeto: 1000000,
+        recursoGlobal: 80000000,
+        exigeContrapartidaFinanceira: false,
+        resumoContrapartida: "Ver chamada",
+        detalhesContrapartida: "Regras de contrapartida a conferir na chamada.",
+        parceriaIct: "Proponente deve ser ICT de Minas Gerais",
+        trl: "Não informado",
+        portes: [
+          "ICT / Pesquisador"
+        ],
+        temas: [
+          "Internacionalização",
+          "Cooperação Internacional",
+          "Pós-Graduação"
+        ],
+        resumoObjetivo: "Projetos institucionais de internacionalização de ICTs mineiras para 2027 a 2031, com R$ 1 milhão a R$ 6 milhões por proposta, conforme o porte.",
+        despesasFinanciaveis: [
+          "Bolsas e demais itens previstos na chamada"
+        ],
+        pontosAtencao: [
+          "Cada instituição apresenta uma única proposta, na categoria do seu porte.",
+          "Projetos de até 48 meses."
+        ],
+        linkPortal: "https://fapemig.br/oportunidades/chamadas-e-editais/chamada-fapemig-19-2026-minas-para-o-mundo-chamada-institucional-de-fomento-a-internacionalizacao-da-cti-mineira-2027-2031",
+        linkPdf: "https://fapemig.br/oportunidades/chamadas-e-editais/chamada-fapemig-19-2026-minas-para-o-mundo-chamada-institucional-de-fomento-a-internacionalizacao-da-cti-mineira-2027-2031",
+        nomeArquivoPdf: "Ficha_fapemig_19_2026.pdf"
+      },
+      {
+        id: "fapesp-pipe-jornada-2",
+        titulo: "FAPESP PIPE Jornada Tecnológica — 2ª Rodada 2026, Fase 1",
+        orgao: "FAPESP",
+        connectorId: "fapesp",
+        uf: "SP",
+        esfera: "Estadual - FAPs",
+        modalidade: "Subvenção Econômica",
+        status: "Aberto",
+        conferidoEm: "15/12/2026",
+        duploCheck: {
+          aprovado: true,
+          abaOficialUrl: "https://fapesp.br/chamadas/",
+          abaNome: "Chamadas Abertas",
+          check1AbaAbertos: "Consta como aberta no site da FAPESP",
+          check2VigenciaPdf: "Submissão até 26/01/2027",
+          dataCheck: "15/12/2026",
+          hashVerificacao: "Conferido na fonte"
+        },
+        diasRestantes: diasAte('2027-01-26'),
+        dataLimite: "2027-01-26",
+        cronograma: [
+          {
+            etapa: "Data limite da pré-proposta",
+            data: "26/01/2027"
+          },
+          {
+            etapa: "Proposta completa, se enquadrada",
+            data: "29/03/2027"
+          },
+          {
+            etapa: "Anúncio dos selecionados",
+            data: "A partir de junho de 2027"
+          }
+        ],
+        tetoProjeto: 500000,
+        minimoProjeto: 0,
+        recursoGlobal: 50000000,
+        exigeContrapartidaFinanceira: false,
+        resumoContrapartida: "Não informada",
+        detalhesContrapartida: "A chamada não menciona percentual de contrapartida. Conferir as normas do PIPE.",
+        parceriaIct: "Opcional",
+        trl: "Qualquer grau de maturidade",
+        portes: [
+          "ME",
+          "EPP",
+          "Média Empresa"
+        ],
+        temas: [
+          "Pequenas Empresas",
+          "Startups",
+          "Deep Tech",
+          "Todas as Áreas"
+        ],
+        resumoObjetivo: "Recursos não reembolsáveis para pesquisa inovativa em empresas paulistas de até 250 empregados, em qualquer área e grau de maturidade, por até 12 meses.",
+        despesasFinanciaveis: [
+          "Material de consumo e material permanente",
+          "Serviços de terceiros; consultoria até R$ 50 mil",
+          "Bolsas de treinamento técnico e de pequena empresa"
+        ],
+        pontosAtencao: [
+          "O pesquisador responsável deve ser sócio da empresa e morar em São Paulo.",
+          "A pré-proposta vence em 26/01/2027; a proposta completa, em 29/03/2027.",
+          "Não financia salários nem obras."
+        ],
+        linkPortal: "https://fapesp.br/18515",
+        linkPdf: "https://fapesp.br/18515",
+        nomeArquivoPdf: "Ficha_fapesp_pipe_jornada_2.pdf"
+      },
+      {
+        id: "fapesp-plataformas-livres",
+        titulo: "FAPESP/MCTI/MCom/CGI.br 2026 — Plataformas Digitais em Software Livre e Protocolos Abertos",
+        orgao: "FAPESP",
+        connectorId: "fapesp",
+        uf: "Nacional",
+        esfera: "Estadual - FAPs",
+        modalidade: "Auxílio à Pesquisa",
+        status: "Aberto",
+        conferidoEm: "15/12/2026",
+        duploCheck: {
+          aprovado: true,
+          abaOficialUrl: "https://fapesp.br/chamadas/",
+          abaNome: "Chamadas Abertas",
+          check1AbaAbertos: "Consta como aberta no site da FAPESP",
+          check2VigenciaPdf: "Submissão até 22/02/2027",
+          dataCheck: "15/12/2026",
+          hashVerificacao: "Conferido na fonte"
+        },
+        diasRestantes: diasAte('2027-02-22'),
+        dataLimite: "2027-02-22",
+        cronograma: [
+          {
+            etapa: "Abertura no SAGe",
+            data: "05/11/2026"
+          },
+          {
+            etapa: "Data limite de submissão",
+            data: "22/02/2027"
+          }
+        ],
+        tetoProjeto: 5000000,
+        minimoProjeto: 0,
+        recursoGlobal: 21000000,
+        exigeContrapartidaFinanceira: false,
+        resumoContrapartida: "Não informada",
+        detalhesContrapartida: "Conferir na chamada.",
+        parceriaIct: "Proponente vinculado a instituição de pesquisa sem fins lucrativos",
+        trl: "Não informado",
+        portes: [
+          "ICT / Pesquisador"
+        ],
+        temas: [
+          "Software Livre",
+          "Internet",
+          "Plataformas Digitais",
+          "Protocolos Abertos"
+        ],
+        resumoObjetivo: "Pesquisa e desenvolvimento de plataformas digitais abertas e interoperáveis. Auxílio Regular: até R$ 200 mil por ano; Projeto Temático: até R$ 5 milhões em 5 anos.",
+        despesasFinanciaveis: [
+          "Itens previstos nas normas de Auxílio Regular e Projeto Temático"
+        ],
+        pontosAtencao: [
+          "Aberta a instituições de pesquisa de todo o Brasil, não só de São Paulo.",
+          "Empresas e cooperativas podem participar como parceiras."
+        ],
+        linkPortal: "https://fapesp.br/18444",
+        linkPdf: "https://fapesp.br/18444",
+        nomeArquivoPdf: "Ficha_fapesp_plataformas_livres.pdf"
+      },
+      {
+        id: "faperj-37-2026",
+        titulo: "Edital FAPERJ 37/2026 — Bolsa de Pós-Doutorado Sênior (PDS)",
+        orgao: "FAPERJ",
+        connectorId: "faperj",
+        uf: "RJ",
+        esfera: "Estadual - FAPs",
+        modalidade: "Bolsas RHAE / MAI-DAI",
+        status: "Aberto",
+        conferidoEm: "15/12/2026",
+        duploCheck: {
+          aprovado: true,
+          abaOficialUrl: "https://www.faperj.br/?id=28.5.7",
+          abaNome: "Lista de Editais 2026",
+          check1AbaAbertos: "Consta como aberta no site da FAPERJ",
+          check2VigenciaPdf: "Submissão até 14/01/2027",
+          dataCheck: "15/12/2026",
+          hashVerificacao: "Conferido na fonte"
+        },
+        diasRestantes: diasAte('2027-01-14'),
+        dataLimite: "2027-01-14",
+        cronograma: [
+          {
+            etapa: "Submissão on-line",
+            data: "03/12/2026 a 14/01/2027"
+          },
+          {
+            etapa: "Resultado preliminar",
+            data: "15/04/2027"
+          },
+          {
+            etapa: "Resultado final",
+            data: "A partir de 06/05/2027"
+          }
+        ],
+        tetoProjeto: 0,
+        minimoProjeto: 0,
+        recursoGlobal: 6864000,
+        exigeContrapartidaFinanceira: false,
+        resumoContrapartida: "Não se aplica",
+        detalhesContrapartida: "Bolsa paga ao pesquisador.",
+        parceriaIct: "Orientador vinculado a instituição sediada no RJ",
+        trl: "Não informado",
+        portes: [
+          "ICT / Pesquisador"
+        ],
+        temas: [
+          "Pós-Doutorado",
+          "Formação de Recursos Humanos"
+        ],
+        resumoObjetivo: "Até 44 bolsas de R$ 6.500 por mês, por 12 meses renováveis uma vez, em programas de pós-graduação do RJ com conceito Capes de 4 a 7.",
+        despesasFinanciaveis: [
+          "Bolsas mensais de R$ 6.500"
+        ],
+        pontosAtencao: [
+          "Quem propõe é o orientador, que pode pedir uma só bolsa.",
+          "Bolsista deve ter concluído o doutorado antes de 03/12/2021."
+        ],
+        linkPortal: "https://www.faperj.br/?id=28.5.7",
+        linkPdf: "https://www.faperj.br/?id=28.5.7",
+        nomeArquivoPdf: "Ficha_faperj_37_2026.pdf"
+      },
+      {
+        id: "fapesc-65-2025",
+        titulo: "Edital FAPESC 65/2025 — Subvenção Econômica Horizonte Europa (2026–2027)",
+        orgao: "FAPESC",
+        connectorId: "fapesc",
+        uf: "SC",
+        esfera: "Estadual - FAPs",
+        modalidade: "Subvenção Econômica",
+        status: "Aberto",
+        conferidoEm: "15/12/2026",
+        duploCheck: {
+          aprovado: true,
+          abaOficialUrl: "https://fapesc.sc.gov.br/chamadas-abertas/",
+          abaNome: "Chamadas Abertas",
+          check1AbaAbertos: "Consta como aberta no site da FAPESC",
+          check2VigenciaPdf: "Consulta de elegibilidade até 30/06/2027",
+          dataCheck: "15/12/2026",
+          hashVerificacao: "Conferido na fonte"
+        },
+        diasRestantes: diasAte('2027-06-30'),
+        dataLimite: "2027-06-30",
+        cronograma: [
+          {
+            etapa: "Consulta de elegibilidade",
+            data: "Até 30/06/2027"
+          },
+          {
+            etapa: "Proposta já aprovada na Europa",
+            data: "Até 30/06/2028"
+          }
+        ],
+        tetoProjeto: 700000,
+        minimoProjeto: 0,
+        recursoGlobal: 3500000,
+        exigeContrapartidaFinanceira: true,
+        resumoContrapartida: "Mínimo de 5%",
+        detalhesContrapartida: "Contrapartida financeira mínima de 5% da subvenção, em dinheiro, na conta do projeto.",
+        parceriaIct: "Consórcio internacional do Horizonte Europa",
+        trl: "Não informado",
+        portes: [
+          "Média Empresa",
+          "Grande Empresa"
+        ],
+        temas: [
+          "Cooperação Internacional",
+          "Horizonte Europa",
+          "Inovação Empresarial"
+        ],
+        resumoObjetivo: "Subvenção a empresas catarinenses que participem de projetos colaborativos aprovados no Horizonte Europa, com execução em 24 meses.",
+        despesasFinanciaveis: [
+          "Equipamentos, até 30% do projeto",
+          "Passagens e diárias internacionais",
+          "Material de consumo e serviços de terceiros"
+        ],
+        pontosAtencao: [
+          "Empresa com ao menos 3 anos de operação e receita bruta mínima de R$ 4,8 milhões.",
+          "A consulta de elegibilidade é obrigatória e vai até 30/06/2027.",
+          "Não financia salários nem bolsas da equipe."
+        ],
+        linkPortal: "https://fapesc.sc.gov.br/edital-suplementar-de-subvencao-economica-fapesc-n-o-65-2025-programa-horizonte-europa-2026-2027/",
+        linkPdf: "https://fapesc.sc.gov.br/wp-content/uploads/2025/11/Edital-65_2025-Horizonte-Europa-assinado.pdf",
+        nomeArquivoPdf: "Ficha_fapesc_65_2025.pdf"
+      },
+      {
+        id: "fapesc-54-2024",
+        titulo: "Edital FAPESC 54/2024 — Programa Inova Talentos (FAPESC e IEL/SC)",
+        orgao: "FAPESC",
+        connectorId: "fapesc",
+        uf: "SC",
+        esfera: "Estadual - FAPs",
+        modalidade: "Bolsas RHAE / MAI-DAI",
+        status: "Aberto",
+        conferidoEm: "15/12/2026",
+        duploCheck: {
+          aprovado: true,
+          abaOficialUrl: "https://fapesc.sc.gov.br/chamadas-abertas/",
+          abaNome: "Chamadas Abertas",
+          check1AbaAbertos: "Consta como aberta no site da FAPESC",
+          check2VigenciaPdf: "Fluxo contínuo, sem data limite",
+          dataCheck: "15/12/2026",
+          hashVerificacao: "Conferido na fonte"
+        },
+        diasRestantes: 9999,
+        dataLimite: "Fluxo contínuo",
+        cronograma: [
+          {
+            etapa: "Submissão",
+            data: "Até o dia 10 de cada mês"
+          }
+        ],
+        tetoProjeto: 0,
+        minimoProjeto: 0,
+        recursoGlobal: 0,
+        exigeContrapartidaFinanceira: true,
+        resumoContrapartida: "Bolsas pagas pela empresa",
+        detalhesContrapartida: "A empresa, ICT ou entidade interveniente repassa ao IEL/SC os recursos das bolsas.",
+        parceriaIct: "Opcional",
+        trl: "Não informado",
+        portes: [
+          "ME",
+          "EPP",
+          "Média Empresa",
+          "Grande Empresa",
+          "ICT / Pesquisador"
+        ],
+        temas: [
+          "Formação de Recursos Humanos",
+          "Inovação Empresarial"
+        ],
+        resumoObjetivo: "Seleciona projetos de inovação para inserir bolsistas qualificados em empresas, ICTs e entidades do terceiro setor de Santa Catarina.",
+        despesasFinanciaveis: [
+          "Bolsas de R$ 4.500 a R$ 8.000, por até 12 meses prorrogáveis"
+        ],
+        pontosAtencao: [
+          "O custo das bolsas é da empresa interveniente, não da FAPESC.",
+          "Propostas recebidas até o dia 10 de cada mês."
+        ],
+        linkPortal: "https://fapesc.sc.gov.br/edital-de-chamada-publica-fapesc-no-54-2024-programa-inova-talentos-fapesc-e-iel-sc-em-fluxo-continuo/",
+        linkPdf: "https://fapesc.sc.gov.br/wp-content/uploads/2024/09/CP_54_24_Inova_Talentos.pdf",
+        nomeArquivoPdf: "Ficha_fapesc_54_2024.pdf",
+        fluxoContinuo: true
+      },
       // ---------------------------------------------------------------------
       // Apoio a eventos científicos — dados reais, conferidos na fonte em 15/12/2026
       // ---------------------------------------------------------------------
@@ -1545,102 +2402,7 @@
         linkPdf: 'https://sict.rs.gov.br/upload/arquivos/202611/edital-inova-rs-subvencao-2026-2027.pdf',
         nomeArquivoPdf: 'Edital_SICT_RS_InovaRS_2026.pdf'
       },
-      {
-        id: 'fapergs-tecnova-2026',
-        titulo: 'Programa Tecnova III RS — Subvenção Econômica à Inovação Empresarial',
-        orgao: 'FAPERGS',
-        connectorId: 'fapergs',
-        uf: 'RS',
-        esfera: 'Estadual - FAPs',
-        modalidade: 'Subvenção Econômica',
-        status: 'Aberto',
-        duploCheck: {
-          aprovado: true,
-          abaOficialUrl: 'https://fapergs.rs.gov.br/abertos',
-          abaNome: 'Editais > Editais Abertos',
-          check1AbaAbertos: 'Confirmado na aba "Editais Abertos" da FAPERGS',
-          check2VigenciaPdf: 'Vigência validada no PDF (submissão até 29/12/2026)',
-          dataCheck: 'Hoje, 06:44',
-          hashVerificacao: 'SHA256:3c92a41b'
-        },
-        diasRestantes: 15,
-        dataLimite: '2026-12-29',
-        cronograma: [
-          { etapa: 'Abertura das Inscrições (SigFapergs)', data: '15/11/2026' },
-          { etapa: 'Data Limite de Submissão', data: '29/12/2026' }
-        ],
-        tetoProjeto: 600000,
-        minimoProjeto: 200000,
-        recursoGlobal: 28000000,
-        exigeContrapartidaFinanceira: true,
-        resumoContrapartida: '5% (ME/MEI) a 10% (EPP)',
-        detalhesContrapartida:
-          'Contrapartida financeira obrigatória de 5% para MEI/ME e 10% para EPP.',
-        parceriaIct: 'Opcional (bônus na pontuação de mérito)',
-        trl: 'TRL 3 a 6',
-        portes: ['MEI', 'ME', 'EPP'],
-        temas: ['Inovação Digital', 'Agronegócio', 'Saúde', 'Manufatura Avançada'],
-        resumoObjetivo:
-          'Fomentar projetos de inovação tecnológica de empresas gaúchas de micro e pequeno porte, acelerando a chegada de novos produtos ao mercado.',
-        despesasFinanciaveis: [
-          'Material de consumo e componentes para prototipagem',
-          'Serviços de terceiros PJ (desenvolvimento, testes e ensaios)'
-        ],
-        pontosAtencao: [
-          'Empresa deve estar constituída no RS há pelo menos 12 meses.'
-        ],
-        linkPortal: 'https://fapergs.rs.gov.br/abertos',
-        linkPdf: 'https://fapergs.rs.gov.br/upload/arquivos/202611/edital-fapergs-tecnova-iii-rs-2026.pdf',
-        nomeArquivoPdf: 'Edital_FAPERGS_Tecnova_III_RS_2026.pdf'
-      },
-      {
-        id: 'cnpq-rhae-2026',
-        titulo: 'Chamada CNPq / MCTI Nº 21/2026 — Programa RHAE (Pesquisador na Empresa)',
-        orgao: 'CNPq',
-        connectorId: 'cnpq',
-        uf: 'Nacional',
-        esfera: 'Federal',
-        modalidade: 'Bolsas RHAE / MAI-DAI',
-        status: 'Aberto',
-        duploCheck: {
-          aprovado: true,
-          abaOficialUrl: 'https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao',
-          abaNome: 'Chamadas Públicas > Abertas',
-          check1AbaAbertos: 'Confirmado na aba "Chamadas Abertas" do CNPq',
-          check2VigenciaPdf: 'Vigência validada no PDF (submissão até 01/01/2027)',
-          dataCheck: 'Hoje, 06:10',
-          hashVerificacao: 'SHA256:9f84c2e1'
-        },
-        diasRestantes: 18,
-        dataLimite: '2027-01-01',
-        cronograma: [
-          { etapa: 'Submissão na Plataforma Carlos Chagas', data: '01/01/2027' },
-          { etapa: 'Julgamento pelo Comitê Assessor', data: '10/02/2027' }
-        ],
-        tetoProjeto: 450000,
-        minimoProjeto: 90000,
-        recursoGlobal: 60000000,
-        exigeContrapartidaFinanceira: false,
-        resumoContrapartida: 'Isento (0% financeira)',
-        detalhesContrapartida:
-          'Financiamento integral via bolsas SET pagas diretamente pelo CNPq aos pesquisadores.',
-        parceriaIct: 'Opcional (alocação direta na empresa)',
-        trl: 'TRL 3 a 6',
-        portes: ['MEI', 'ME', 'EPP', 'Média Empresa'],
-        temas: ['Inteligência Artificial', 'Software', 'Engenharia', 'Biotecnologia'],
-        resumoObjetivo:
-          'Inserir mestres, doutores e especialistas diretamente nas equipes internas de P&D de empresas brasileiras de base tecnológica.',
-        despesasFinanciaveis: [
-          'Bolsas SET-A a SET-G (R$ 2.500 a R$ 8.500/mês)',
-          'Bolsas de Iniciação Tecnológica Industrial (ITI)'
-        ],
-        pontosAtencao: [
-          'Bolsistas não podem ter possuído vínculo CLT com a empresa nos últimos 12 meses.'
-        ],
-        linkPortal: 'https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao',
-        linkPdf: 'http://memoria2.cnpq.br/documents/10157/chamada-cnpq-mcti-21-2026-rhae.pdf',
-        nomeArquivoPdf: 'Chamada_CNPq_21_2026_RHAE.pdf'
-      },
+
       {
         id: 'sebrae-catalisa-2026',
         titulo: 'Edital Sebrae Catalisa ICT — Aceleração de Deep Techs e Spin-offs Acadêmicas',
@@ -1737,54 +2499,7 @@
         linkPdf: 'https://www.desenvolvimentoeconomico.sp.gov.br/wp-content/uploads/2026/11/edital-sp-tech-distritos-inovacao-2026.pdf',
         nomeArquivoPdf: 'Edital_SDE_SP_Tech_Distritos_2026.pdf'
       },
-      {
-        id: 'finep-mais-inovacao-2026',
-        titulo: 'Seleção Pública FINEP Mais Inovação Brasil — Transição Digital e IA Industrial',
-        orgao: 'FINEP',
-        connectorId: 'finep',
-        uf: 'Nacional',
-        esfera: 'Federal',
-        modalidade: 'Subvenção Econômica',
-        status: 'Aberto',
-        duploCheck: {
-          aprovado: true,
-          abaOficialUrl: 'https://www.finep.gov.br/oportunidades',
-          abaNome: 'Chamadas Públicas > Situação: Aberta',
-          check1AbaAbertos: 'Confirmado na aba "Chamadas Abertas" da FINEP',
-          check2VigenciaPdf: 'Vigência validada no PDF e retificação 01 (até 07/01/2027)',
-          dataCheck: 'Hoje, 06:08',
-          hashVerificacao: 'SHA256:7d31e50f'
-        },
-        diasRestantes: 24,
-        dataLimite: '2027-01-07',
-        cronograma: [
-          { etapa: 'Submissão Eletrônica FAP', data: '07/01/2027' },
-          { etapa: 'Divulgação dos Habilitados', data: '25/02/2027' }
-        ],
-        tetoProjeto: 3500000,
-        minimoProjeto: 500000,
-        recursoGlobal: 180000000,
-        exigeContrapartidaFinanceira: true,
-        resumoContrapartida: '5% (MPE) a 20% (Grande)',
-        detalhesContrapartida:
-          'Contrapartida financeira de 5% para MPEs, 10% para Médias e 20% para Grandes Empresas.',
-        parceriaIct: 'Desejável (pontuação adicional)',
-        trl: 'TRL 4 a 7',
-        portes: ['ME', 'EPP', 'Média Empresa', 'Grande Empresa'],
-        temas: ['Inteligência Artificial', 'Indústria 4.0', 'Automação', 'Sistemas Autônomos'],
-        resumoObjetivo:
-          'Apoiar o desenvolvimento de produtos, processos e serviços inovadores com alto risco tecnológico voltados à digitalização industrial.',
-        despesasFinanciaveis: [
-          'Pessoal próprio CLT alocado diretamente no P&D',
-          'Serviços de terceiros, testes e certificações'
-        ],
-        pontosAtencao: [
-          'Exige faturamento mínimo comprovado de R$ 1,2 milhão no último exercício.'
-        ],
-        linkPortal: 'https://www.finep.gov.br/oportunidades',
-        linkPdf: 'http://www.finep.gov.br/images/chamadas-publicas/2026/edital_finep_mais_inovacao_transicao_digital_2026.pdf',
-        nomeArquivoPdf: 'Edital_FINEP_Mais_Inovacao_Transicao_Digital_2026.pdf'
-      },
+
       {
         id: 'capes-maidai-2026',
         titulo: 'Edital CAPES Nº 18/2026 — Programa MAI/DAI (Mestrado e Doutorado para Inovação)',
@@ -1833,54 +2548,7 @@
         linkPdf: 'https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital-capes-18-2026-mai-dai.pdf',
         nomeArquivoPdf: 'Edital_CAPES_18_2026_MAI_DAI.pdf'
       },
-      {
-        id: 'fapesp-pipe-2026',
-        titulo: 'FAPESP PIPE — Pesquisa Inovativa em Pequenas Empresas (Fase 2 Direta)',
-        orgao: 'FAPESP',
-        connectorId: 'fapesp',
-        uf: 'SP',
-        esfera: 'Estadual - FAPs',
-        modalidade: 'Subvenção Econômica',
-        status: 'Aberto',
-        duploCheck: {
-          aprovado: true,
-          abaOficialUrl: 'https://fapesp.br/chamadas/',
-          abaNome: 'Oportunidades > Chamadas Abertas',
-          check1AbaAbertos: 'Confirmado na aba "Chamadas Abertas" da FAPESP',
-          check2VigenciaPdf: 'Vigência validada no SAGe (ciclo até 27/01/2027)',
-          dataCheck: 'Hoje, 06:46',
-          hashVerificacao: 'SHA256:8b73f19e'
-        },
-        diasRestantes: 44,
-        dataLimite: '2027-01-27',
-        cronograma: [
-          { etapa: 'Fechamento do 1º Ciclo 2027 (SAGe)', data: '27/01/2027' },
-          { etapa: 'Parecer da Assessoria Científica', data: '30/03/2027' }
-        ],
-        tetoProjeto: 1500000,
-        minimoProjeto: 300000,
-        recursoGlobal: 80000000,
-        exigeContrapartidaFinanceira: false,
-        resumoContrapartida: 'Isento (Infraestrutura SP)',
-        detalhesContrapartida:
-          'Sem contrapartida financeira obrigatória; exige unidade de P&D ativa no Estado de SP.',
-        parceriaIct: 'Desejável',
-        trl: 'TRL 4 a 6',
-        portes: ['MEI', 'ME', 'EPP'],
-        temas: ['Deep Tech', 'Biotecnologia', 'Inteligência Artificial', 'Dispositivos Médicos'],
-        resumoObjetivo:
-          'Apoiar a execução de pesquisa científica e tecnológica de alto impacto em pequenas empresas sediadas no Estado de São Paulo.',
-        despesasFinanciaveis: [
-          'Bolsas de Pesquisa em Pequena Empresa (PE) para o pesquisador principal e equipe',
-          'Equipamentos permanentes e softwares'
-        ],
-        pontosAtencao: [
-          'Ingresso direto na Fase 2 exige comprovação documental de viabilidade técnica prévia.'
-        ],
-        linkPortal: 'https://fapesp.br/chamadas/',
-        linkPdf: 'https://fapesp.br/normas/chamada-pipe-fase2-direta-ciclo1-2027.pdf',
-        nomeArquivoPdf: 'Edital_FAPESP_PIPE_Fase2_2026_2027.pdf'
-      },
+
       {
         id: 'embrapii-bio-2026',
         titulo: 'Chamada Contínua Embrapii — Bioeconomia, Materiais Avançados e Conectividade',
@@ -1979,100 +2647,7 @@
       },
 
       // EDITAIS COMPLEMENTARES ESTADUAIS (FAPs & SECRETARIAS)
-      {
-        id: 'faperj-startup-rio-2026',
-        titulo: 'Edital FAPERJ Nº 24/2026 — Startup Rio & Pesquisa Aplicada em Deep Techs Fluminenses',
-        orgao: 'FAPERJ',
-        connectorId: 'faperj',
-        uf: 'RJ',
-        esfera: 'Estadual - FAPs',
-        modalidade: 'Subvenção Econômica',
-        status: 'Aberto',
-        duploCheck: {
-          aprovado: true,
-          abaOficialUrl: 'https://www.faperj.br/?id=28.5.7',
-          abaNome: 'Editais > Editais Abertos',
-          check1AbaAbertos: 'Confirmado na aba "Editais Abertos" da FAPERJ',
-          check2VigenciaPdf: 'Vigência validada no PDF (submissão até 15/01/2027)',
-          dataCheck: 'Hoje, 06:48',
-          hashVerificacao: 'SHA256:rj41a82e'
-        },
-        diasRestantes: 32,
-        dataLimite: '2027-01-15',
-        cronograma: [
-          { etapa: 'Submissão no Sistema SisFAPERJ', data: '15/01/2027' },
-          { etapa: 'Divulgação do Resultado Preliminar', data: '26/02/2027' }
-        ],
-        tetoProjeto: 450000,
-        minimoProjeto: 100000,
-        recursoGlobal: 25000000,
-        exigeContrapartidaFinanceira: false,
-        resumoContrapartida: 'Isento (0% financeira)',
-        detalhesContrapartida:
-          'Recurso 100% não-reembolsável concedido pela FAPERJ para startups e pesquisadores sediados no Estado do Rio de Janeiro.',
-        parceriaIct: 'Desejável',
-        trl: 'TRL 3 a 6',
-        portes: ['MEI', 'ME', 'EPP', 'ICT / Pesquisador'],
-        temas: ['Deep Tech', 'Energia', 'Saúde Digital', 'Cidades Inteligentes'],
-        resumoObjetivo:
-          'Apoiar o desenvolvimento de produtos e processos inovadores de base científica no Estado do Rio de Janeiro.',
-        despesasFinanciaveis: [
-          'Bolsas de desenvolvimento tecnológico, insumos laboratoriais e prototipagem'
-        ],
-        pontosAtencao: [
-          'Proponente deve comprovar sede ou vínculo institucional no Estado do RJ.'
-        ],
-        linkPortal: 'https://www.faperj.br/?id=28.5.7',
-        linkPdf: 'https://www.faperj.br/downloads/Edital_FAPERJ_24_2026_Startup_Rio_DeepTech.pdf',
-        nomeArquivoPdf: 'Edital_FAPERJ_24_2026_Startup_Rio.pdf'
-      },
-      {
-        id: 'fapemig-compete-minas-2026',
-        titulo: 'Chamada FAPEMIG Nº 11/2026 — Compete Minas (Subvenção à Inovação Industrial e Agro)',
-        orgao: 'FAPEMIG',
-        connectorId: 'fapemig',
-        uf: 'MG',
-        esfera: 'Estadual - FAPs',
-        modalidade: 'Subvenção Econômica',
-        status: 'Aberto',
-        duploCheck: {
-          aprovado: true,
-          abaOficialUrl: 'https://fapemig.br/oportunidades/chamadas-e-editais',
-          abaNome: 'Chamadas Abertas e Oportunidades',
-          check1AbaAbertos: 'Confirmado na aba "Chamadas Abertas" da FAPEMIG',
-          check2VigenciaPdf: 'Vigência validada no PDF (submissão até 20/01/2027)',
-          dataCheck: 'Hoje, 06:50',
-          hashVerificacao: 'SHA256:mg73b19c'
-        },
-        diasRestantes: 37,
-        dataLimite: '2027-01-20',
-        cronograma: [
-          { etapa: 'Submissão no Sistema Everest FAPEMIG', data: '20/01/2027' },
-          { etapa: 'Contratualização', data: '05/03/2027' }
-        ],
-        tetoProjeto: 850000,
-        minimoProjeto: 180000,
-        recursoGlobal: 42000000,
-        exigeContrapartidaFinanceira: true,
-        resumoContrapartida: '5% (MPE) a 15% (Média)',
-        detalhesContrapartida:
-          'Contrapartida financeira reduzida para micro e pequenas empresas mineiras.',
-        parceriaIct: 'Desejável',
-        trl: 'TRL 3 a 6',
-        portes: ['ME', 'EPP', 'Média Empresa'],
-        temas: ['Mineração Sustentável', 'Biotecnologia', 'AgroTech', 'Indústria 4.0'],
-        resumoObjetivo:
-          'Impulsionar projetos de P&D empresarial em Minas Gerais com foco em transição energética, agroindústria e tecnologias digitais.',
-        despesasFinanciaveis: [
-          'Material de consumo, ensaios laboratoriais, serviços especializados e equipe P&D'
-        ],
-        pontosAtencao: [
-          'Empresa deve estar sediada em Minas Gerais e adimplente junto ao Estado.'
-        ],
-        linkPortal: 'https://fapemig.br/oportunidades/chamadas-e-editais',
-        linkPdf: 'https://fapemig.br/media/chamadas/Chamada_FAPEMIG_11_2026_Compete_Minas.pdf',
-        nomeArquivoPdf: 'Chamada_FAPEMIG_11_2026_Compete_Minas.pdf'
-      },
+
       {
         id: 'sede-mg-inova-2026',
         titulo: 'Edital SEDE-MG / Simi Nº 04/2026 — Aceleração de Ecossistemas e P&D Empresarial em Minas',
@@ -2343,8 +2918,8 @@
       };
 
       const rawLines = [
-        `INOVABUSCA AI - FICHA TECNICA & EDITAL OFICIAL VERIFICADO`,
-        `Curadoria: ${curadorNome} | Auditoria Duplo Check: APROVADO`,
+        ehExemplo(edital) ? `INOVABUSCA AI - EXEMPLO ILUSTRATIVO (NAO E UM EDITAL REAL)` : `INOVABUSCA AI - FICHA TECNICA (CONFERIR NO EDITAL OFICIAL)`,
+        `Curadoria: ${curadorNome} | Duplo Check: ${ehExemplo(edital) ? 'NAO SE APLICA' : 'APROVADO'}`,
         `====================================================================================`,
         `ORGAO / EMPRESA: ${edital.orgao} (${edital.esfera} - ${edital.uf})`,
         `MODALIDADE: ${edital.modalidade} | MATURIDADE: ${edital.trl}`,
@@ -2441,6 +3016,8 @@
     const ADMIN_PASSCODE = 'kakuta2026';
     // Endereço da API do robô (ex.: 'https://radar.seudominio.com.br'). Vazio = modo demonstração local.
     const API_BASE = '';
+    // Sem servidor, só é real o que foi conferido na fonte; o restante é exemplo ilustrativo.
+    const ehExemplo = (e) => !API_BASE && !e.conferidoEm;
     async function apiCall(method, path, body, token) {
       const r = await fetch(API_BASE + path, {
         method,
@@ -2476,7 +3053,7 @@
           `${tapData.titulo} ${tapData.descricao} ${tapData.palavrasChave}`.toLowerCase();
 
         return editais
-          .filter((e) => e.duploCheck?.aprovado)
+          .filter((e) => e.duploCheck?.aprovado && !ehExemplo(e))
           .map((edital) => {
             let score = 20;
             const motivos = [];
@@ -2565,7 +3142,10 @@
 
     function App() {
       // Estados Principais
-      const [editais, setEditais] = useState(INITIAL_EDITAIS);
+      const [editais, setEditais] = useState(() =>
+        // edital conferido cujo prazo já venceu sai da lista sozinho
+        INITIAL_EDITAIS.filter((e) => !e.conferidoEm || e.fluxoContinuo || new Date(`${e.dataLimite}T23:59:59`) >= new Date())
+      );
       const [connectors, setConnectors] = useState(INITIAL_CONNECTORS);
       const [quarantineItems, setQuarantineItems] = useState(INITIAL_QUARANTINE_ITEMS);
 
@@ -2803,6 +3383,7 @@
             return true;
           })
           .sort((a, b) => {
+            if (ehExemplo(a) !== ehExemplo(b)) return ehExemplo(a) ? 1 : -1;
             if (sortBy === 'prazo') return a.diasRestantes - b.diasRestantes;
             if (sortBy === 'valor') return b.tetoProjeto - a.tetoProjeto;
             return 0;
@@ -2825,14 +3406,14 @@
       ]);
 
       const totalRecursosDisponiveis = useMemo(
-        () => filteredEditais.reduce((acc, item) => acc + (item.recursoGlobal || 0), 0),
+        () => filteredEditais.filter((e) => !ehExemplo(e)).reduce((acc, item) => acc + (item.recursoGlobal || 0), 0),
         [filteredEditais]
       );
 
       const maiorTetoFiltrado = useMemo(
         () =>
           filteredEditais.length > 0
-            ? Math.max(...filteredEditais.map((item) => item.tetoProjeto || 0))
+            ? Math.max(0, ...filteredEditais.filter((e) => !ehExemplo(e)).map((item) => item.tetoProjeto || 0))
             : 0,
         [filteredEditais]
       );
@@ -3241,6 +3822,8 @@
                 'FAPERGS',
                 'FAPEMIG',
                 'FAPESP',
+                'FAPERJ',
+                'FAPESC',
                 'Sebrae / SENAI'
               ].map((orgao) => (
                 <label
@@ -3272,6 +3855,7 @@
                 'Bolsas RHAE / MAI-DAI',
                 'Inovação Aberta / Sandbox',
                 'Crédito Subvencionado',
+                'Auxílio à Pesquisa',
                 MODALIDADE_EVENTOS
               ].map((mod) => (
                 <label key={mod} className="flex items-center gap-2 cursor-pointer text-slate-600">
@@ -3612,7 +4196,7 @@
                           Editais Auditados
                         </span>
                         <span className="text-xs sm:text-sm font-bold text-white">
-                          {filteredEditais.length} vigentes
+                          {filteredEditais.filter((e) => !ehExemplo(e)).length} vigentes
                         </span>
                       </div>
                     </div>
@@ -3770,7 +4354,7 @@
                       </button>
                       <span className="text-xs text-slate-500">
                         Exibindo <strong className="text-slate-900">{filteredEditais.length}</strong>{' '}
-                        oportunidades auditadas e abertas
+                        oportunidades{filteredEditais.some(ehExemplo) ? ` (${filteredEditais.filter(ehExemplo).length} são exemplos ilustrativos, no fim da lista)` : ' abertas'}
                       </span>
                     </div>
 
@@ -3849,7 +4433,15 @@
                                     {edital.modalidade}
                                   </span>
 
-                                  {edital.duploCheck?.aprovado && (
+                                  {ehExemplo(edital) && (
+                                    <span
+                                      title="Dados fictícios de demonstração; não é um edital real"
+                                      className="inline-flex items-center px-2 py-1 rounded-lg bg-slate-700 text-white text-[11px] font-bold"
+                                    >
+                                      Exemplo: dados ilustrativos
+                                    </span>
+                                  )}
+                                  {!ehExemplo(edital) && edital.duploCheck?.aprovado && (
                                     <span
                                       title={`${edital.duploCheck.check1AbaAbertos} | ${edital.duploCheck.check2VigenciaPdf}`}
                                       className="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-emerald-50 text-emerald-800 border border-emerald-200/80 text-[11px] font-bold"
@@ -3867,7 +4459,7 @@
                                       <Icon name="checkCircle" className="w-3.5 h-3.5 text-amber-600" />
                                       Conferido na fonte em {edital.conferidoEm}
                                     </span>
-                                  ) : (
+                                  ) : ehExemplo(edital) ? null : (
                                   <span
                                     title={`Curadoria técnica por ${portfolioConfig.nomeCurador} (${portfolioConfig.empresa})`}
                                     className="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-cyan-50 text-cyan-900 border border-cyan-200/80 text-[11px] font-bold"
@@ -4853,7 +5445,7 @@
                               </span>
                             ) : (
                               <span className="px-2 py-0.5 rounded bg-emerald-50 text-emerald-800 border border-emerald-200 text-[11px] font-bold">
-                                {conn.editaisAbertos} aberto verificado
+                                {API_BASE ? conn.editaisAbertos : editais.filter((e) => e.connectorId === conn.id && !ehExemplo(e)).length} aberto(s) verificado(s)
                               </span>
                             )}
                           </div>
@@ -5340,7 +5932,12 @@
 
                 <div className="flex-1 overflow-y-auto p-6 space-y-6">
                   {/* Trilha de Auditoria: Duplo Check */}
-                  {activeEdital.duploCheck && (
+                  {ehExemplo(activeEdital) && (
+                    <section className="bg-slate-100 border border-slate-300 rounded-2xl p-4 text-sm font-semibold text-slate-800">
+                      Exemplo ilustrativo: este edital é fictício. Use o link da fonte para ver as chamadas reais.
+                    </section>
+                  )}
+                  {!ehExemplo(activeEdital) && activeEdital.duploCheck && (
                     <section className="bg-emerald-50/80 border border-emerald-200 rounded-2xl p-4 space-y-3">
                       <div className="flex items-center justify-between gap-2">
                         <div className="flex items-center gap-2 text-emerald-950 font-bold text-sm">
