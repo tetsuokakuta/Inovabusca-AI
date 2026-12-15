@@ -44,7 +44,7 @@ python -m radar run --only finep cnpq   # rodar manualmente algumas fontes
 pytest                      # testes (pip install -r requirements-dev.txt)
 ```
 
-No site (`inovabusca_ai_v3_integrado_robo.html`) edite `const API_BASE = '';` com a URL da API.
+No site (`index.html`) edite `const API_BASE = '';` com a URL da API.
 Entre em "Administrador" usando o `ADMIN_TOKEN` como senha. Publique a API em HTTPS e ajuste `CORS_ORIGINS`.
 
 ## Ajuste por fonte (importante)
