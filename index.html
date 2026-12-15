@@ -3153,6 +3153,7 @@
     const rotuloAbertos = (e) =>
       FONTES_SEM_LISTA.includes(e.connectorId) ? 'Site oficial da fonte' : 'Editais e regulamentos abertos';
 
+    // Vale só para a demonstração local (banco desligado): não protege nada e fica visível neste arquivo público.
     const ADMIN_PASSCODE = 'kakuta2026';
     // Endereço da API do robô (ex.: 'https://radar.seudominio.com.br'). Vazio = modo demonstração local.
     const API_BASE = '';
@@ -3280,6 +3281,417 @@
           .sort((a, b) => b.score - a.score);
       }
 
+    // =========================================================================
+    // BANCO DE DADOS (Supabase): CADASTRO, MINHA CONTA E PAINEL DO ADMINISTRADOR
+    // =========================================================================
+    // Preencha os dois valores (Supabase > Project Settings > API) para ligar o banco. Vazio = banco desligado.
+    // A chave "publishable/anon" é pública por natureza: quem protege os dados são as regras de supabase/schema.sql.
+    // NUNCA coloque aqui a chave "secret" / "service_role".
+    const SUPABASE_URL = '';
+    const SUPABASE_KEY = '';
+    const DB_ON = !!(SUPABASE_URL && SUPABASE_KEY);
+    let sbPromise = null;
+    const getSb = () => {
+      if (!sbPromise) {
+        sbPromise = new Promise((ok, erro) => {
+          const s = document.createElement('script');
+          s.src = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.1/dist/umd/supabase.js';
+          s.integrity = 'sha384-FwcSWLQVADltHPNUvAcFYVAWQOxfo21+ooyn1d4/w2k41CctUzs4Fn9o3nO11RE7';
+          s.crossOrigin = 'anonymous';
+          s.onload = () => ok(window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY));
+          s.onerror = () => { sbPromise = null; erro(new Error('Failed to fetch')); };
+          document.head.appendChild(s);
+        });
+      }
+      return sbPromise;
+    };
+    // Executa e devolve os dados, ou lança o erro do banco
+    const sbRun = async (f) => { const { data, error } = await f(await getSb()); if (error) throw error; return data; };
+    // O banco devolve até 1.000 linhas por vez: busca todas as páginas
+    const sbTodos = async (tabela) => {
+      let tudo = [];
+      for (let i = 0; ; i += 1000) {
+        const p = await sbRun((sb) => sb.from(tabela).select('*').order('criado_em', { ascending: false }).order('id').range(i, i + 999));
+        tudo = tudo.concat(p);
+        if (p.length < 1000) return tudo;
+      }
+    };
+    const msgErro = (e) => {
+      const t = `${e?.code || ''} ${e?.message || ''}`;
+      if (/invalid_credentials|Invalid login/i.test(t)) return 'E-mail ou senha incorretos.';
+      if (/email_not_confirmed|not confirmed/i.test(t)) return 'Confirme seu e-mail pelo link que enviamos antes de entrar.';
+      if (/already registered|user_already_exists/i.test(t)) return 'Este e-mail já tem cadastro. Entre ou recupere a senha.';
+      if (/weak_password|Password should/i.test(t)) return 'Senha fraca: use pelo menos 8 caracteres.';
+      if (/same_password/i.test(t)) return 'A nova senha precisa ser diferente da atual.';
+      if (/rate_limit|rate limit|only request this after/i.test(t)) return 'Muitas tentativas. Aguarde alguns minutos.';
+      if (/email_address|not authorized/i.test(t)) return 'Não foi possível enviar e-mail para este endereço.';
+      if (/Failed to fetch|NetworkError/i.test(t)) return 'Sem conexão com o banco de dados. Tente de novo.';
+      return 'Não foi possível concluir. Tente de novo.';
+    };
+    const UFS = 'AC AL AP AM BA CE DF ES GO MA MT MS MG PA PB PR PE PI RJ RN RS RO RR SC SP SE TO'.split(' ');
+    const PERFIS = ['Startup', 'Empresa', 'ICT / Universidade', 'Pesquisador(a)', 'Organizador(a) de eventos', 'Consultoria', 'Outro'];
+    const SITUACOES = ['Em análise', 'Edital escolhido', 'Proposta enviada', 'Aprovada', 'Não aprovada', 'Arquivada'];
+    const TAP_VAZIO = {
+      titulo: '', proponente: '', porte: 'ME', uf: 'RS', trlAtual: 'TRL 3', orcamentoDesejado: 0,
+      possuiParceriaIct: false, aceitaContrapartida: false, palavrasChave: '', descricao: ''
+    };
+    const semAcento = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    const dataBr = (d) => (d ? new Date(d).toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' }) : '—');
+    const prazoBr = (d) => (/^\d{4}-\d{2}-\d{2}$/.test(d || '') ? d.split('-').reverse().join('/') : d || '—');
+    const novosDoProjeto = (editais, p) =>
+      computeTapMatches(editais, { ...TAP_VAZIO, ...p.tap }).filter((m) => m.score >= p.min_score && !(p.editais_vistos || []).includes(m.edital.id));
+    const CAMPO = 'w-full rounded-xl border border-slate-300 px-3 py-2 text-xs text-slate-900 bg-white';
+    const CARTAO = 'bg-white rounded-2xl border border-slate-200/90 p-5 shadow-xs';
+
+    const Campo = ({ rotulo, children }) => (
+      <label className="block text-xs font-bold text-slate-700 space-y-1"><span className="block">{rotulo}</span>{children}</label>
+    );
+    const CamposPerfil = ({ f, set }) => (
+      <>
+        <Campo rotulo="Nome completo *"><input required maxLength={150} autoComplete="name" value={f.nome} onChange={(e) => set({ ...f, nome: e.target.value })} className={CAMPO} /></Campo>
+        <div className="grid grid-cols-2 gap-3">
+          <Campo rotulo="Perfil *">
+            <select required value={f.perfil} onChange={(e) => set({ ...f, perfil: e.target.value })} className={CAMPO}>
+              <option value="">Selecione</option>{PERFIS.map((p) => <option key={p}>{p}</option>)}
+            </select>
+          </Campo>
+          <Campo rotulo="Estado (UF) *">
+            <select required value={f.uf} onChange={(e) => set({ ...f, uf: e.target.value })} className={CAMPO}>
+              <option value="">Selecione</option>{UFS.map((u) => <option key={u}>{u}</option>)}
+            </select>
+          </Campo>
+          <Campo rotulo="Empresa / instituição"><input maxLength={200} autoComplete="organization" value={f.instituicao} onChange={(e) => set({ ...f, instituicao: e.target.value })} className={CAMPO} /></Campo>
+          <Campo rotulo="WhatsApp"><input type="tel" maxLength={30} autoComplete="tel" value={f.whatsapp} onChange={(e) => set({ ...f, whatsapp: e.target.value })} className={CAMPO} /></Campo>
+        </div>
+      </>
+    );
+
+    // modo: 'entrar' | 'cadastrar' | 'esqueci' | 'novaSenha' | 'admin'
+    function ContaModal({ modo, setModo, onAviso }) {
+      const [f, setF] = useState({ nome: '', perfil: '', uf: '', instituicao: '', whatsapp: '', email: '', senha: '', senha2: '', aceite: false });
+      const [erro, setErro] = useState('');
+      const [enviado, setEnviado] = useState('');
+      const [ocupado, setOcupado] = useState(false);
+      useEffect(() => { setErro(''); setEnviado(''); setF((p) => ({ ...p, senha: '', senha2: '' })); }, [modo]);
+      const volta = window.location.origin + window.location.pathname;
+      const enviar = async (ev) => {
+        ev.preventDefault();
+        setErro('');
+        if (['cadastrar', 'novaSenha'].includes(modo) && f.senha !== f.senha2) { setErro('As duas senhas não são iguais.'); return; }
+        setOcupado(true);
+        const email = f.email.trim().toLowerCase();
+        try {
+          if (modo === 'cadastrar') {
+            const r = await sbRun((sb) => sb.auth.signUp({
+              email, password: f.senha,
+              options: {
+                emailRedirectTo: volta,
+                data: { nome: f.nome.trim(), perfil: f.perfil, uf: f.uf, instituicao: f.instituicao.trim(), whatsapp: f.whatsapp.trim(), consentimento: f.aceite }
+              }
+            }));
+            if (r.session) { setModo(null); onAviso('Cadastro concluído. Bem-vindo(a)!'); }
+            else setEnviado(`Quase lá: abra o link de confirmação enviado para ${email}. Se você já tinha cadastro, use "Entrar".`);
+          } else if (modo === 'esqueci') {
+            await sbRun((sb) => sb.auth.resetPasswordForEmail(email, { redirectTo: volta }));
+            setEnviado(`Se ${email} tiver cadastro, o link para criar nova senha chega em instantes.`);
+          } else if (modo === 'novaSenha') {
+            await sbRun((sb) => sb.auth.updateUser({ password: f.senha }));
+            setModo(null); onAviso('Senha alterada.');
+          } else {
+            const r = await sbRun((sb) => sb.auth.signInWithPassword({ email, password: f.senha }));
+            if (modo === 'admin') {
+              const a = await sbRun((sb) => sb.from('administradores').select('id').eq('id', r.user.id));
+              if (!a.length) {
+                await (await getSb()).auth.signOut({ scope: 'local' });
+                setErro('Esta conta não tem acesso de administrador.');
+                return;
+              }
+            }
+            setModo(null); onAviso('Você entrou na sua conta.');
+          }
+        } catch (e) { setErro(msgErro(e)); } finally { setOcupado(false); }
+      };
+      const titulo = { entrar: 'Entrar', cadastrar: 'Criar cadastro gratuito', esqueci: 'Recuperar senha', novaSenha: 'Criar nova senha', admin: 'Acesso do administrador' }[modo];
+      const link = 'font-semibold text-indigo-700 hover:underline cursor-pointer';
+      return (
+        <div className="fixed inset-0 z-50 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-label={titulo}>
+          <div className="fixed inset-0 bg-slate-900/75" onClick={() => setModo(null)} />
+          <form onSubmit={enviar} className="relative bg-white rounded-2xl max-w-md w-full max-h-[92vh] overflow-y-auto p-6 shadow-2xl z-10 space-y-3 text-xs">
+            <div className="flex justify-between items-center">
+              <h3 className="font-bold text-slate-900 text-base">{titulo}</h3>
+              <button type="button" aria-label="Fechar" onClick={() => setModo(null)} className="cursor-pointer"><Icon name="x" className="w-5 h-5 text-slate-400" /></button>
+            </div>
+            {enviado ? <p className="rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 p-3 text-sm">{enviado}</p> : (
+              <>
+                {modo === 'cadastrar' && <CamposPerfil f={f} set={setF} />}
+                {modo !== 'novaSenha' && <Campo rotulo={modo === 'admin' ? 'Usuário (e-mail)' : 'E-mail *'}><input type="email" required autoComplete="username" value={f.email} onChange={(e) => setF({ ...f, email: e.target.value })} className={CAMPO} /></Campo>}
+                {modo !== 'esqueci' && (
+                  <Campo rotulo={modo === 'cadastrar' || modo === 'novaSenha' ? 'Senha (mínimo 8 caracteres) *' : 'Senha'}>
+                    <input type="password" required minLength={['cadastrar', 'novaSenha'].includes(modo) ? 8 : undefined} maxLength={72} autoComplete={['cadastrar', 'novaSenha'].includes(modo) ? 'new-password' : 'current-password'} value={f.senha} onChange={(e) => setF({ ...f, senha: e.target.value })} className={CAMPO} />
+                  </Campo>
+                )}
+                {['cadastrar', 'novaSenha'].includes(modo) && <Campo rotulo="Repita a senha *"><input type="password" required maxLength={72} autoComplete="new-password" value={f.senha2} onChange={(e) => setF({ ...f, senha2: e.target.value })} className={CAMPO} /></Campo>}
+                {modo === 'cadastrar' && (
+                  <label className="flex items-start gap-2 text-slate-600 cursor-pointer">
+                    <input type="checkbox" required checked={f.aceite} onChange={(e) => setF({ ...f, aceite: e.target.checked })} className="mt-0.5" />
+                    <span>Autorizo o InovaBusca AI a guardar meu cadastro, meus projetos e minhas pesquisas para encontrar editais compatíveis. Os administradores do site podem ver esses dados. Posso excluir minha conta e tudo que é meu quando quiser, em "Minha conta".</span>
+                  </label>
+                )}
+                {erro && <p role="alert" className="rounded-xl bg-rose-50 border border-rose-200 text-rose-800 p-2.5 font-semibold">{erro}</p>}
+                <button type="submit" disabled={ocupado} className="w-full py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 disabled:opacity-60 text-white font-bold cursor-pointer">
+                  {ocupado ? 'Aguarde…' : { entrar: 'Entrar', admin: 'Entrar', cadastrar: 'Criar cadastro', esqueci: 'Enviar link', novaSenha: 'Salvar senha' }[modo]}
+                </button>
+              </>
+            )}
+            <div className="flex justify-between pt-1">
+              {['entrar', 'admin'].includes(modo) && <button type="button" onClick={() => setModo('esqueci')} className={link}>Esqueci a senha</button>}
+              {modo === 'entrar' && <button type="button" onClick={() => setModo('cadastrar')} className={link}>Criar cadastro</button>}
+              {['cadastrar', 'esqueci'].includes(modo) && <button type="button" onClick={() => setModo('entrar')} className={link}>Já tenho cadastro: entrar</button>}
+            </div>
+          </form>
+        </div>
+      );
+    }
+
+    // USUÁRIO: cadastro, projetos (TAP), novas oportunidades e histórico de pesquisas
+    function MinhaConta({ dados, recarregar, editais, abrirEdital, abrirProjeto, onAviso, novoProjeto }) {
+      const { usuario, projetos, pesquisas } = dados;
+      const [perfil, setPerfil] = useState(usuario);
+      const [excluir, setExcluir] = useState('');
+      const [confirma, setConfirma] = useState('');
+      useEffect(() => setPerfil(usuario), [usuario]);
+      const fazer = async (f, ok) => {
+        try { await sbRun(f); await recarregar(); if (ok) onAviso(ok); } catch (e) { onAviso(msgErro(e)); }
+      };
+      const apagar = (tabela, id) => {
+        if (confirma !== id) { setConfirma(id); return; }
+        setConfirma(''); fazer((sb) => sb.from(tabela).delete().eq('id', id), 'Excluído.');
+      };
+      const acao = 'px-3 py-1.5 rounded-lg text-xs font-bold cursor-pointer';
+      return (
+        <div className="space-y-6 max-w-5xl mx-auto">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h2 className="text-xl font-bold text-slate-900">Minha conta</h2>
+              <p className="text-xs text-slate-600">{usuario.nome || usuario.email} • {projetos.length} projeto(s) • {pesquisas.length} pesquisa(s)</p>
+            </div>
+            <button onClick={novoProjeto} className="px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-bold cursor-pointer">Novo projeto</button>
+          </div>
+
+          <section className="space-y-3">
+            <h3 className="font-bold text-slate-900 text-base">Meus projetos</h3>
+            {projetos.length === 0 && <p className={`${CARTAO} text-sm text-slate-600`}>Nenhum projeto salvo. Preencha os dados em "Mach a TAP" e clique em "Salvar pesquisa".</p>}
+            {projetos.map((p) => {
+              const novos = p.alerta_ativo ? novosDoProjeto(editais, p) : [];
+              return (
+                <div key={p.id} className={`${CARTAO} space-y-3 text-xs`}>
+                  <div className="flex flex-wrap items-start justify-between gap-2">
+                    <div className="min-w-0">
+                      <p className="font-bold text-slate-900 text-sm break-words">{p.titulo}</p>
+                      <p className="text-slate-500">{p.tap.porte} • {p.tap.uf} • {p.tap.trlAtual} • atualizado em {dataBr(p.atualizado_em)}</p>
+                    </div>
+                    <div className="flex gap-2">
+                      <button onClick={() => abrirProjeto(p)} className={`${acao} bg-slate-100 text-slate-800`}>Abrir e pesquisar</button>
+                      <button onClick={() => apagar('projetos', p.id)} className={`${acao} ${confirma === p.id ? 'bg-rose-600 text-white' : 'text-rose-700'}`}>{confirma === p.id ? 'Confirmar: apaga também as pesquisas' : 'Excluir'}</button>
+                    </div>
+                  </div>
+                  <div className="flex flex-wrap items-center gap-3 text-slate-700">
+                    <label className="flex items-center gap-2 cursor-pointer">
+                      <input type="checkbox" checked={p.alerta_ativo} onChange={(e) => { const v = e.target.checked; fazer((sb) => sb.from('projetos').update({ alerta_ativo: v }).eq('id', p.id)); }} />
+                      Mostrar novas oportunidades
+                    </label>
+                    <label className="flex items-center gap-2">Aderência mínima
+                      <select value={p.min_score} onChange={(e) => { const v = Number(e.target.value); fazer((sb) => sb.from('projetos').update({ min_score: v }).eq('id', p.id)); }} className="rounded-lg border border-slate-300 px-2 py-1 bg-white">
+                        {[50, 70, 85].map((n) => <option key={n} value={n}>{n}%</option>)}
+                      </select>
+                    </label>
+                  </div>
+                  {novos.length > 0 && (
+                    <div className="rounded-xl border border-emerald-200 bg-emerald-50 p-3 space-y-2">
+                      <div className="flex justify-between gap-2">
+                        <b className="text-emerald-900">{novos.length} oportunidade(s) nova(s)</b>
+                        <button onClick={() => fazer((sb) => sb.from('projetos').update({ editais_vistos: editais.map((e) => e.id) }).eq('id', p.id))} className="font-semibold text-emerald-800 hover:underline cursor-pointer">Marcar como vistas</button>
+                      </div>
+                      {novos.slice(0, 10).map((m) => (
+                        <button key={m.edital.id} onClick={() => abrirEdital(m.edital)} className="block text-left w-full text-slate-800 hover:underline cursor-pointer">
+                          <b>{m.score}%</b> · {m.edital.titulo} · prazo {prazoBr(m.edital.dataLimite)}
+                        </button>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              );
+            })}
+          </section>
+
+          <section className="space-y-3">
+            <h3 className="font-bold text-slate-900 text-base">Minhas pesquisas</h3>
+            {pesquisas.length === 0 && <p className={`${CARTAO} text-sm text-slate-600`}>O histórico aparece aqui depois da primeira pesquisa salva.</p>}
+            {pesquisas.map((q) => (
+              <div key={q.id} className={`${CARTAO} space-y-3 text-xs`}>
+                <div className="flex flex-wrap items-start justify-between gap-2">
+                  <div className="min-w-0">
+                    <p className="font-bold text-slate-900 text-sm break-words">{q.titulo}</p>
+                    <p className="text-slate-500">{dataBr(q.criado_em)} • melhor aderência {q.melhor_score}%</p>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <select aria-label="Situação da pesquisa" value={q.situacao} onChange={(e) => { const v = e.target.value; fazer((sb) => sb.from('pesquisas').update({ situacao: v }).eq('id', q.id), 'Situação atualizada.'); }} className="rounded-lg border border-slate-300 px-2 py-1.5 bg-white font-semibold">
+                      {SITUACOES.map((s) => <option key={s}>{s}</option>)}
+                    </select>
+                    <button onClick={() => apagar('pesquisas', q.id)} className={`${acao} ${confirma === q.id ? 'bg-rose-600 text-white' : 'text-rose-700'}`}>{confirma === q.id ? 'Confirmar exclusão' : 'Excluir'}</button>
+                  </div>
+                </div>
+                <ResultadosPesquisa lista={q.resultados} editais={editais} abrirEdital={abrirEdital} />
+                <textarea rows={2} maxLength={4000} aria-label="Anotações" placeholder="Anotações (salvas ao sair do campo)" defaultValue={q.anotacoes}
+                  onBlur={(e) => { const v = e.target.value; if (v !== q.anotacoes) fazer((sb) => sb.from('pesquisas').update({ anotacoes: v }).eq('id', q.id), 'Anotação salva.'); }} className={CAMPO} />
+              </div>
+            ))}
+          </section>
+
+          <form onSubmit={(e) => { e.preventDefault(); const { nome, perfil: pf, uf, instituicao, whatsapp } = perfil; fazer((sb) => sb.from('usuarios').update({ nome, perfil: pf, uf, instituicao, whatsapp }).eq('id', usuario.id), 'Cadastro atualizado.'); }} className={`${CARTAO} space-y-3`}>
+            <h3 className="font-bold text-slate-900 text-base">Meu cadastro</h3>
+            <p className="text-xs text-slate-500">E-mail de acesso: {usuario.email}</p>
+            <CamposPerfil f={perfil} set={setPerfil} />
+            <button type="submit" className="px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-bold cursor-pointer">Salvar cadastro</button>
+          </form>
+
+          <div className={`${CARTAO} space-y-2 text-xs`}>
+            <h3 className="font-bold text-slate-900 text-sm">Excluir minha conta</h3>
+            <p className="text-slate-600">Apaga de vez o cadastro, os projetos e as pesquisas. Para confirmar, digite EXCLUIR.</p>
+            <div className="flex gap-2">
+              <input aria-label="Digite EXCLUIR para confirmar" value={excluir} onChange={(e) => setExcluir(e.target.value)} className="rounded-xl border border-slate-300 px-3 py-2 w-40" />
+              <button disabled={excluir !== 'EXCLUIR'} onClick={async () => {
+                try { await sbRun((sb) => sb.rpc('excluir_minha_conta')); await (await getSb()).auth.signOut({ scope: 'local' }); onAviso('Conta excluída.'); } catch (e) { onAviso(msgErro(e)); }
+              }} className="px-4 py-2 rounded-xl bg-rose-600 disabled:opacity-40 text-white font-bold cursor-pointer">Excluir conta</button>
+            </div>
+          </div>
+        </div>
+      );
+    }
+
+    const ResultadosPesquisa = ({ lista, editais, abrirEdital }) => (
+      <ul className="divide-y divide-slate-100 text-xs">
+        {(Array.isArray(lista) ? lista : []).map((r, i) => {
+          const ed = editais.find((e) => e.id === r.id);
+          return (
+            <li key={i} className="py-1.5 flex gap-3">
+              <b className="w-10 shrink-0 text-slate-900">{Number(r.score) || 0}%</b>
+              <span className="flex-1 min-w-0 text-slate-700">
+                {ed ? <button onClick={() => abrirEdital(ed)} className="text-left hover:underline cursor-pointer">{String(r.titulo)}</button> : `${r.titulo} (fora da lista atual)`}
+              </span>
+              <span className="shrink-0 text-slate-500">{prazoBr(String(r.prazo || ''))}</span>
+            </li>
+          );
+        })}
+      </ul>
+    );
+
+    function baixarCsv(nome, linhas) {
+      // apóstrofo impede que um texto do usuário vire fórmula no Excel
+      const cel = (v) => { let s = String(v ?? ''); if (/^[=+\-@\t\r]/.test(s)) s = `'${s}`; return `"${s.replace(/"/g, '""')}"`; };
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(new Blob(['﻿' + linhas.map((l) => l.map(cel).join(';')).join('\r\n')], { type: 'text/csv;charset=utf-8' }));
+      a.download = nome; a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 3000);
+    }
+
+    // ADMINISTRADOR: visualização de todos os cadastros, projetos e pesquisas
+    function BancoAdmin({ editais, abrirEdital }) {
+      const [d, setD] = useState(null);
+      const [erro, setErro] = useState('');
+      const [aba, setAba] = useState('usuarios');
+      const [busca, setBusca] = useState('');
+      const [aberto, setAberto] = useState(null);
+      const carregar = async () => {
+        setErro('');
+        try {
+          const [us, projetos, pesquisas, admins] = await Promise.all(['usuarios', 'projetos', 'pesquisas', 'administradores'].map(sbTodos));
+          const ids = new Set(admins.map((a) => a.id));
+          setD({ usuarios: us.filter((u) => !ids.has(u.id)), todos: Object.fromEntries(us.map((u) => [u.id, u])), projetos, pesquisas, admins });
+        } catch (e) { setErro(msgErro(e)); }
+      };
+      useEffect(() => { carregar(); }, []);
+      if (erro) return <div className={`${CARTAO} text-sm text-rose-800`}>{erro} <button onClick={carregar} className="font-bold underline cursor-pointer">Tentar de novo</button></div>;
+      if (!d) return <p className="text-sm text-slate-600">Carregando o banco de dados…</p>;
+      const conta = (lista, id) => lista.filter((x) => x.user_id === id).length;
+      const dono = (id) => d.todos[id] || { nome: '', email: '—' };
+      const T = {
+        usuarios: {
+          rotulo: 'Usuários', dados: d.usuarios,
+          cols: ['Nome', 'E-mail', 'WhatsApp', 'Perfil', 'Instituição', 'UF', 'Projetos', 'Pesquisas', 'Cadastro', 'Aceite LGPD'],
+          linha: (u) => [u.nome, u.email, u.whatsapp, u.perfil, u.instituicao, u.uf, conta(d.projetos, u.id), conta(d.pesquisas, u.id), dataBr(u.criado_em), dataBr(u.consentimento_em)]
+        },
+        projetos: {
+          rotulo: 'Projetos (TAP)', dados: d.projetos,
+          cols: ['Projeto', 'Usuário', 'E-mail', 'Porte', 'UF', 'TRL', 'Orçamento (R$)', 'Parceria ICT', 'Contrapartida', 'Palavras-chave', 'Atualizado'],
+          linha: (p) => [p.titulo, dono(p.user_id).nome, dono(p.user_id).email, p.tap.porte, p.tap.uf, p.tap.trlAtual, Number(p.tap.orcamentoDesejado || 0).toLocaleString('pt-BR'), p.tap.possuiParceriaIct ? 'Sim' : 'Não', p.tap.aceitaContrapartida ? 'Sim' : 'Não', p.tap.palavrasChave, dataBr(p.atualizado_em)]
+        },
+        pesquisas: {
+          rotulo: 'Pesquisas Mach a TAP', dados: d.pesquisas,
+          cols: ['Projeto', 'Data', 'Usuário', 'E-mail', 'Melhor edital', 'Aderência', 'Situação', 'Anotações'],
+          linha: (q) => [q.titulo, dataBr(q.criado_em), dono(q.user_id).nome, dono(q.user_id).email, q.resultados[0]?.titulo || '—', `${q.melhor_score}%`, q.situacao, q.anotacoes]
+        },
+        admins: { rotulo: 'Administradores', dados: d.admins, cols: ['E-mail', 'Desde'], linha: (a) => [a.email, dataBr(a.criado_em)] }
+      };
+      const t = T[aba];
+      const termo = semAcento(busca);
+      const linhas = t.dados.map((x) => ({ x, c: t.linha(x).map((v) => String(v ?? '')) })).filter(({ c }) => semAcento(c.join(' ')).includes(termo));
+      return (
+        <div className="space-y-5">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h2 className="text-xl font-bold text-slate-900">Banco de dados</h2>
+              <p className="text-xs text-slate-600">Cadastros, projetos e pesquisas de todos os usuários. Somente leitura.</p>
+            </div>
+            <div className="flex gap-2">
+              <button onClick={carregar} className="px-3 py-2 rounded-xl bg-white border border-slate-300 text-slate-800 text-xs font-bold cursor-pointer">Atualizar</button>
+              <button onClick={() => baixarCsv(`inovabusca_${aba}_${new Date().toISOString().slice(0, 10)}.csv`, [t.cols, ...linhas.map((l) => l.c)])} className="px-3 py-2 rounded-xl bg-emerald-700 text-white text-xs font-bold cursor-pointer">Exportar para Excel (CSV)</button>
+            </div>
+          </div>
+          <div className="flex flex-wrap items-center gap-2">
+            {Object.entries(T).map(([k, v]) => (
+              <button key={k} onClick={() => { setAba(k); setAberto(null); }} aria-pressed={aba === k} className={`px-3 py-2 rounded-xl text-xs font-bold cursor-pointer border ${aba === k ? 'bg-slate-900 text-white border-slate-900' : 'bg-white text-slate-700 border-slate-300'}`}>{v.rotulo} ({v.dados.length})</button>
+            ))}
+            <input type="search" aria-label="Buscar no banco" placeholder="Buscar nome, e-mail, projeto…" value={busca} onChange={(e) => setBusca(e.target.value)} className="ml-auto w-full sm:w-64 rounded-xl border border-slate-300 px-3 py-2 text-xs bg-white" />
+          </div>
+          <div className={`${CARTAO} overflow-x-auto`}>
+            <table className="w-full text-xs text-left">
+              <thead className="text-slate-500"><tr>{t.cols.map((c) => <th key={c} className="py-2 pr-4 whitespace-nowrap">{c}</th>)}</tr></thead>
+              <tbody>
+                {linhas.map(({ x, c }) => (
+                  <React.Fragment key={x.id}>
+                    <tr className="border-t border-slate-100 align-top">
+                      {c.map((v, i) => (
+                        <td key={i} className={`py-2 pr-4 ${i === 0 ? 'font-semibold text-slate-900' : 'text-slate-700'}`}>
+                          {i === 0 && aba !== 'admins'
+                            ? <button aria-expanded={aberto === x.id} onClick={() => setAberto(aberto === x.id ? null : x.id)} className="text-left text-indigo-700 hover:underline cursor-pointer">{v || '(sem nome)'}</button>
+                            : <span className="line-clamp-3">{v}</span>}
+                        </td>
+                      ))}
+                    </tr>
+                    {aberto === x.id && (
+                      <tr><td colSpan={c.length} className="pb-4">
+                        <div className="rounded-xl bg-slate-50 border border-slate-200 p-4 space-y-3">
+                          {aba === 'projetos' && <p className="whitespace-pre-wrap text-slate-700">{x.tap.descricao || 'Sem descrição.'}</p>}
+                          {aba === 'pesquisas' && <><ResultadosPesquisa lista={x.resultados} editais={editais} abrirEdital={abrirEdital} />{x.anotacoes && <p className="whitespace-pre-wrap text-slate-700"><b>Anotações:</b> {x.anotacoes}</p>}</>}
+                          {aba === 'usuarios' && (conta(d.pesquisas, x.id) + conta(d.projetos, x.id) === 0 ? <p className="text-slate-600">Ainda sem projetos ou pesquisas.</p> : d.projetos.filter((p) => p.user_id === x.id).map((p) => (
+                            <div key={p.id}><b className="text-slate-900">{p.titulo}</b>
+                              {d.pesquisas.filter((q) => q.projeto_id === p.id).map((q) => <p key={q.id} className="text-slate-600">{dataBr(q.criado_em)} • {q.melhor_score}% • {q.situacao} • {q.resultados[0]?.titulo}</p>)}
+                            </div>
+                          )))}
+                        </div>
+                      </td></tr>
+                    )}
+                  </React.Fragment>
+                ))}
+              </tbody>
+            </table>
+            {linhas.length === 0 && <p className="py-4 text-sm text-slate-600">{busca ? 'Nada encontrado para esta busca.' : 'Ainda não há registros.'}</p>}
+          </div>
+        </div>
+      );
+    }
+
     function App() {
       // Estados Principais
       const [editais, setEditais] = useState(() =>
@@ -3363,6 +3775,13 @@
 
       // Estado e helper de Toast de feedback
       const [toastMessage, setToastMessage] = useState(null);
+
+      // Banco de dados: sessão, dados do usuário e projeto aberto no Mach a TAP
+      const [contaModo, setContaModo] = useState(null);
+      const [sessao, setSessao] = useState(null);
+      const [meusDados, setMeusDados] = useState(null);
+      const [projetoId, setProjetoId] = useState(null);
+      const [salvando, setSalvando] = useState(false);
 
       const showToast = (msg) => {
         setToastMessage(msg);
@@ -3465,6 +3884,7 @@
       };
 
       const handleSolicitarEnquadramentoEdital = (edital) => {
+        setProjetoId(null);
         setTapData((prev) => ({
           ...prev,
           titulo: `Projeto de P&D — ${edital.orgao} (${edital.temas.slice(0, 2).join(' & ')})`,
@@ -3490,7 +3910,6 @@
             if (onlySaved && !savedIds.includes(edital.id)) return false;
 
             if (searchQuery.trim() !== '') {
-              const semAcento = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
               const alvo = semAcento(
                 [edital.titulo, edital.orgao, edital.uf, edital.esfera, edital.modalidade, edital.resumoObjetivo, ...edital.temas].join(' ')
               );
@@ -3795,11 +4214,90 @@
         }
       }, [editais]);
 
-      const tab = role !== 'admin' && ['portfolio', 'textos', 'assinantes'].includes(activeMainTab) ? 'buscador' : activeMainTab;
+      const tabBloqueada =
+        (role !== 'admin' && ['portfolio', 'textos', 'assinantes', 'banco'].includes(activeMainTab)) ||
+        (activeMainTab === 'conta' && !meusDados) || (activeMainTab === 'banco' && !DB_ON);
+      const tab = tabBloqueada ? 'buscador' : activeMainTab;
+
+      // Sessão do banco de dados
+      useEffect(() => {
+        if (!DB_ON) return;
+        let sub; let vivo = true;
+        getSb().then((sb) => {
+          if (!vivo) return;
+          sub = sb.auth.onAuthStateChange((evento, s) => {
+            if (evento === 'PASSWORD_RECOVERY') setContaModo('novaSenha');
+            setSessao((ant) => (ant?.user?.id === s?.user?.id ? ant : s));
+          }).data.subscription;
+        }).catch((e) => showToast(msgErro(e)));
+        return () => { vivo = false; if (sub) sub.unsubscribe(); };
+      }, []);
+      const uid = sessao?.user?.id || null;
+      const uidRef = useRef(null);
+      uidRef.current = uid;
+      const carregarMeusDados = async (id = uid) => {
+        const [usuario, projetos, pesquisas] = await Promise.all([
+          sbRun((sb) => sb.from('usuarios').select('*').eq('id', id).single()),
+          sbRun((sb) => sb.from('projetos').select('*').eq('user_id', id).order('atualizado_em', { ascending: false })),
+          sbRun((sb) => sb.from('pesquisas').select('*').eq('user_id', id).order('criado_em', { ascending: false }))
+        ]);
+        if (uidRef.current === id) setMeusDados({ usuario, projetos, pesquisas });
+      };
+      useEffect(() => {
+        if (!DB_ON) return;
+        setMeusDados(null); setProjetoId(null); setRole('usuario');
+        if (!uid) return;
+        (async () => {
+          try {
+            const adm = await sbRun((sb) => sb.from('administradores').select('id').eq('id', uid));
+            if (uidRef.current !== uid) return;
+            if (adm.length) { setRole('admin'); setActiveMainTab('banco'); }
+            else await carregarMeusDados(uid);
+          } catch (e) { showToast(msgErro(e)); }
+        })();
+      }, [uid]);
+      const sairDaConta = async () => {
+        try { await (await getSb()).auth.signOut({ scope: 'local' }); } catch (e) {}
+        setActiveMainTab('buscador'); setTapData(SAMPLE_TAPS[0].data); showToast('Você saiu da conta.');
+      };
+      const novidades = useMemo(
+        () => (meusDados ? meusDados.projetos.filter((p) => p.alerta_ativo).reduce((n, p) => n + novosDoProjeto(editais, p).length, 0) : 0),
+        [meusDados, editais]
+      );
+      const novoProjeto = () => {
+        setProjetoId(null);
+        setTapData({ ...TAP_VAZIO, uf: meusDados?.usuario.uf || 'RS' });
+        setActiveMainTab('tap');
+      };
+      // Grava o projeto (novo ou aberto) e um retrato do ranking de hoje
+      const salvarPesquisa = async () => {
+        if (salvando) return;
+        if (!uid) { setContaModo('cadastrar'); showToast('Crie seu cadastro ou entre para salvar a pesquisa.'); return; }
+        if (role === 'admin') { showToast('A conta de administrador só visualiza. Use uma conta de usuário para salvar pesquisas.'); return; }
+        const titulo = tapData.titulo.trim().slice(0, 300);
+        if (!titulo) { showToast('Dê um título ao projeto antes de salvar.'); return; }
+        if (SAMPLE_TAPS.some((x) => x.data.titulo === titulo)) { showToast('Este é um projeto de exemplo. Clique em "Novo projeto" e preencha com os seus dados.'); return; }
+        setSalvando(true);
+        try {
+          const reg = { titulo, tap: tapData, editais_vistos: editais.map((e) => e.id) };
+          let pid = projetoId;
+          if (pid) {
+            const r = await sbRun((sb) => sb.from('projetos').update({ ...reg, atualizado_em: new Date().toISOString() }).eq('id', pid).select('id'));
+            if (!r.length) pid = null;
+          }
+          if (!pid) pid = (await sbRun((sb) => sb.from('projetos').insert(reg).select('id').single())).id;
+          setProjetoId(pid);
+          const resultados = tapMatches.slice(0, 10).map((m) => ({ id: m.edital.id, titulo: m.edital.titulo, orgao: m.edital.orgao, score: m.score, prazo: m.edital.dataLimite }));
+          await sbRun((sb) => sb.from('pesquisas').insert({ projeto_id: pid, titulo, tap: tapData, resultados, melhor_score: resultados[0]?.score || 0 }));
+          await carregarMeusDados();
+          showToast('Pesquisa salva em "Minha conta".');
+        } catch (e) { showToast(msgErro(e)); } finally { setSalvando(false); }
+      };
       const mySub = subscribers.find((s) => s.email === myEmail);
       const myAlerts = alerts.filter((a) => a.email === myEmail);
       const unreadCount = myAlerts.filter((a) => !a.lido).length;
       const openRadar = () => {
+        if (DB_ON) { salvarPesquisa(); return; }
         setRadarForm((prev) => ({ ...prev, nomeProjeto: tapData.titulo }));
         setIsRadarModalOpen(true);
       };
@@ -3834,7 +4332,11 @@
         return () => clearTimeout(t);
       }, [siteTexts]);
 
-      const tabList = role === 'admin'
+      const tabList = DB_ON
+        ? role === 'admin'
+          ? [['banco', 'Banco de Dados'], ['buscador', 'Explorar Editais'], ['tap', 'Mach a TAP'], ['portfolio', `Curadoria (${pendingCuration.length})`], ['textos', 'Textos do Site']]
+          : [['buscador', 'Explorar Editais'], ['tap', 'Mach a TAP'], ...(meusDados ? [['conta', novidades ? `Minha conta (${novidades} nova${novidades > 1 ? 's' : ''})` : 'Minha conta']] : [])]
+        : role === 'admin'
         ? [['buscador', 'Explorar Editais'], ['tap', 'Mach a TAP'], ['portfolio', `Curadoria (${pendingCuration.length})`], ['textos', 'Textos do Site'], ['assinantes', `Assinantes (${subscribers.length})`]]
         : [['buscador', 'Explorar Editais'], ['tap', 'Mach a TAP'], ['alertas', unreadCount ? `Meus Alertas (${unreadCount})` : 'Meus Alertas']];
 
@@ -4218,6 +4720,9 @@
 
                 {/* Ações Diretas */}
                 <div className="flex items-center gap-2">
+                  {DB_ON ? (!uid && (
+                    <button onClick={() => setContaModo('entrar')} className="px-3 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs cursor-pointer">Entrar / Cadastrar</button>
+                  )) : (
                   <button
                     onClick={() => {
                       setRadarForm((prev) => ({
@@ -4240,6 +4745,7 @@
                       {isUserRegistered ? 'Radar Ativo' : 'Receber Alertas'}
                     </span>
                   </button>
+                  )}
 
                   {role === 'admin' && (<>
                   <button
@@ -4278,12 +4784,13 @@
                   </>)}
                   <button
                     onClick={() => {
+                      if (DB_ON) { if (uid) sairDaConta(); else setContaModo('admin'); return; }
                       if (role === 'admin') { setRole('usuario'); setActiveMainTab('buscador'); }
                       else { setAdminPass(''); setIsAdminLoginOpen(true); }
                     }}
                     className="px-3 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 font-semibold text-xs cursor-pointer"
                   >
-                    {role === 'admin' ? 'Sair do Admin' : 'Administrador'}
+                    {DB_ON && uid ? 'Sair' : role === 'admin' ? 'Sair do Admin' : 'Administrador'}
                   </button>
                 </div>
               </div>
@@ -4785,17 +5292,12 @@
                     </div>
 
                     <button
-                      onClick={() => {
-                        setRadarForm((prev) => ({
-                          ...prev,
-                          nomeProjeto: tapData.titulo
-                        }));
-                        setIsRadarModalOpen(true);
-                      }}
+                      onClick={openRadar}
+                      disabled={salvando}
                       className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs shadow-sm transition-all shrink-0 cursor-pointer"
                     >
                       <Icon name="bellRing" className="w-4 h-4" />
-                      <span>Ativar Alerta Automático deste Projeto</span>
+                      <span>{DB_ON ? (salvando ? 'Salvando…' : projetoId ? 'Atualizar projeto e salvar pesquisa' : 'Salvar pesquisa') : 'Ativar Alerta Automático deste Projeto'}</span>
                     </button>
                   </div>
 
@@ -4805,12 +5307,13 @@
                     {SAMPLE_TAPS.map((sample) => (
                       <button
                         key={sample.label}
-                        onClick={() => setTapData(sample.data)}
+                        onClick={() => { setProjetoId(null); setTapData(sample.data); }}
                         className="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-xs font-semibold text-white transition-colors cursor-pointer"
                       >
                         {sample.label}
                       </button>
                     ))}
+                    <button onClick={novoProjeto} className="px-3 py-1.5 rounded-lg bg-white text-slate-900 text-xs font-bold cursor-pointer">Novo projeto (em branco)</button>
                   </div>
                 </div>
 
@@ -4862,15 +5365,7 @@
                           onChange={(e) => setTapData({ ...tapData, uf: e.target.value })}
                           className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs text-slate-900 bg-white"
                         >
-                          <option value="RS">RS (Rio Grande do Sul)</option>
-                          <option value="SP">SP (São Paulo)</option>
-                          <option value="RJ">RJ (Rio de Janeiro)</option>
-                          <option value="MG">MG (Minas Gerais)</option>
-                          <option value="PA">PA (Pará)</option>
-                          <option value="BA">BA (Bahia)</option>
-                          <option value="PE">PE (Pernambuco)</option>
-                          <option value="SC">SC (Santa Catarina)</option>
-                          <option value="PR">PR (Paraná)</option>
+                          {UFS.map((u) => <option key={u} value={u}>{u}</option>)}
                         </select>
                       </div>
                     </div>
@@ -5100,6 +5595,14 @@
                   </div>
                 </div>
               </div>
+            ) : tab === 'conta' ? (
+              <MinhaConta
+                dados={meusDados} recarregar={() => carregarMeusDados()} editais={editais} abrirEdital={setActiveEdital} onAviso={showToast}
+                novoProjeto={novoProjeto}
+                abrirProjeto={(p) => { setProjetoId(p.id); setTapData({ ...TAP_VAZIO, ...p.tap }); setActiveMainTab('tap'); }}
+              />
+            ) : tab === 'banco' ? (
+              <BancoAdmin editais={editais} abrirEdital={setActiveEdital} />
             ) : tab === 'alertas' ? (
               /* ================= USUÁRIO: MEUS ALERTAS ================= */
               <div className="space-y-6 max-w-4xl mx-auto">
@@ -5509,6 +6012,8 @@
               </div>
             )}
           </main>
+
+          {contaModo && <ContaModal modo={contaModo} setModo={setContaModo} onAviso={showToast} />}
 
           {isAdminLoginOpen && (
             <div className="fixed inset-0 z-50 flex items-center justify-center p-4">

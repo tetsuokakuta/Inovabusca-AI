@@ -8,6 +8,7 @@ com dois perfis: **usuário** (consulta pelo projeto/TAP e recebe alertas) e **a
 | Pasta/arquivo | O que é |
 |---|---|
 | `index.html` | Site completo (React via CDN). Abre direto no GitHub Pages em modo demonstração. |
+| `supabase/` | Banco de dados: cadastro de usuários, projetos, pesquisas do Mach a TAP e administrador. Passo a passo em `supabase/README.md`. |
 | `backend/` | Robô de busca automática, duplo check, curadoria, alertas e API. Veja `backend/README.md`. |
 
 ## Ver o site
@@ -15,7 +16,7 @@ com dois perfis: **usuário** (consulta pelo projeto/TAP e recebe alertas) e **a
 Com o GitHub Pages ativo: `https://tetsuokakuta.github.io/Inovabusca-AI/`
 
 Em modo demonstração (`API_BASE` vazio no `index.html`) os editais são reais, conferidos em 15/12/2026, e não se atualizam sozinhos: sem o robô, é preciso editar o `index.html`. As alterações ficam só no navegador.
-Acesso de administrador na demonstração: senha `kakuta2026` (apenas demonstrativa, troque antes de divulgar).
+Acesso de administrador na demonstração: senha `kakuta2026` (apenas demonstrativa: não protege nada e deixa de valer quando o banco de dados é ligado).
 
 ## Ligar o robô
 
