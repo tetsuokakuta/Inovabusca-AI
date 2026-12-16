@@ -8,6 +8,7 @@ com dois perfis: **usuário** (consulta pelo projeto/TAP e recebe alertas) e **a
 | Pasta/arquivo | O que é |
 |---|---|
 | `index.html` | Site completo (React via CDN). Abre direto no GitHub Pages em modo demonstração. |
+| `portfolio.html` | Portfólio T.P. KAKUTA, ligado ao site. Para editar textos na tela, abra `portfolio.html?editar=1` (não salva no GitHub). |
 | `supabase/` | Banco de dados: cadastro de usuários, projetos, pesquisas do Mach a TAP e administrador. Passo a passo em `supabase/README.md`. |
 | `backend/` | Robô de busca automática, duplo check, curadoria, alertas e API. Veja `backend/README.md`. |
 

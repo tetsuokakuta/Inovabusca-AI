@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Tetsuo Paulo Kakuta — T.P. KAKUTA LTDA</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        slate: {
+                            850: '#151e32',
+                            900: '#0f172a',
+                            950: '#080d1a',
+                        },
+                        brand: {
+                            cyan: '#06b6d4',
+                            emerald: '#10b981',
+                        }
+                    },
+                    animation: {
+                        'fade-in-up': 'fadeInUp 0.6s ease-out forwards',
+                        'pulse-slow': 'pulse 6s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    },
+                    keyframes: {
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(16px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom subtle scrollbar & grid background */
+        .bg-grid-pattern {
+            background-size: 40px 40px;
+            background-image: 
+                linear-gradient(to right, rgba(148, 163, 184, 0.06) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(148, 163, 184, 0.06) 1px, transparent 1px);
+        }
+        .dark .bg-grid-pattern {
+            background-image: 
+                linear-gradient(to right, rgba(6, 182, 212, 0.06) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(6, 182, 212, 0.06) 1px, transparent 1px);
+        }
+        [contenteditable="true"] {
+            outline: 2px dashed #06b6d4;
+            outline-offset: 4px;
+            border-radius: 6px;
+            background-color: rgba(6, 182, 212, 0.06);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-300 antialiased selection:bg-cyan-500/30 selection:text-cyan-200">
+
+    <!-- Toast Notification Container (Replaces alert) -->
+    <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+    <!-- Navigation Bar -->
+    <header class="sticky top-0 z-40 backdrop-blur-md bg-white/80 dark:bg-slate-950/80 border-b border-slate-200/80 dark:border-slate-800/80 transition-colors">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 md:h-20">
+                <!-- Brand -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-cyan-500 to-emerald-500 flex items-center justify-center text-white font-display font-bold text-lg shadow-lg shadow-cyan-500/20 group-hover:scale-105 transition-transform">
+                        TK
+                    </div>
+                    <div>
+                        <span class="block font-display font-bold text-sm sm:text-base tracking-tight text-slate-900 dark:text-white leading-none">
+                            T.P. KAKUTA LTDA
+                        </span>
+                        <span class="block text-[11px] font-medium text-cyan-600 dark:text-cyan-400 tracking-wider uppercase mt-1">
+                            Inovação • PD&amp;I • Governança
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Nav Links -->
+                <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600 dark:text-slate-300">
+                    <a href="#sobre" class="hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors">Sobre</a>
+                    <a href="#atuacao" class="hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors">Áreas de Atuação</a>
+                    <a href="#projetos" class="hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors">Projetos</a>
+                    <a href="#competencias" class="hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors">Competências</a>
+                    <a href="#contato" class="hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors">Contato</a>
+                    <a href="./" class="px-3.5 py-2 rounded-lg bg-emerald-400 hover:bg-emerald-300 text-slate-950 font-bold transition-colors">Abrir InovaBusca</a>
+                </nav>
+
+                <!-- Action Controls: Quick Edit & Theme Toggle -->
+                <div class="flex items-center gap-2 sm:gap-3">
+                    <button id="edit-mode-btn" type="button" hidden title="Ativar/Desativar Modo de Edição Rápida"
+                        class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold border border-slate-200 dark:border-slate-700 bg-slate-100/80 dark:bg-slate-900 text-slate-700 dark:text-slate-300 hover:border-cyan-500/60 hover:text-cyan-600 dark:hover:text-cyan-400 transition-all">
+                        <i data-lucide="pen-line" class="w-3.5 h-3.5"></i>
+                        <span class="hidden sm:inline" id="edit-mode-label">Edição Rápida</span>
+                    </button>
+
+                    <button id="theme-toggle" type="button" aria-label="Alternar tema claro/escuro"
+                        class="p-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-100/80 dark:bg-slate-900 text-slate-700 dark:text-slate-300 hover:border-cyan-500/60 hover:text-cyan-600 dark:hover:text-cyan-400 transition-all">
+                        <i data-lucide="sun" class="w-4 h-4 hidden dark:block"></i>
+                        <i data-lucide="moon" class="w-4 h-4 block dark:hidden"></i>
+                    </button>
+
+                    <button id="mobile-menu-btn" type="button" aria-label="Abrir menu"
+                        class="md:hidden p-2.5 rounded-xl border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">
+                        <i data-lucide="menu" class="w-5 h-5"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 px-4 py-4 space-y-2">
+            <a href="./" class="block px-3 py-2 rounded-lg text-sm font-bold bg-emerald-400 text-slate-950">Abrir InovaBusca</a>
+            <a href="#sobre" class="block px-3 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-900">Sobre Mim</a>
+            <a href="#atuacao" class="block px-3 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-900">Áreas de Atuação</a>
+            <a href="#projetos" class="block px-3 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-900">Projetos em Destaque</a>
+            <a href="#competencias" class="block px-3 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-900">Competências &amp; Ferramentas</a>
+            <a href="#contato" class="block px-3 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-900">Contato</a>
+        </div>
+    </header>
+
+    <!-- Edit Mode Banner -->
+    <div id="edit-banner" class="hidden bg-cyan-500/15 border-b border-cyan-500/30 text-cyan-800 dark:text-cyan-200 text-xs py-2 px-4 text-center">
+        <span class="font-semibold">Modo de Edição Rápida Ativo:</span> Clique em qualquer texto da página para adaptá-lo antes de apresentar ou imprimir (Ctrl+P).
+    </div>
+
+    <main>
+        <!-- 1. HERO SECTION -->
+        <section class="relative overflow-hidden bg-grid-pattern pt-14 pb-20 md:pt-24 md:pb-28 border-b border-slate-200/70 dark:border-slate-800/70">
+            <!-- Decorative Glow Orbs -->
+            <div class="pointer-events-none absolute -top-24 -left-24 w-96 h-96 rounded-full bg-cyan-500/15 blur-3xl animate-pulse-slow"></div>
+            <div class="pointer-events-none absolute top-1/2 -right-24 w-96 h-96 rounded-full bg-emerald-500/15 blur-3xl animate-pulse-slow"></div>
+
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    <!-- Left Content -->
+                    <div class="lg:col-span-7 space-y-6 animate-fade-in-up">
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-500/25 text-cyan-700 dark:text-cyan-300 text-xs font-semibold tracking-wide">
+                            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                            <span class="editable-text">T.P. KAKUTA LTDA • Consultoria Tecnológica &amp; PD&amp;I</span>
+                        </div>
+
+                        <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-[1.1] editable-text">
+                            Tetsuo Paulo Kakuta
+                        </h1>
+
+                        <p class="font-display text-xl sm:text-2xl font-semibold text-transparent bg-clip-text bg-gradient-to-r from-cyan-600 to-emerald-600 dark:from-cyan-400 dark:to-emerald-400 editable-text">
+                            Consultoria Técnica, Gestão de Projetos de Inovação, P&amp;D e Tecnologia
+                        </p>
+
+                        <p class="text-base sm:text-lg text-slate-600 dark:text-slate-300 max-w-2xl leading-relaxed editable-text">
+                            Mais de 15 anos conectando estratégia empresarial, engenharia aplicada, fomento público e governança científica para transformar desafios tecnológicos em resultados concretos.
+                        </p>
+
+                        <div class="flex flex-wrap items-center gap-2 text-sm text-slate-500 dark:text-slate-400 pt-1">
+                            <i data-lucide="map-pin" class="w-4 h-4 text-cyan-500 shrink-0"></i>
+                            <span class="editable-text">São Leopoldo / Porto Alegre — Rio Grande do Sul, Brasil</span>
+                        </div>
+
+                        <div class="flex flex-wrap items-center gap-4 pt-3">
+                            <a href="#projetos"
+                               class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-gradient-to-r from-cyan-600 to-emerald-600 hover:from-cyan-500 hover:to-emerald-500 text-white font-semibold text-sm shadow-lg shadow-cyan-500/25 transition-all hover:-translate-y-0.5">
+                                <i data-lucide="layers" class="w-4 h-4"></i>
+                                Explorar Projetos
+                            </a>
+                            <a href="#contato"
+                               class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white/80 dark:bg-slate-900/80 hover:border-cyan-500 dark:hover:border-cyan-400 text-slate-800 dark:text-slate-100 font-semibold text-sm transition-all hover:-translate-y-0.5">
+                                <i data-lucide="send" class="w-4 h-4 text-cyan-500"></i>
+                                Entrar em Contato
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right Executive Card / Metrics -->
+                    <div class="lg:col-span-5">
+                        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white/90 dark:bg-slate-900/90 backdrop-blur-xl p-6 sm:p-8 shadow-xl shadow-slate-900/5 dark:shadow-black/40 space-y-6">
+                            <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-4">
+                                <div>
+                                    <p class="text-xs font-semibold uppercase tracking-wider text-cyan-600 dark:text-cyan-400">Perfil Executivo</p>
+                                    <h2 class="font-display text-lg font-bold text-slate-900 dark:text-white mt-0.5">Indicadores de Trajetória</h2>
+                                </div>
+                                <div class="p-2.5 rounded-xl bg-cyan-500/10 text-cyan-500">
+                                    <i data-lucide="cpu" class="w-6 h-6"></i>
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-2 gap-4">
+                                <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-850 border border-slate-200/70 dark:border-slate-800">
+                                    <span class="block font-display text-2xl sm:text-3xl font-extrabold text-cyan-600 dark:text-cyan-400 editable-text">+15</span>
+                                    <span class="block text-xs font-medium text-slate-600 dark:text-slate-400 mt-1 editable-text">Anos em Gestão de Projetos &amp; PD&amp;I</span>
+                                </div>
+                                <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-850 border border-slate-200/70 dark:border-slate-800">
+                                    <span class="block font-display text-2xl sm:text-3xl font-extrabold text-emerald-600 dark:text-emerald-400 editable-text">ICT-Empresa</span>
+                                    <span class="block text-xs font-medium text-slate-600 dark:text-slate-400 mt-1 editable-text">Articulação &amp; Governança NIT/PMO</span>
+                                </div>
+                                <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-850 border border-slate-200/70 dark:border-slate-800">
+                                    <span class="block font-display text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white editable-text">FINEP • FAPERGS</span>
+                                    <span class="block text-xs font-medium text-slate-600 dark:text-slate-400 mt-1 editable-text">TECNOVA, EMBRAPII, CNPq &amp; Subvenções</span>
+                                </div>
+                                <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-850 border border-slate-200/70 dark:border-slate-800">
+                                    <span class="block font-display text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white editable-text">IA &amp; Qualidade</span>
+                                    <span class="block text-xs font-medium text-slate-600 dark:text-slate-400 mt-1 editable-text">Pós PUCRS (2026) • MBA FGV • ISO 9000</span>
+                                </div>
+                            </div>
+
+                            <div class="pt-2 flex flex-wrap gap-2 text-xs">
+                                <span class="px-2.5 py-1 rounded-lg bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 font-medium border border-emerald-500/20">Credenciado PMI</span>
+                                <span class="px-2.5 py-1 rounded-lg bg-cyan-500/10 text-cyan-700 dark:text-cyan-300 font-medium border border-cyan-500/20">Diretor Executivo IPRCTI</span>
+                                <span class="px-2.5 py-1 rounded-lg bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-medium">Biossensores &amp; Semicondutores</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. SOBRE MIM / RESUMO EXECUTIVO -->
+        <section id="sobre" class="py-16 md:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+                <div class="lg:col-span-4">
+                    <span class="text-xs font-bold uppercase tracking-widest text-cyan-600 dark:text-cyan-400">Resumo Executivo</span>
+                    <h2 class="font-display text-3xl font-bold text-slate-900 dark:text-white mt-2 editable-text">
+                        Estratégia, Engenharia e Governança para Inovação
+                    </h2>
+                    <div class="w-16 h-1 bg-gradient-to-r from-cyan-500 to-emerald-500 rounded-full mt-4"></div>
+                </div>
+
+                <div class="lg:col-span-8 space-y-5 text-slate-600 dark:text-slate-300 text-base leading-relaxed">
+                    <p class="editable-text">
+                        À frente da <strong class="text-slate-900 dark:text-white">T.P. KAKUTA LTDA</strong>, atuo na gestão estratégica e técnica de projetos de Pesquisa, Desenvolvimento e Inovação (PD&amp;I), estruturando pontes sólidas entre o setor produtivo, universidades e Institutos de Ciência e Tecnologia (ICTs).
+                    </p>
+                    <p class="editable-text">
+                        Minha experiência abrange desde a concepção técnica de propostas de alta complexidade — envolvendo biomecânica, robótica, biossensores, semicondutores e inteligência artificial aplicada — até a captação de recursos não reembolsáveis e financiamentos junto a agências de fomento (FINEP, FAPERGS/TECNOVA, CNPq, EMBRAPII), execução físico-financeira, implantação de sistemas da qualidade (ISO 9000) e governança institucional.
+                    </p>
+
+                    <!-- Formação Acadêmica Compacta -->
+                    <div class="pt-4 grid grid-cols-1 sm:grid-cols-3 gap-4">
+                        <div class="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+                            <p class="text-xs font-semibold text-cyan-600 dark:text-cyan-400">2026 • Em curso</p>
+                            <p class="font-display font-bold text-sm text-slate-900 dark:text-white mt-1 editable-text">Pós-Graduação em Gestão Híbrida Baseada em IA</p>
+                            <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">PUCRS</p>
+                        </div>
+                        <div class="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+                            <p class="text-xs font-semibold text-emerald-600 dark:text-emerald-400">2015 • Concluído</p>
+                            <p class="font-display font-bold text-sm text-slate-900 dark:text-white mt-1 editable-text">MBA em Gestão Empresarial</p>
+                            <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Fundação Getúlio Vargas (FGV)</p>
+                        </div>
+                        <div class="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+                            <p class="text-xs font-semibold text-slate-500 dark:text-slate-400">2011 • Graduação</p>
+                            <p class="font-display font-bold text-sm text-slate-900 dark:text-white mt-1 editable-text">Administração de Empresas &amp; Gestão da Inovação</p>
+                            <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">UNISINOS</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. ÁREAS DE ATUAÇÃO -->
+        <section id="atuacao" class="py-16 md:py-24 bg-slate-100/70 dark:bg-slate-900/50 border-y border-slate-200/80 dark:border-slate-800/80">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-3xl">
+                    <span class="text-xs font-bold uppercase tracking-widest text-cyan-600 dark:text-cyan-400">Especialidades</span>
+                    <h2 class="font-display text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white mt-2">
+                        Áreas de Atuação
+                    </h2>
+                    <p class="text-slate-600 dark:text-slate-300 mt-3 text-base editable-text">
+                        Soluções integradas para empresas de base tecnológica, indústrias, startups e instituições científicas.
+                    </p>
+                </div>
+
+                <div class="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Card 1 -->
+                    <div class="group rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 hover:border-cyan-500/60 dark:hover:border-cyan-400/60 shadow-sm hover:shadow-xl hover:shadow-cyan-500/5 transition-all duration-300 flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-xl bg-cyan-500/10 text-cyan-600 dark:text-cyan-400 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+                                <i data-lucide="microscope" class="w-6 h-6"></i>
+                            </div>
+                            <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white editable-text">
+                                Gestão de Projetos de PD&amp;I &amp; Engenharia
+                            </h3>
+                            <p class="text-sm text-slate-600 dark:text-slate-400 mt-3 leading-relaxed editable-text">
+                                Coordenação multidisciplinar de projetos envolvendo Biomecânica, Robótica, Biossensores, Semicondutores e Materiais Avançados com foco em entregáveis e qualidade.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap gap-1.5">
+                            <span class="text-[11px] font-medium px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">Biomecânica</span>
+                            <span class="text-[11px] font-medium px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">Biossensores</span>
+                            <span class="text-[11px] font-medium px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">Robótica</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="group rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 hover:border-emerald-500/60 dark:hover:border-emerald-400/60 shadow-sm hover:shadow-xl hover:shadow-emerald-500/5 transition-all duration-300 flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+                                <i data-lucide="landmark" class="w-6 h-6"></i>
+                            </div>
+                            <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white editable-text">
+                                Captação de Recursos &amp; Fomento
+                            </h3>
+                            <p class="text-sm text-slate-600 dark:text-slate-400 mt-3 leading-relaxed editable-text">
+                                Estruturação técnica de propostas, cronogramas físico-financeiros, gestão de riscos e prestação de contas em editais FINEP, TECNOVA, FAPERGS, CNPq e EMBRAPII.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap gap-1.5">
+                            <span class="text-[11px] font-medium px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">FINEP</span>
+                            <span class="text-[11px] font-medium px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">TECNOVA</span>
+                            <span class="text-[11px] font-medium px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">Subvenção</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="group rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 hover:border-cyan-500/60 dark:hover:border-cyan-400/60 shadow-sm hover:shadow-xl hover:shadow-cyan-500/5 transition-all duration-300 flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-xl bg-cyan-500/10 text-cyan-600 dark:text-cyan-400 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+                                <i data-lucide="building-2" class="w-6 h-6"></i>
+                            </div>
+                            <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white editable-text">
+                                Consultoria Empresarial &amp; Governança
+                            </h3>
+                            <p class="text-sm text-slate-600 dark:text-slate-400 mt-3 leading-relaxed editable-text">
+                                Implantação, estruturação executiva e governança de Institutos de Ciência e Tecnologia (ICTs), Escritórios de Projetos (PMO/NIT) e Sistemas de Qualidade.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap gap-1.5">
+                            <span class="text-[11px] font-medium px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">Governança ICT</span>
+                            <span class="text-[11px] font-medium px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">PMO / NIT</span>
+                            <span class="text-[11px] font-medium px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">ISO 9000</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="group rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 hover:border-emerald-500/60 dark:hover:border-emerald-400/60 shadow-sm hover:shadow-xl hover:shadow-emerald-500/5 transition-all duration-300 flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+                                <i data-lucide="bot" class="w-6 h-6"></i>
+                            </div>
+                            <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white editable-text">
+                                Inteligência Artificial &amp; Tecnologia Aplicada
+                            </h3>
+                            <p class="text-sm text-slate-600 dark:text-slate-400 mt-3 leading-relaxed editable-text">
+                                Desenvolvimento de soluções digitais, copilotos de IA setoriais, automação de fluxos técnicos, prospecção tecnológica e análise de cenários estratégicos.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap gap-1.5">
+                            <span class="text-[11px] font-medium px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">IA Aplicada</span>
+                            <span class="text-[11px] font-medium px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">Automação</span>
+                            <span class="text-[11px] font-medium px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">Cenários</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. PROJETOS & EXPERIÊNCIA EM DESTAQUE -->
+        <section id="projetos" class="py-16 md:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-cyan-600 dark:text-cyan-400">Portfólio Selecionado</span>
+                    <h2 class="font-display text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white mt-2">
+                        Projetos &amp; Experiência em Destaque
+                    </h2>
+                    <p class="text-slate-600 dark:text-slate-300 mt-2 text-base">
+                        Clique em qualquer projeto para visualizar o escopo técnico, resultados e competências aplicadas.
+                    </p>
+                </div>
+
+                <!-- Filter Buttons -->
+                <div class="flex flex-wrap gap-2" role="tablist" aria-label="Filtrar projetos por categoria">
+                    <button type="button" data-filter="all"
+                        class="filter-btn active px-4 py-2 rounded-xl text-xs font-semibold bg-cyan-600 text-white shadow-md shadow-cyan-500/20 transition-all">
+                        Todos
+                    </button>
+                    <button type="button" data-filter="inovacao"
+                        class="filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-cyan-500/15 hover:text-cyan-600 dark:hover:text-cyan-400 transition-all">
+                        Inovação &amp; P&amp;D
+                    </button>
+                    <button type="button" data-filter="governanca"
+                        class="filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-cyan-500/15 hover:text-cyan-600 dark:hover:text-cyan-400 transition-all">
+                        Governança &amp; Gestão
+                    </button>
+                    <button type="button" data-filter="educacao"
+                        class="filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-cyan-500/15 hover:text-cyan-600 dark:hover:text-cyan-400 transition-all">
+                        Educação &amp; Avaliação
+                    </button>
+                </div>
+            </div>
+
+            <!-- Projects Grid -->
+            <div id="projects-grid" class="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Cards rendered dynamically via JS -->
+            </div>
+        </section>
+
+        <!-- PRODUTO PRÓPRIO: INOVABUSCA AI -->
+        <section id="inovabusca" class="bg-emerald-400 text-slate-950">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-20 grid lg:grid-cols-12 gap-10 items-center">
+                <div class="lg:col-span-7">
+                    <h2 class="font-display text-3xl sm:text-4xl font-extrabold leading-tight">InovaBusca AI: o radar de editais da T.P. KAKUTA</h2>
+                    <p class="mt-4 text-lg leading-relaxed max-w-2xl">Descreva o projeto uma vez e veja quais chamadas abertas combinam com ele, com nota de aderência, prazo, valor e link oficial. Se quiser apoio na proposta, a consultoria continua daqui.</p>
+                    <div class="mt-7 flex flex-wrap gap-3">
+                        <a href="./?tela=tap" class="px-6 py-3.5 rounded-lg bg-slate-950 hover:bg-slate-800 text-white font-bold text-sm transition-colors">Comparar meu projeto</a>
+                        <a href="./?tela=editais" class="px-6 py-3.5 rounded-lg border border-slate-950 hover:bg-emerald-300 font-bold text-sm transition-colors">Ver editais abertos</a>
+                    </div>
+                </div>
+                <ul class="lg:col-span-5 divide-y divide-slate-950/20 border-y border-slate-950/20 font-semibold">
+                    <li class="py-3.5">Editais de FINEP, CNPq, FAPs, Embrapii e empresas</li>
+                    <li class="py-3.5">Motivos e lacunas de cada edital para o seu projeto</li>
+                    <li class="py-3.5">Histórico de pesquisas e situação das propostas</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 5. COMPETÊNCIAS & FERRAMENTAS -->
+        <section id="competencias" class="py-16 md:py-24 bg-slate-100/70 dark:bg-slate-900/50 border-y border-slate-200/80 dark:border-slate-800/80">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    <div class="lg:col-span-5 space-y-4">
+                        <span class="text-xs font-bold uppercase tracking-widest text-emerald-600 dark:text-emerald-400">Capacidades Técnicas</span>
+                        <h2 class="font-display text-3xl font-bold text-slate-900 dark:text-white">
+                            Competências &amp; Ferramentas
+                        </h2>
+                        <p class="text-slate-600 dark:text-slate-300 text-base leading-relaxed editable-text">
+                            Domínio metodológico em gestão de portfólio de inovação, engenharia de fomento e articulação tecnológica multidisciplinar.
+                        </p>
+
+                        <!-- Interactive Skill Tags -->
+                        <div class="pt-3 flex flex-wrap gap-2" id="skill-tags">
+                            <button type="button" data-skill="pmo" class="skill-tag px-3.5 py-2 rounded-xl text-xs font-semibold bg-white dark:bg-slate-850 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-cyan-500 transition-all">
+                                Gestão de Projetos (PMO / Ágil / PD&amp;I)
+                            </button>
+                            <button type="button" data-skill="fomento" class="skill-tag px-3.5 py-2 rounded-xl text-xs font-semibold bg-white dark:bg-slate-850 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-cyan-500 transition-all">
+                                Captação de Recursos (FINEP / TECNOVA)
+                            </button>
+                            <button type="button" data-skill="governanca" class="skill-tag px-3.5 py-2 rounded-xl text-xs font-semibold bg-white dark:bg-slate-850 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-cyan-500 transition-all">
+                                Governança de ICTs
+                            </button>
+                            <button type="button" data-skill="biomecanica" class="skill-tag px-3.5 py-2 rounded-xl text-xs font-semibold bg-white dark:bg-slate-850 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-cyan-500 transition-all">
+                                Biomecânica &amp; Robótica
+                            </button>
+                            <button type="button" data-skill="biossensores" class="skill-tag px-3.5 py-2 rounded-xl text-xs font-semibold bg-white dark:bg-slate-850 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-cyan-500 transition-all">
+                                Biossensores &amp; Microeletrônica
+                            </button>
+                            <button type="button" data-skill="ia" class="skill-tag px-3.5 py-2 rounded-xl text-xs font-semibold bg-white dark:bg-slate-850 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-cyan-500 transition-all">
+                                Inteligência Artificial &amp; Automação
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Visual Proficiency Bars -->
+                    <div class="lg:col-span-7 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-sm space-y-5">
+                        <div class="skill-bar-item" data-skill-target="pmo">
+                            <div class="flex justify-between text-sm font-semibold mb-1.5">
+                                <span class="text-slate-800 dark:text-slate-100">Gestão de Projetos (PMO / PMBOK / Ágil / PD&amp;I)</span>
+                                <span class="text-cyan-600 dark:text-cyan-400">98%</span>
+                            </div>
+                            <div class="w-full h-2.5 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
+                                <div class="h-full rounded-full bg-gradient-to-r from-cyan-500 to-emerald-500" style="width: 98%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-bar-item" data-skill-target="fomento">
+                            <div class="flex justify-between text-sm font-semibold mb-1.5">
+                                <span class="text-slate-800 dark:text-slate-100">Captação de Recursos &amp; Fomento (FINEP / TECNOVA / FAPERGS)</span>
+                                <span class="text-cyan-600 dark:text-cyan-400">96%</span>
+                            </div>
+                            <div class="w-full h-2.5 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
+                                <div class="h-full rounded-full bg-gradient-to-r from-cyan-500 to-emerald-500" style="width: 96%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-bar-item" data-skill-target="governanca">
+                            <div class="flex justify-between text-sm font-semibold mb-1.5">
+                                <span class="text-slate-800 dark:text-slate-100">Governança de ICTs, NITs &amp; Garantia da Qualidade (ISO 9000)</span>
+                                <span class="text-cyan-600 dark:text-cyan-400">95%</span>
+                            </div>
+                            <div class="w-full h-2.5 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
+                                <div class="h-full rounded-full bg-gradient-to-r from-cyan-500 to-emerald-500" style="width: 95%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-bar-item" data-skill-target="biomecanica">
+                            <div class="flex justify-between text-sm font-semibold mb-1.5">
+                                <span class="text-slate-800 dark:text-slate-100">Biomecânica, Robótica &amp; Indicadores de Inovação (FORTEC)</span>
+                                <span class="text-emerald-600 dark:text-emerald-400">92%</span>
+                            </div>
+                            <div class="w-full h-2.5 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
+                                <div class="h-full rounded-full bg-gradient-to-r from-emerald-500 to-cyan-500" style="width: 92%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-bar-item" data-skill-target="biossensores">
+                            <div class="flex justify-between text-sm font-semibold mb-1.5">
+                                <span class="text-slate-800 dark:text-slate-100">Biossensores, Microeletrônica &amp; Infraestrutura Laboratorial</span>
+                                <span class="text-emerald-600 dark:text-emerald-400">90%</span>
+                            </div>
+                            <div class="w-full h-2.5 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
+                                <div class="h-full rounded-full bg-gradient-to-r from-emerald-500 to-cyan-500" style="width: 90%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-bar-item" data-skill-target="ia">
+                            <div class="flex justify-between text-sm font-semibold mb-1.5">
+                                <span class="text-slate-800 dark:text-slate-100">Inteligência Artificial Aplicada, Automação &amp; Cenários Setoriais</span>
+                                <span class="text-cyan-600 dark:text-cyan-400">88%</span>
+                            </div>
+                            <div class="w-full h-2.5 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
+                                <div class="h-full rounded-full bg-gradient-to-r from-cyan-500 to-emerald-500" style="width: 88%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. SEÇÃO DE CONTATO -->
+        <section id="contato" class="py-16 md:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xl overflow-hidden">
+                <div class="grid grid-cols-1 lg:grid-cols-12">
+                    <!-- Contact Info Column -->
+                    <div class="lg:col-span-5 p-8 sm:p-10 bg-gradient-to-br from-slate-900 via-slate-900 to-cyan-950 text-white flex flex-col justify-between">
+                        <div class="space-y-5">
+                            <span class="inline-block px-3 py-1 rounded-full bg-cyan-500/20 text-cyan-300 text-xs font-semibold">
+                                Vamos Conversar
+                            </span>
+                            <h2 class="font-display text-2xl sm:text-3xl font-bold leading-tight">
+                                Estruture seu próximo projeto de inovação e P&amp;D
+                            </h2>
+                            <p class="text-slate-300 text-sm leading-relaxed">
+                                Entre em contato para consultoria em captação de fomento (FINEP / TECNOVA), governança institucional, estruturação de PMO ou parcerias tecnológicas.
+                            </p>
+
+                            <div class="pt-4 space-y-4 text-sm">
+                                <div class="flex items-start gap-3">
+                                    <div class="p-2 rounded-lg bg-white/10 text-cyan-400 shrink-0">
+                                        <i data-lucide="building" class="w-4 h-4"></i>
+                                    </div>
+                                    <div>
+                                        <p class="font-semibold text-white">T.P. KAKUTA LTDA</p>
+                                        <p class="text-slate-400 text-xs">Consultoria Tecnológica &amp; Gestão de Projetos</p>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start gap-3">
+                                    <div class="p-2 rounded-lg bg-white/10 text-emerald-400 shrink-0">
+                                        <i data-lucide="phone" class="w-4 h-4"></i>
+                                    </div>
+                                    <div>
+                                        <a href="https://wa.me/5551994597212" target="_blank" rel="noopener noreferrer" class="font-semibold text-white hover:underline">(51) 99459-7212</a>
+                                        <p class="text-slate-400 text-xs">Telefone / WhatsApp</p>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start gap-3">
+                                    <div class="p-2 rounded-lg bg-white/10 text-cyan-400 shrink-0">
+                                        <i data-lucide="mail" class="w-4 h-4"></i>
+                                    </div>
+                                    <div>
+                                        <a href="mailto:tetsuokakuta@gmail.com" class="font-semibold text-white hover:underline">tetsuokakuta@gmail.com</a>
+                                        <p class="text-slate-400 text-xs">Atendimento Corporativo</p>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start gap-3">
+                                    <div class="p-2 rounded-lg bg-white/10 text-emerald-400 shrink-0">
+                                        <i data-lucide="map-pin" class="w-4 h-4"></i>
+                                    </div>
+                                    <div>
+                                        <p class="font-semibold text-white">São Leopoldo / Porto Alegre — RS</p>
+                                        <p class="text-slate-400 text-xs">Atuação Regional e Nacional</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="pt-8 mt-8 border-t border-white/10 text-xs text-slate-400">
+                            Disponível para projetos sob demanda, conselhos consultivos e bancas técnicas.
+                        </div>
+                    </div>
+
+                    <!-- Interactive Form Column -->
+                    <div class="lg:col-span-7 p-8 sm:p-10">
+                        <form id="contact-form" class="space-y-5">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="name" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-400 mb-2">
+                                        Nome Completo *
+                                    </label>
+                                    <input type="text" id="name" name="name" required placeholder="Seu nome ou empresa"
+                                        class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-850 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white text-sm focus:outline-none focus:border-cyan-500 transition-colors">
+                                </div>
+                                <div>
+                                    <label for="email" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-400 mb-2">
+                                        E-mail Corporativo *
+                                    </label>
+                                    <input type="email" id="email" name="email" required placeholder="voce@empresa.com.br"
+                                        class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-850 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white text-sm focus:outline-none focus:border-cyan-500 transition-colors">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="subject" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-400 mb-2">
+                                    Assunto / Demanda *
+                                </label>
+                                <select id="subject" name="subject" required
+                                    class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-850 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white text-sm focus:outline-none focus:border-cyan-500 transition-colors">
+                                    <option value="Captação de Fomento (FINEP / TECNOVA)">Captação de Fomento (FINEP / TECNOVA / Subvenção)</option>
+                                    <option value="Gestão de Projetos de PD&I e Engenharia">Gestão de Projetos de PD&amp;I e Engenharia</option>
+                                    <option value="Governança Institucional / Estruturação de ICT">Governança Institucional / Estruturação de ICT</option>
+                                    <option value="Consultoria em IA Aplicada & Processos">Consultoria em IA Aplicada &amp; Processos</option>
+                                    <option value="Bancas Técnicas, Mentoria ou Outros">Bancas Técnicas, Mentoria ou Outros</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="message" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-400 mb-2">
+                                    Mensagem *
+                                </label>
+                                <textarea id="message" name="message" rows="4" required placeholder="Descreva brevemente o contexto do projeto, edital ou desafio técnico..."
+                                    class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-850 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white text-sm focus:outline-none focus:border-cyan-500 transition-colors resize-none"></textarea>
+                            </div>
+
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2">
+                                <button type="submit"
+                                    class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-gradient-to-r from-cyan-600 to-emerald-600 hover:from-cyan-500 hover:to-emerald-500 text-white font-semibold text-sm shadow-lg shadow-cyan-500/20 transition-all">
+                                    <i data-lucide="send" class="w-4 h-4"></i>
+                                    Escrever e-mail
+                                </button>
+
+                                <button type="button" id="copy-contact-btn"
+                                    class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 text-xs font-semibold text-slate-600 dark:text-slate-300 hover:border-cyan-500 transition-colors">
+                                    <i data-lucide="copy" class="w-3.5 h-3.5 text-cyan-500"></i>
+                                    Copiar Dados de Contato
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500 dark:text-slate-400">
+            <div class="font-medium text-slate-700 dark:text-slate-300">
+                T.P. KAKUTA LTDA • São Leopoldo, RS — Brasil
+            </div>
+            <div>
+                © 2026 Tetsuo Paulo Kakuta. Todos os direitos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <!-- PROJECT DETAIL MODAL -->
+    <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/75 backdrop-blur-sm">
+        <div class="relative w-full max-w-2xl rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 shadow-2xl overflow-hidden animate-fade-in-up">
+            <!-- Modal Header -->
+            <div class="px-6 py-5 border-b border-slate-200 dark:border-slate-800 flex items-start justify-between gap-4 bg-slate-50/70 dark:bg-slate-850">
+                <div>
+                    <span id="modal-category-badge" class="inline-block px-2.5 py-0.5 rounded-md text-[11px] font-bold uppercase tracking-wider bg-cyan-500/15 text-cyan-600 dark:text-cyan-400 mb-2">
+                        Categoria
+                    </span>
+                    <h3 id="modal-title" class="font-display text-xl font-bold text-slate-900 dark:text-white leading-snug">
+                        Título do Projeto
+                    </h3>
+                    <p id="modal-period" class="text-xs font-medium text-slate-500 dark:text-slate-400 mt-1">
+                        Período / Organização
+                    </p>
+                </div>
+                <button id="close-modal-btn" type="button" aria-label="Fechar modal"
+                    class="p-2 rounded-xl text-slate-500 hover:text-slate-800 dark:hover:text-white hover:bg-slate-200/70 dark:hover:bg-slate-800 transition-colors">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <!-- Modal Body -->
+            <div class="p-6 space-y-5 max-h-[75vh] overflow-y-auto text-sm">
+                <div>
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1.5">Escopo &amp; Atuação Técnica</h4>
+                    <p id="modal-description" class="text-slate-700 dark:text-slate-300 leading-relaxed"></p>
+                </div>
+
+                <div>
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2">Principais Entregas &amp; Resultados</h4>
+                    <ul id="modal-highlights" class="space-y-2 text-slate-700 dark:text-slate-300"></ul>
+                </div>
+
+                <div>
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2">Competências Aplicadas</h4>
+                    <div id="modal-tags" class="flex flex-wrap gap-2"></div>
+                </div>
+            </div>
+
+            <!-- Modal Footer -->
+            <div class="px-6 py-4 border-t border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-850 flex justify-between items-center">
+                <a href="#contato" id="modal-inquire-btn"
+                   class="inline-flex items-center gap-2 text-xs font-semibold text-cyan-600 dark:text-cyan-400 hover:underline">
+                    <i data-lucide="message-square" class="w-4 h-4"></i>
+                    Solicitar consultoria similar
+                </a>
+                <button id="close-modal-footer-btn" type="button"
+                    class="px-4 py-2 rounded-xl bg-slate-200 dark:bg-slate-800 text-slate-800 dark:text-slate-200 text-xs font-semibold hover:bg-slate-300 dark:hover:bg-slate-700 transition-colors">
+                    Fechar
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Dados estruturados dos projetos em destaque
+        const projectsData = [
+            {
+                id: 'iprcti',
+                category: 'governanca',
+                categoryLabel: 'Governança & Gestão',
+                icon: 'landmark',
+                accent: 'cyan',
+                period: 'Nov/2024 – Atual • Porto Alegre/RS',
+                title: 'Instituto Pedra Redonda de Ciência, Tecnologia e Inovação (IPRCTI)',
+                summary: 'Consultoria de implantação, gestão executiva e estruturação de governança organizacional de associação voltada à pesquisa científica e inovação.',
+                description: 'Atuação como Diretor Executivo e consultor de estruturação institucional do IPRCTI, consolidando o modelo de governança, o Comitê Técnico-Científico e as frentes de cooperação entre academia, empresas e instituições de ensino no Rio Grande do Sul.',
+                highlights: [
+                    'Implantação completa do modelo de governança institucional e regimentos técnicos.',
+                    'Articulação de convênios e parcerias estratégicas entre centros de pesquisa, ICTs e setor produtivo.',
+                    'Fomento à iniciação científica e tecnológica em parceria com instituições de ensino (JPSul / Mostra OUT e MOSTRATEC).'
+                ],
+                tags: ['Governança de ICTs', 'Liderança Executiva', 'Articulação ICT-Empresa', 'Planejamento Estratégico']
+            },
+            {
+                id: 'biosens',
+                category: 'inovacao',
+                categoryLabel: 'Inovação & P&D',
+                icon: 'cpu',
+                accent: 'emerald',
+                period: 'Jun/2024 – Abr/2026 • São Leopoldo/RS',
+                title: 'Biosens Desenvolvimento e Indústria de Biossensores',
+                summary: 'Gestão técnica de projetos, submissão e execução de fomentos (FINEP / TECNOVA) e acordos de infraestrutura laboratorial junto ao ITT Chip (Unisinos).',
+                description: 'Condução dos processos de garantia da qualidade, gestão operacional e engenharia de projetos de PD&I no segmento de biossensores e microeletrônica, viabilizando infraestrutura compartilhada de alta complexidade e recursos de subvenção econômica.',
+                highlights: [
+                    'Estruturação técnica, submissão e gestão de projetos aprovados em linhas FINEP e TECNOVA.',
+                    'Negociação e operacionalização de acordos de infraestrutura laboratorial junto ao ITT Chip (Instituto Tecnológico em Semicondutores / Unisinos).',
+                    'Implementação de controles de garantia da qualidade, rastreabilidade operacional e conformidade regulatória.'
+                ],
+                tags: ['Biossensores', 'Semicondutores', 'FINEP / TECNOVA', 'ITT Chip / Unisinos', 'Garantia da Qualidade']
+            },
+            {
+                id: 'ibtec',
+                category: 'inovacao',
+                categoryLabel: 'Inovação & P&D',
+                icon: 'activity',
+                accent: 'cyan',
+                period: '2009 – 2023 • Novo Hamburgo/RS',
+                title: 'IBTeC — Biomecânica, Robótica, FORTEC & FISP',
+                summary: 'Gestão de projetos de biomecânica e robótica (destaque para o Projeto Kidy), indicadores de inovação (FORTEC) e coordenação técnica em feiras do setor (FISP).',
+                description: 'Liderança do Escritório de Projetos de Inovação (PMO) e do Núcleo de Inovação Tecnológica (NIT) do IBTeC, coordenando projetos multidisciplinares em biomecânica, robótica aplicada, materiais avançados e tecnologia assistiva com captação multimilionária.',
+                highlights: [
+                    'Coordenação técnica de projetos de P&D em biomecânica e robótica aplicados ao desenvolvimento de calçados e saúde (destaque para o Projeto Kidy).',
+                    'Gestão de indicadores nacionais de propriedade intelectual e transferência de tecnologia junto ao FORTEC.',
+                    'Coordenação técnica e representação institucional em grandes feiras setoriais, como a FISP (Feira Internacional de Segurança e Proteção).',
+                    'Captação e gestão de portfólio junto a FINEP, FAPERGS, EMBRAPII, CNPq, SEBRAE e MCTI.'
+                ],
+                tags: ['Biomecânica & Robótica', 'Projeto Kidy', 'Indicadores FORTEC', 'Coordenação FISP', 'PMO / PMBOK']
+            },
+            {
+                id: 'mostra-out',
+                category: 'educacao',
+                categoryLabel: 'Educação & Avaliação',
+                icon: 'award',
+                accent: 'emerald',
+                period: 'Edições 2025 e 2026 • Porto Alegre/RS',
+                title: 'Mostra OUT — Colégio João Paulo I (Unidade Sul)',
+                summary: 'Avaliador técnico de projetos científicos e tecnológicos na mostra anual de iniciação científica (edições 2025 e 2026).',
+                description: 'Atuação como avaliador técnico especializado e mentor de inovação nas bancas da Mostra OUT (JPSul), analisando rigor metodológico, viabilidade tecnológica, impacto social e potencial de aplicação de projetos desenvolvidos por jovens pesquisadores.',
+                highlights: [
+                    'Avaliação técnica de projetos de iniciação científica nas áreas de engenharia, tecnologia, sustentabilidade e ciências aplicadas (2025 e 2026).',
+                    'Feedback estruturado sobre metodologia científica, prototipagem e apresentação executiva para preparação a feiras nacionais e internacionais.',
+                    'Integração entre educação básica, método científico e ecossistema de inovação via IPRCTI.'
+                ],
+                tags: ['Avaliação Técnica', 'Iniciação Científica', 'Mentoria de Inovação', 'Metodologia Científica']
+            },
+            {
+                id: 'lab-pantanal',
+                category: 'inovacao',
+                categoryLabel: 'Inovação & P&D',
+                icon: 'ship',
+                accent: 'cyan',
+                period: '2026 • Mato Grosso / Bacia do Alto Paraguai',
+                title: 'Projeto Laboratório Fluvial — LAB Pantanal (FINEP)',
+                summary: 'Estruturação de proposta de subvenção econômica FINEP em parceria com Estaleiro O Capitão, UNEMAT, UFGD e IFMT.',
+                description: 'Consultoria especializada na concepção técnica, modelagem físico-financeira e articulação institucional para embarcação-laboratório em aço naval voltada ao monitoramento ambiental, hidrológico e suporte ao combate a queimadas no Pantanal.',
+                highlights: [
+                    'Elaboração completa do projeto descritivo e cronograma físico-financeiro para edital de Mobilidade Sustentável / Aquaviária da FINEP.',
+                    'Articulação multi-institucional reunindo indústria naval (Estaleiro O Capitão) e universidades/institutos (UNEMAT, UFGD e IFMT).',
+                    'Integração de tecnologias embarcada de monitoramento hidrológico, sedimentológico e telemetria ambiental.'
+                ],
+                tags: ['Subvenção FINEP', 'Mobilidade Sustentável', 'Articulação ICT-Empresa', 'Engenharia de Projetos']
+            },
+            {
+                id: 'ia-fomento',
+                category: 'governanca',
+                categoryLabel: 'Governança & Gestão',
+                icon: 'sparkles',
+                accent: 'emerald',
+                period: '2024 – 2026 • Rio Grande do Sul',
+                title: 'Projetos Digitais, IA Setorial & Subvenção Econômica',
+                summary: 'Estruturação de propostas TECNOVA RS / FAPERGS e planos estratégicos de inovação para startups e empresas de base tecnológica.',
+                description: 'Assessoria técnica pela T.P. KAKUTA LTDA na modelagem de negócios inovadores, desenvolvimento de cenários setoriais e submissão de projetos digitais (incluindo soluções com Inteligência Artificial aplicada à saúde e plataformas marketplace).',
+                highlights: [
+                    'Estruturação de projetos para editais TECNOVA RS e TechFuturo (FAPERGS), como copilotos de IA para profissionais de saúde e plataformas digitais.',
+                    'Desenvolvimento de planejamento estratégico setorial e análise de cenários com uso de Inteligência Artificial aplicada.',
+                    'Acompanhamento de prestação de contas técnica e financeira junto a órgãos de fomento.'
+                ],
+                tags: ['IA Aplicada', 'TECNOVA RS', 'Planejamento Setorial', 'Modelagem de Negócios']
+            }
+        ];
+
+        // Renderização dos Cards de Projetos
+        const projectsGrid = document.getElementById('projects-grid');
+
+        function renderProjects(filter = 'all') {
+            projectsGrid.innerHTML = '';
+            const filtered = filter === 'all'
+                ? projectsData
+                : projectsData.filter(p => p.category === filter);
+
+            filtered.forEach(project => {
+                const isCyan = project.accent === 'cyan';
+                const badgeClass = isCyan
+                    ? 'bg-cyan-500/10 text-cyan-700 dark:text-cyan-300 border-cyan-500/20'
+                    : 'bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border-emerald-500/20';
+                const iconClass = isCyan
+                    ? 'bg-cyan-500/10 text-cyan-600 dark:text-cyan-400'
+                    : 'bg-emerald-500/10 text-emerald-600 dark:text-emerald-400';
+
+                const card = document.createElement('article');
+                card.className = 'group cursor-pointer rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-cyan-500/60 dark:hover:border-cyan-400/60 p-6 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between';
+                card.setAttribute('tabindex', '0');
+                card.setAttribute('role', 'button');
+                card.setAttribute('aria-label', `Ver detalhes de ${project.title}`);
+
+                card.innerHTML = `
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span class="px-2.5 py-1 rounded-lg text-[11px] font-semibold border ${badgeClass}">
+                                ${project.categoryLabel}
+                            </span>
+                            <div class="w-9 h-9 rounded-xl ${iconClass} flex items-center justify-center group-hover:scale-110 transition-transform">
+                                <i data-lucide="${project.icon}" class="w-4 h-4"></i>
+                            </div>
+                        </div>
+
+                        <p class="text-xs font-medium text-slate-500 dark:text-slate-400 mb-1">${project.period}</p>
+                        <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white group-hover:text-cyan-600 dark:group-hover:text-cyan-400 transition-colors leading-snug">
+                            ${project.title}
+                        </h3>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 mt-3 leading-relaxed">
+                            ${project.summary}
+                        </p>
+                    </div>
+
+                    <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between">
+                        <div class="flex flex-wrap gap-1.5">
+                            ${project.tags.slice(0, 2).map(tag => `
+                                <span class="text-[11px] font-medium px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                                    ${tag}
+                                </span>
+                            `).join('')}
+                        </div>
+                        <span class="inline-flex items-center gap-1 text-xs font-semibold text-cyan-600 dark:text-cyan-400 group-hover:translate-x-1 transition-transform">
+                            Detalhes
+                            <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                        </span>
+                    </div>
+                `;
+
+                card.addEventListener('click', () => openProjectModal(project));
+                card.addEventListener('keydown', (e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        openProjectModal(project);
+                    }
+                });
+
+                projectsGrid.appendChild(card);
+            });
+
+            lucide.createIcons();
+        }
+
+        // Filtros da Galeria
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterButtons.forEach(b => {
+                    b.classList.remove('active', 'bg-cyan-600', 'text-white', 'shadow-md', 'shadow-cyan-500/20');
+                    b.classList.add('bg-slate-200/70', 'dark:bg-slate-800', 'text-slate-700', 'dark:text-slate-300');
+                });
+                btn.classList.add('active', 'bg-cyan-600', 'text-white', 'shadow-md', 'shadow-cyan-500/20');
+                btn.classList.remove('bg-slate-200/70', 'dark:bg-slate-800', 'text-slate-700', 'dark:text-slate-300');
+
+                renderProjects(btn.dataset.filter);
+            });
+        });
+
+        // Modal de Detalhes do Projeto
+        const modal = document.getElementById('project-modal');
+        const closeModalBtn = document.getElementById('close-modal-btn');
+        const closeModalFooterBtn = document.getElementById('close-modal-footer-btn');
+        const modalInquireBtn = document.getElementById('modal-inquire-btn');
+
+        function openProjectModal(project) {
+            document.getElementById('modal-category-badge').textContent = project.categoryLabel;
+            document.getElementById('modal-title').textContent = project.title;
+            document.getElementById('modal-period').textContent = project.period;
+            document.getElementById('modal-description').textContent = project.description;
+
+            const highlightsEl = document.getElementById('modal-highlights');
+            highlightsEl.innerHTML = project.highlights.map(item => `
+                <li class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0 mt-0.5"></i>
+                    <span>${item}</span>
+                </li>
+            `).join('');
+
+            const tagsEl = document.getElementById('modal-tags');
+            tagsEl.innerHTML = project.tags.map(tag => `
+                <span class="px-3 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700">
+                    ${tag}
+                </span>
+            `).join('');
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+            lucide.createIcons();
+        }
+
+        function closeProjectModal() {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        closeModalBtn.addEventListener('click', closeProjectModal);
+        closeModalFooterBtn.addEventListener('click', closeProjectModal);
+        modalInquireBtn.addEventListener('click', closeProjectModal);
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) closeProjectModal();
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeProjectModal();
+        });
+
+        // Destaque interativo nas Competências
+        const skillTags = document.querySelectorAll('.skill-tag');
+        const skillBars = document.querySelectorAll('.skill-bar-item');
+
+        skillTags.forEach(tag => {
+            tag.addEventListener('click', () => {
+                const target = tag.dataset.skill;
+                skillTags.forEach(t => t.classList.remove('border-cyan-500', 'bg-cyan-500/10', 'text-cyan-600', 'dark:text-cyan-400'));
+                tag.classList.add('border-cyan-500', 'bg-cyan-500/10', 'text-cyan-600', 'dark:text-cyan-400');
+
+                skillBars.forEach(bar => {
+                    if (bar.dataset.skillTarget === target) {
+                        bar.classList.add('scale-[1.02]', 'transition-transform');
+                    } else {
+                        bar.classList.remove('scale-[1.02]');
+                    }
+                });
+            });
+        });
+
+        // Alternância de Tema Claro / Escuro
+        const themeToggle = document.getElementById('theme-toggle');
+        themeToggle.addEventListener('click', () => {
+            document.documentElement.classList.toggle('dark');
+            const isDark = document.documentElement.classList.contains('dark');
+            showToast(isDark ? 'Modo Escuro (Deep Slate) ativado' : 'Modo Claro ativado');
+        });
+
+        // Modo de Edição Rápida
+        const editModeBtn = document.getElementById('edit-mode-btn');
+        const editModeLabel = document.getElementById('edit-mode-label');
+        const editBanner = document.getElementById('edit-banner');
+        let isEditing = false;
+        // O botão de edição só aparece para o dono, abrindo portfolio.html?editar=1
+        if (new URLSearchParams(location.search).get('editar') === '1') editModeBtn.hidden = false; else editModeBtn.style.display = 'none';
+
+        editModeBtn.addEventListener('click', () => {
+            isEditing = !isEditing;
+            const editables = document.querySelectorAll('.editable-text');
+            editables.forEach(el => {
+                el.setAttribute('contenteditable', isEditing ? 'true' : 'false');
+            });
+
+            if (isEditing) {
+                editBanner.classList.remove('hidden');
+                editModeBtn.classList.add('border-cyan-500', 'bg-cyan-500/15', 'text-cyan-600', 'dark:text-cyan-300');
+                editModeLabel.textContent = 'Concluir Edição';
+                showToast('Modo de edição rápida ativado. Clique nos textos para editar.');
+            } else {
+                editBanner.classList.add('hidden');
+                editModeBtn.classList.remove('border-cyan-500', 'bg-cyan-500/15', 'text-cyan-600', 'dark:text-cyan-300');
+                editModeLabel.textContent = 'Edição Rápida';
+                showToast('Alterações aplicadas na visualização.');
+            }
+        });
+
+        // Menu Mobile
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // Formulário de Contato & Cópia de Dados
+        const contactForm = document.getElementById('contact-form');
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const v = (id) => document.getElementById(id).value.trim();
+            const corpo = `${v('message')}\n\n${v('name')}\n${v('email')}`;
+            window.location.href = `mailto:tetsuokakuta@gmail.com?subject=${encodeURIComponent(v('subject'))}&body=${encodeURIComponent(corpo)}`;
+            showToast('Abrimos o seu e-mail com a mensagem pronta. Falta só enviar.');
+        });
+
+        const copyContactBtn = document.getElementById('copy-contact-btn');
+        copyContactBtn.addEventListener('click', () => {
+            const textToCopy = 'Tetsuo Paulo Kakuta | T.P. KAKUTA LTDA | Tel./WhatsApp: (51) 99459-7212 | E-mail: tetsuokakuta@gmail.com | São Leopoldo / Porto Alegre - RS';
+            const tempInput = document.createElement('textarea');
+            tempInput.value = textToCopy;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                showToast('Dados de contato copiados para a área de transferência!');
+            } catch (err) {
+                showToast('Não foi possível copiar automaticamente.');
+            }
+            document.body.removeChild(tempInput);
+        });
+
+        // Sistema de Notificação Toast
+        function showToast(message) {
+            const container = document.getElementById('toast-container');
+            const toast = document.createElement('div');
+            toast.className = 'pointer-events-auto flex items-center gap-2.5 px-4 py-3 rounded-xl bg-slate-900 dark:bg-slate-800 text-white text-xs font-medium shadow-xl border border-cyan-500/40 animate-fade-in-up';
+            toast.innerHTML = `
+                <span class="w-2 h-2 rounded-full bg-emerald-400 shrink-0"></span>
+                <span>${message}</span>
+            `;
+            container.appendChild(toast);
+            setTimeout(() => {
+                toast.style.opacity = '0';
+                toast.style.transition = 'opacity 0.3s ease';
+                setTimeout(() => toast.remove(), 300);
+            }, 3500);
+        }
+
+        // Inicialização
+        window.addEventListener('DOMContentLoaded', () => {
+            renderProjects('all');
+            lucide.createIcons();
+        });
+    </script>
+</body>
+</html>

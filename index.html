@@ -3,13 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>InovaBusca AI — Radar de Fomento, Subvenção & P&D Privado</title>
+  <title>InovaBusca AI: editais de inovação abertos para o seu projeto</title>
+  <meta name="description" content="Descreva o seu projeto uma vez e veja quais editais de inovação abertos combinam com ele, com prazo, valor e link oficial." />
   <!-- Tailwind CSS via CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- Google Fonts: Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
   <!-- React 18 & ReactDOM via CDN -->
   <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
   <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
@@ -19,6 +20,8 @@
     body {
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
     }
+    .titulo { font-family: 'Plus Jakarta Sans', 'Inter', sans-serif; }
+    :focus-visible { outline: 3px solid #22d3ee; outline-offset: 2px; }
     /* Barra de rolagem refinada */
     ::-webkit-scrollbar {
       width: 6px;
@@ -355,8 +358,7 @@
     // =========================================================================
     // DADOS: CONECTORES OFICIAIS (FEDERAIS, FAPS, SECRETARIAS, SISTEMA S E PRIVADOS)
     // =========================================================================
-    const DEFAULT_PORTFOLIO_URL =
-      'https://sites.google.com/d/1bAwvJFBPcB674I_KWESRpIXlDXgiv8Wc/p/1iCIqLwKSPAHi5itGTchV0O10qUKu4eiE/edit?pli=1';
+    const DEFAULT_PORTFOLIO_URL = 'portfolio.html';
 
     const DEFAULT_CURATOR_DATA = {
       url: DEFAULT_PORTFOLIO_URL,
@@ -391,8 +393,8 @@
             'Acompanhamento técnico-financeiro da execução, governança entre empresas e ICTs parceiras e conformidade regulatória.'
         }
       ],
-      emailContato: 'contato@tpkakuta.com.br',
-      whatsappContato: '(51) 99999-0000',
+      emailContato: 'tetsuokakuta@gmail.com',
+      whatsappContato: '(51) 99459-7212',
       assinaturaHash: 'CUR-TPKAKUTA-2026-VERIFIED',
       embedMode: 'completo', // 'completo' | 'vitrine' | 'rs'
       embedHeight: '860'
@@ -3412,7 +3414,7 @@
         } catch (e) { setErro(msgErro(e)); } finally { setOcupado(false); }
       };
       const titulo = { entrar: 'Entrar', cadastrar: 'Criar cadastro gratuito', esqueci: 'Recuperar senha', novaSenha: 'Criar nova senha', admin: 'Acesso do administrador' }[modo];
-      const link = 'font-semibold text-indigo-700 hover:underline cursor-pointer';
+      const link = 'font-semibold text-cyan-800 hover:underline cursor-pointer';
       return (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-label={titulo}>
           <div className="fixed inset-0 bg-slate-900/75" onClick={() => setModo(null)} />
@@ -3438,7 +3440,7 @@
                   </label>
                 )}
                 {erro && <p role="alert" className="rounded-xl bg-rose-50 border border-rose-200 text-rose-800 p-2.5 font-semibold">{erro}</p>}
-                <button type="submit" disabled={ocupado} className="w-full py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 disabled:opacity-60 text-white font-bold cursor-pointer">
+                <button type="submit" disabled={ocupado} className="w-full py-2.5 rounded-xl bg-cyan-700 hover:bg-cyan-800 disabled:opacity-60 text-white font-bold cursor-pointer">
                   {ocupado ? 'Aguarde…' : { entrar: 'Entrar', admin: 'Entrar', cadastrar: 'Criar cadastro', esqueci: 'Enviar link', novaSenha: 'Salvar senha' }[modo]}
                 </button>
               </>
@@ -3475,7 +3477,7 @@
               <h2 className="text-xl font-bold text-slate-900">Minha conta</h2>
               <p className="text-xs text-slate-600">{usuario.nome || usuario.email} • {projetos.length} projeto(s) • {pesquisas.length} pesquisa(s)</p>
             </div>
-            <button onClick={novoProjeto} className="px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-bold cursor-pointer">Novo projeto</button>
+            <button onClick={novoProjeto} className="px-4 py-2 rounded-xl bg-cyan-700 text-white text-xs font-bold cursor-pointer">Novo projeto</button>
           </div>
 
           <section className="space-y-3">
@@ -3552,7 +3554,7 @@
             <h3 className="font-bold text-slate-900 text-base">Meu cadastro</h3>
             <p className="text-xs text-slate-500">E-mail de acesso: {usuario.email}</p>
             <CamposPerfil f={perfil} set={setPerfil} />
-            <button type="submit" className="px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-bold cursor-pointer">Salvar cadastro</button>
+            <button type="submit" className="px-4 py-2 rounded-xl bg-cyan-700 text-white text-xs font-bold cursor-pointer">Salvar cadastro</button>
           </form>
 
           <div className={`${CARTAO} space-y-2 text-xs`}>
@@ -3664,7 +3666,7 @@
                       {c.map((v, i) => (
                         <td key={i} className={`py-2 pr-4 ${i === 0 ? 'font-semibold text-slate-900' : 'text-slate-700'}`}>
                           {i === 0 && aba !== 'admins'
-                            ? <button aria-expanded={aberto === x.id} onClick={() => setAberto(aberto === x.id ? null : x.id)} className="text-left text-indigo-700 hover:underline cursor-pointer">{v || '(sem nome)'}</button>
+                            ? <button aria-expanded={aberto === x.id} onClick={() => setAberto(aberto === x.id ? null : x.id)} className="text-left text-cyan-800 hover:underline cursor-pointer">{v || '(sem nome)'}</button>
                             : <span className="line-clamp-3">{v}</span>}
                         </td>
                       ))}
@@ -3692,6 +3694,186 @@
       );
     }
 
+    // =========================================================================
+    // PÁGINA INICIAL: RÉGUA DE PRAZOS, COMO FUNCIONA, FONTES E CONSULTORIA
+    // =========================================================================
+    const WHATS_NUMERO = '5551994597212';
+    const linkWhats = (texto) => `https://wa.me/${WHATS_NUMERO}?text=${encodeURIComponent(texto)}`;
+    const PROJETOS_VITRINE = [
+      ['Laboratório Fluvial — LAB Pantanal', 'Proposta de subvenção FINEP com o Estaleiro O Capitão, UNEMAT, UFGD e IFMT.', '2026'],
+      ['Biosens, biossensores', 'Submissão e gestão de projetos FINEP e TECNOVA, com infraestrutura no ITT Chip (Unisinos).', '2024 a 2026'],
+      ['IBTeC, biomecânica e robótica', 'Escritório de projetos e NIT, com portfólio junto a FINEP, FAPERGS, EMBRAPII, CNPq, SEBRAE e MCTI.', '2009 a 2023']
+    ];
+    const NOME_CURTO = (o) => ({ 'Sebrae / SENAI': 'SENAI', 'SECTI-PE': 'SECTI-PE' }[o] || o.split(/[\s/]/)[0]);
+    const COR_ESFERA = (e) => (e.esfera.startsWith('Privado') ? '#fbbf24' : e.esfera === 'Federal' ? '#22d3ee' : e.esfera.startsWith('Estadual') ? '#34d399' : '#cbd5e1');
+
+    // Cada edital fica na posição do seu prazo; clicar abre a ficha
+    function ReguaPrazos({ editais, abrirEdital, verTodos }) {
+      const DIAS = 84;
+      const LARG = 9.2; // largura de cada etiqueta, em % da régua
+      const { itens, linhas, meses, depois, continuos } = useMemo(() => {
+        const comPrazo = editais.filter((e) => !e.fluxoContinuo && e.diasRestantes >= 0).sort((a, b) => a.diasRestantes - b.diasRestantes);
+        const dentro = comPrazo.filter((e) => e.diasRestantes <= DIAS);
+        const fim = [];
+        const itens = dentro.map((e) => {
+          const x = (e.diasRestantes / DIAS) * (100 - LARG);
+          let l = fim.findIndex((f) => f <= x);
+          if (l < 0) l = fim.length;
+          fim[l] = x + LARG + 0.5;
+          return { e, x, l };
+        });
+        const meses = [];
+        const hoje = new Date(); hoje.setHours(0, 0, 0, 0);
+        for (let m = 1; m <= 3; m++) {
+          const d = new Date(hoje.getFullYear(), hoje.getMonth() + m, 1);
+          const n = Math.round((d - hoje) / 864e5);
+          if (n <= DIAS) meses.push({ x: (n / DIAS) * (100 - LARG), nome: d.toLocaleDateString('pt-BR', { month: 'long' }) });
+        }
+        return { itens, linhas: fim.length, meses, depois: comPrazo.length - dentro.length, continuos: editais.filter((e) => e.fluxoContinuo).length };
+      }, [editais]);
+      const [focoId, setFocoId] = useState(null);
+      const foco = (itens.find((i) => i.e.id === focoId) || itens[0])?.e;
+      if (!foco) return null;
+      const falta = (n) => (n === 0 ? 'encerra hoje' : n === 1 ? 'falta 1 dia' : `faltam ${n} dias`);
+      return (
+        <section aria-label="Régua de prazos dos editais abertos" className="mt-12">
+          <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2 text-sm">
+            <h2 className="titulo font-bold text-white text-lg">Quem encerra primeiro</h2>
+            <div className="flex gap-4 text-slate-300 text-xs">
+              {[['Federal', '#22d3ee'], ['Estadual', '#34d399'], ['Empresas', '#fbbf24'], ['Sistema S', '#cbd5e1']].map(([n, c]) => (
+                <span key={n} className="flex items-center gap-1.5"><i className="w-2.5 h-2.5 rounded-sm" style={{ background: c }} />{n}</span>
+              ))}
+            </div>
+          </div>
+
+          <div className="hidden md:block">
+            <div className="relative mt-5 border-t border-slate-600" style={{ height: linhas * 36 + 34 }}>
+              <span className="absolute top-1.5 left-0 text-xs text-slate-300">hoje</span>
+              {meses.map((m) => (
+                <span key={m.nome} className="absolute top-0 bottom-0 border-l border-slate-700 pl-1.5 pt-1.5 text-xs text-slate-300" style={{ left: `${m.x}%` }}>{m.nome}</span>
+              ))}
+              {itens.map(({ e, x, l }) => (
+                <button key={e.id} onClick={() => abrirEdital(e)} onMouseEnter={() => setFocoId(e.id)} onFocus={() => setFocoId(e.id)}
+                  aria-label={`${e.titulo}, prazo ${prazoBr(e.dataLimite)}`}
+                  className="absolute h-7 pl-2 pr-1 text-left text-xs font-semibold truncate cursor-pointer rounded-r-md"
+                  style={{ left: `${x}%`, width: `${LARG}%`, top: 30 + l * 36, borderLeft: `3px solid ${COR_ESFERA(e)}`, background: foco.id === e.id ? COR_ESFERA(e) : '#1e293b', color: foco.id === e.id ? '#0f172a' : '#e2e8f0' }}>
+                  {e.dataLimite.slice(8)}/{e.dataLimite.slice(5, 7)} {NOME_CURTO(e.orgao)}
+                </button>
+              ))}
+            </div>
+            <button onClick={() => abrirEdital(foco)} className="w-full text-left flex flex-wrap items-baseline gap-x-6 gap-y-1 border-t border-slate-700 pt-4 cursor-pointer group">
+              <b className="text-white text-base group-hover:underline">{foco.titulo}</b>
+              <span className="text-sm text-slate-300">{prazoBr(foco.dataLimite)}, {falta(foco.diasRestantes)}</span>
+              <span className="text-sm text-slate-300">{foco.tetoProjeto ? `até ${formatCurrency(foco.tetoProjeto)} por projeto` : 'valor nas normas da chamada'}</span>
+            </button>
+          </div>
+
+          <ul className="md:hidden mt-4 divide-y divide-slate-700 border-y border-slate-700">
+            {itens.slice(0, 5).map(({ e }) => (
+              <li key={e.id}>
+                <button onClick={() => abrirEdital(e)} className="w-full text-left py-3 flex gap-3 cursor-pointer">
+                  <b className="shrink-0 w-12" style={{ color: COR_ESFERA(e) }}>{e.dataLimite.slice(8)}/{e.dataLimite.slice(5, 7)}</b>
+                  <span className="text-sm text-slate-100">{e.titulo}</span>
+                </button>
+              </li>
+            ))}
+          </ul>
+          <button onClick={verTodos} className="mt-4 text-sm text-slate-300 hover:text-white underline underline-offset-4 cursor-pointer">
+            <span className="hidden md:inline">Mais {depois} com prazo posterior e {continuos} em fluxo contínuo</span>
+            <span className="md:hidden">Ver todos os {editais.length} editais</span>
+          </button>
+        </section>
+      );
+    }
+
+    function Inicio({ editais, connectors, irPara, novoProjeto, abrirEdital, curador, logado, abrirConta }) {
+      const reais = editais.filter((e) => !ehExemplo(e));
+      const conferido = reais.map((e) => (e.conferidoEm || '').split('/').reverse().join('-')).sort().pop();
+      const nomes = connectors.filter((c) => c.ativo && c.id !== 'fapesp-eventos').map((c) => c.nome);
+      const claro = 'px-6 py-3.5 rounded-lg font-bold text-sm cursor-pointer';
+      return (
+        <div>
+          <div className="bg-slate-900 text-white">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-12 md:pt-20">
+              <h1 className="titulo font-extrabold text-4xl md:text-6xl leading-[1.06] tracking-tight max-w-4xl" style={{ textWrap: 'balance' }}>
+                Descubra quais editais podem financiar o seu projeto
+              </h1>
+              <p className="mt-6 text-lg text-slate-300 max-w-2xl leading-relaxed">
+                Descreva a sua ideia uma vez. O InovaBusca compara com {reais.length} chamadas abertas de agências, estados e empresas e mostra quais combinam mais, o que falta atender e até quando enviar.
+              </p>
+              <div className="mt-8 flex flex-wrap gap-3">
+                <button onClick={novoProjeto} className={`${claro} bg-emerald-400 hover:bg-emerald-300 text-slate-950`}>Comparar meu projeto</button>
+                <button onClick={() => irPara('buscador')} className={`${claro} border border-slate-500 hover:border-white text-white`}>Ver os {reais.length} editais</button>
+              </div>
+              <ReguaPrazos editais={reais} abrirEdital={abrirEdital} verTodos={() => irPara('buscador')} />
+            </div>
+          </div>
+
+          <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 grid lg:grid-cols-12 gap-10">
+            <h2 className="titulo lg:col-span-4 text-3xl font-bold text-slate-900 leading-tight">Da ideia ao edital em três passos</h2>
+            <ol className="lg:col-span-8 divide-y divide-slate-200 border-y border-slate-200">
+              {[
+                ['Descreva o projeto', 'Tema, porte, estado, maturidade e orçamento. É o seu Termo de Abertura (TAP), em um formulário curto.'],
+                ['Veja a aderência de cada edital', 'Uma nota de 0 a 100% com os motivos: o que o seu projeto já atende e o que ainda falta, como parceria com ICT ou contrapartida.'],
+                ['Acompanhe até o envio', 'Salve a pesquisa, registre a situação de cada proposta e veja na sua conta quando entrar um edital novo compatível.']
+              ].map(([t, d], i) => (
+                <li key={t} className="py-6 grid sm:grid-cols-[3rem_1fr] gap-x-4">
+                  <span className="titulo text-2xl font-bold text-cyan-700">{i + 1}</span>
+                  <div><h3 className="font-bold text-lg text-slate-900">{t}</h3><p className="mt-1 text-slate-600 leading-relaxed max-w-prose">{d}</p></div>
+                </li>
+              ))}
+            </ol>
+          </section>
+
+          <section className="bg-white border-y border-slate-200">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+              <h2 className="titulo text-2xl font-bold text-slate-900">Prazos conferidos antes de publicar</h2>
+              <p className="mt-2 text-slate-600 max-w-2xl leading-relaxed">
+                Acompanhamos {connectors.filter((c) => c.ativo).length} fontes e conferimos se a chamada ainda aceita propostas. Quando um dado não vem da página oficial, a ficha avisa.{conferido ? ` Última conferência em ${prazoBr(conferido)}.` : ''}
+              </p>
+              <p className="mt-6 text-slate-800 font-semibold leading-loose">{nomes.map((n) => n.replace(/\s*\(.*?\)/g, '')).join(', ')}.</p>
+            </div>
+          </section>
+
+          <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 grid lg:grid-cols-12 gap-10">
+            <div className="lg:col-span-5">
+              <h2 className="titulo text-3xl font-bold text-slate-900 leading-tight">Achou o edital? A proposta pode ter ajuda de quem já fez</h2>
+              <p className="mt-5 text-slate-600 leading-relaxed">
+                O InovaBusca é mantido por <b className="text-slate-900">{curador.nomeCurador}</b>, da {curador.empresa}: mais de 15 anos em gestão de projetos de PD&amp;I, captação junto a FINEP, FAPERGS, CNPq e EMBRAPII e governança de ICTs.
+              </p>
+              <p className="mt-4 text-slate-600 leading-relaxed">A consultoria cuida do enquadramento, do projeto técnico, do cronograma físico-financeiro e da prestação de contas.</p>
+              <div className="mt-7 flex flex-wrap gap-3">
+                <a href={linkWhats('Olá, Tetsuo! Vi o InovaBusca e quero conversar sobre um projeto de inovação.')} target="_blank" rel="noopener noreferrer" className={`${claro} bg-slate-900 hover:bg-slate-800 text-white`}>Conversar no WhatsApp</a>
+                <a href="portfolio.html" className={`${claro} border border-slate-400 hover:border-slate-900 text-slate-900`}>Conhecer o portfólio</a>
+              </div>
+            </div>
+            <div className="lg:col-span-7">
+              <h3 className="font-bold text-slate-900">Projetos em que atuou</h3>
+              <ul className="mt-3 divide-y divide-slate-200 border-y border-slate-200">
+                {PROJETOS_VITRINE.map(([t, d, a]) => (
+                  <li key={t} className="py-5 grid sm:grid-cols-[1fr_7rem] gap-x-6 gap-y-1">
+                    <h4 className="font-bold text-slate-900">{t}</h4><span className="text-sm text-slate-500 sm:text-right">{a}</span>
+                    <p className="text-slate-600 text-sm leading-relaxed sm:col-span-2">{d}</p>
+                  </li>
+                ))}
+              </ul>
+              <a href="portfolio.html#projetos" className="inline-block mt-4 text-sm font-bold text-cyan-800 hover:underline">Ver todos os projetos</a>
+            </div>
+          </section>
+
+          <section className="bg-emerald-400">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 flex flex-wrap items-center justify-between gap-6">
+              <h2 className="titulo text-2xl md:text-3xl font-bold text-slate-950 max-w-xl leading-tight">Compare o seu projeto agora. Só precisa de cadastro para salvar.</h2>
+              <div className="flex flex-wrap gap-3">
+                <button onClick={novoProjeto} className={`${claro} bg-slate-950 hover:bg-slate-800 text-white`}>Comparar meu projeto</button>
+                {DB_ON && !logado && <button onClick={abrirConta} className={`${claro} border border-slate-950 text-slate-950 hover:bg-emerald-300`}>Criar cadastro gratuito</button>}
+              </div>
+            </div>
+          </section>
+        </div>
+      );
+    }
+
     function App() {
       // Estados Principais
       const [editais, setEditais] = useState(() =>
@@ -3715,7 +3897,12 @@
       const [sortBy, setSortBy] = useState('prazo');
 
       // Navegação e Modais
-      const [activeMainTab, setActiveMainTab] = useState('buscador'); // 'buscador' | 'tap' | 'portfolio'
+      const [activeMainTab, setActiveMainTab] = useState(() => {
+        try {
+          const q = new URLSearchParams(window.location.search);
+          return q.get('embed') === 'true' ? 'buscador' : { tap: 'tap', editais: 'buscador' }[q.get('tela')] || 'inicio';
+        } catch (e) { return 'inicio'; }
+      });
       const [savedIds, setSavedIds] = useState([]);
       const [activeEdital, setActiveEdital] = useState(null);
       const [isMobileFilterOpen, setIsMobileFilterOpen] = useState(false);
@@ -4252,7 +4439,7 @@
             const adm = await sbRun((sb) => sb.from('administradores').select('id').eq('id', uid));
             if (uidRef.current !== uid) return;
             if (adm.length) { setRole('admin'); setActiveMainTab('banco'); }
-            else await carregarMeusDados(uid);
+            else { await carregarMeusDados(uid); setActiveMainTab((t) => (t === 'inicio' ? 'conta' : t)); }
           } catch (e) { showToast(msgErro(e)); }
         })();
       }, [uid]);
@@ -4335,10 +4522,10 @@
       const tabList = DB_ON
         ? role === 'admin'
           ? [['banco', 'Banco de Dados'], ['buscador', 'Explorar Editais'], ['tap', 'Mach a TAP'], ['portfolio', `Curadoria (${pendingCuration.length})`], ['textos', 'Textos do Site']]
-          : [['buscador', 'Explorar Editais'], ['tap', 'Mach a TAP'], ...(meusDados ? [['conta', novidades ? `Minha conta (${novidades} nova${novidades > 1 ? 's' : ''})` : 'Minha conta']] : [])]
+          : [['inicio', 'Início'], ['buscador', 'Explorar Editais'], ['tap', 'Mach a TAP'], ...(meusDados ? [['conta', novidades ? `Minha conta (${novidades} nova${novidades > 1 ? 's' : ''})` : 'Minha conta']] : [])]
         : role === 'admin'
-        ? [['buscador', 'Explorar Editais'], ['tap', 'Mach a TAP'], ['portfolio', `Curadoria (${pendingCuration.length})`], ['textos', 'Textos do Site'], ['assinantes', `Assinantes (${subscribers.length})`]]
-        : [['buscador', 'Explorar Editais'], ['tap', 'Mach a TAP'], ['alertas', unreadCount ? `Meus Alertas (${unreadCount})` : 'Meus Alertas']];
+        ? [['inicio', 'Início'], ['buscador', 'Explorar Editais'], ['tap', 'Mach a TAP'], ['portfolio', `Curadoria (${pendingCuration.length})`], ['textos', 'Textos do Site'], ['assinantes', `Assinantes (${subscribers.length})`]]
+        : [['inicio', 'Início'], ['buscador', 'Explorar Editais'], ['tap', 'Mach a TAP'], ['alertas', unreadCount ? `Meus Alertas (${unreadCount})` : 'Meus Alertas']];
 
       const renderFilterSidebar = () => (
         <div className="space-y-5 text-sm">
@@ -4383,9 +4570,9 @@
                 type="checkbox"
                 checked={onlySaved}
                 onChange={(e) => setOnlySaved(e.target.checked)}
-                className="rounded border-slate-300 text-indigo-600 focus:ring-indigo-500"
+                className="rounded border-slate-300 text-cyan-700 focus:ring-cyan-500"
               />
-              <Icon name="bookmarkCheck" className="w-4 h-4 text-indigo-600" />
+              <Icon name="bookmarkCheck" className="w-4 h-4 text-cyan-700" />
               <span>Apenas Salvos ({savedIds.length})</span>
             </label>
           </div>
@@ -4408,7 +4595,7 @@
                     type="checkbox"
                     checked={selectedEsferas.includes(esfera)}
                     onChange={() => toggleFilterItem(esfera, selectedEsferas, setSelectedEsferas)}
-                    className="mt-0.5 rounded border-slate-300 text-indigo-600 focus:ring-indigo-500"
+                    className="mt-0.5 rounded border-slate-300 text-cyan-700 focus:ring-cyan-500"
                   />
                   <span className="leading-snug font-medium">{esfera}</span>
                 </label>
@@ -4431,7 +4618,7 @@
                     type="checkbox"
                     checked={selectedUfs.includes(uf)}
                     onChange={() => toggleFilterItem(uf, selectedUfs, setSelectedUfs)}
-                    className="rounded border-slate-300 text-indigo-600 focus:ring-indigo-500"
+                    className="rounded border-slate-300 text-cyan-700 focus:ring-cyan-500"
                   />
                   <span>{uf}</span>
                 </label>
@@ -4476,7 +4663,7 @@
                     type="checkbox"
                     checked={selectedOrgaos.includes(orgao)}
                     onChange={() => toggleFilterItem(orgao, selectedOrgaos, setSelectedOrgaos)}
-                    className="rounded border-slate-300 text-indigo-600 focus:ring-indigo-500 shrink-0"
+                    className="rounded border-slate-300 text-cyan-700 focus:ring-cyan-500 shrink-0"
                   />
                   <span className="truncate">{orgao}</span>
                 </label>
@@ -4505,7 +4692,7 @@
                     type="checkbox"
                     checked={selectedModalidades.includes(mod)}
                     onChange={() => toggleFilterItem(mod, selectedModalidades, setSelectedModalidades)}
-                    className="rounded border-slate-300 text-indigo-600 focus:ring-indigo-500"
+                    className="rounded border-slate-300 text-cyan-700 focus:ring-cyan-500"
                   />
                   <span className="text-xs">{mod}</span>
                 </label>
@@ -4526,7 +4713,7 @@
                       type="checkbox"
                       checked={selectedPortes.includes(porte)}
                       onChange={() => toggleFilterItem(porte, selectedPortes, setSelectedPortes)}
-                      className="rounded border-slate-300 text-indigo-600 focus:ring-indigo-500"
+                      className="rounded border-slate-300 text-cyan-700 focus:ring-cyan-500"
                     />
                     <span className="text-xs truncate">{porte}</span>
                   </label>
@@ -4553,7 +4740,7 @@
                     name="faixaValor"
                     checked={faixaValor === item.id}
                     onChange={() => setFaixaValor(item.id)}
-                    className="text-indigo-600 focus:ring-indigo-500"
+                    className="text-cyan-700 focus:ring-cyan-500"
                   />
                   <span>{item.label}</span>
                 </label>
@@ -4578,7 +4765,7 @@
                     name="contrapartidaFilter"
                     checked={contrapartidaFilter === item.id}
                     onChange={() => setContrapartidaFilter(item.id)}
-                    className="text-indigo-600 focus:ring-indigo-500"
+                    className="text-cyan-700 focus:ring-cyan-500"
                   />
                   <span>{item.label}</span>
                 </label>
@@ -4605,7 +4792,7 @@
         <div className="min-h-screen bg-slate-50 text-slate-900">
           {/* Banner de Modo Incorporado (Google Sites Embed Preview) */}
           {isEmbedPreviewMode && (
-            <div className="bg-gradient-to-r from-indigo-950 via-slate-900 to-indigo-900 text-white px-4 py-2 border-b border-indigo-500/30 flex flex-wrap items-center justify-between gap-2 text-xs">
+            <div className="bg-gradient-to-r from-cyan-950 via-slate-900 to-cyan-900 text-white px-4 py-2 border-b border-cyan-500/30 flex flex-wrap items-center justify-between gap-2 text-xs">
               <div className="flex items-center gap-2">
                 <span className="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-400/30 font-bold text-[10px]">
                   WIDGET GOOGLE SITES ATIVO
@@ -4645,58 +4832,18 @@
           {/* CABEÇALHO SUPERIOR */}
           <header className="bg-slate-900 text-white border-b border-slate-800 sticky top-0 z-30">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
-              {/* Faixa Institucional de Integração com o Portfólio (T.P. KAKUTA LTDA) */}
-              {!isEmbedPreviewMode && (
-                <div className="mb-3 pb-2.5 border-b border-slate-800/90 flex flex-wrap items-center justify-between gap-2 text-xs">
-                  <div className="flex flex-wrap items-center gap-2.5">
-                    <div className="w-6 h-6 rounded-lg bg-gradient-to-br from-cyan-500 to-emerald-500 flex items-center justify-center text-white font-black text-[11px] shadow-xs">
-                      TK
-                    </div>
-                    <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-cyan-500/15 text-cyan-200 border border-cyan-400/30 font-bold">
-                      <span>{portfolioConfig.nomeCurador}</span>
-                      <span className="text-cyan-400/80">•</span>
-                      <span className="text-emerald-300">{portfolioConfig.empresa}</span>
-                    </span>
-                    <span className="text-cyan-400 uppercase tracking-wider text-[10px] font-semibold hidden md:inline">
-                      {portfolioConfig.tagline}
-                    </span>
-                  </div>
-
-                  <div className="flex items-center gap-2">
-                    <a
-                      href={portfolioConfig.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-emerald-300 border border-slate-700 font-semibold transition-colors"
-                    >
-                      <Icon name="globe" className="w-3.5 h-3.5" />
-                      <span>Portfólio T.P. KAKUTA</span>
-                      <Icon name="externalLink" className="w-3 h-3" />
-                    </a>
-
-                    <button
-                      onClick={() => setIsPortfolioModalOpen(true)}
-                      className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-cyan-600/90 hover:bg-cyan-600 text-white font-semibold transition-colors cursor-pointer"
-                    >
-                      <Icon name="userCheck" className="w-3.5 h-3.5" />
-                      <span>Perfil &amp; Embed Portfólio</span>
-                    </button>
-                  </div>
-                </div>
-              )}
-
               <div className="flex items-center justify-between gap-4">
                 {/* Marca e Abas Principais */}
                 <div className="flex items-center gap-5">
                   <div className="flex items-center gap-2.5">
-                    <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-500 to-emerald-400 flex items-center justify-center text-slate-950 font-black shadow-sm">
+                    <div className="w-9 h-9 shrink-0 rounded-xl bg-gradient-to-br from-cyan-400 to-emerald-400 flex items-center justify-center text-slate-950 font-black shadow-sm">
                       IB
                     </div>
                     <div>
                       <span className="font-extrabold text-base tracking-tight block leading-none">
                         InovaBusca <span className="text-emerald-400">AI</span>
                       </span>
-                      <span className="text-[10px] text-slate-400 tracking-wide">
+                      <span className="hidden sm:block text-[10px] text-slate-400 tracking-wide">
                         {siteTexts.subMarca}
                       </span>
                     </div>
@@ -4709,7 +4856,7 @@
                         key={id}
                         onClick={() => setActiveMainTab(id)}
                         className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition-all cursor-pointer ${
-                          tab === id ? 'bg-indigo-600 text-white shadow-xs' : 'text-slate-300 hover:text-white'
+                          tab === id ? 'bg-cyan-700 text-white shadow-xs' : 'text-slate-300 hover:text-white'
                         }`}
                       >
                         {label}
@@ -4720,6 +4867,7 @@
 
                 {/* Ações Diretas */}
                 <div className="flex items-center gap-2">
+                  <a href={portfolioConfig.url} className="hidden md:inline px-2 py-2 text-xs font-semibold text-slate-200 hover:text-white hover:underline">Consultoria e portfólio</a>
                   {DB_ON ? (!uid && (
                     <button onClick={() => setContaModo('entrar')} className="px-3 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs cursor-pointer">Entrar / Cadastrar</button>
                   )) : (
@@ -4733,7 +4881,7 @@
                     }}
                     className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold transition-all cursor-pointer border ${
                       isUserRegistered
-                        ? 'bg-indigo-500/20 text-indigo-200 border-indigo-400/40 hover:bg-indigo-500/30'
+                        ? 'bg-cyan-500/20 text-cyan-200 border-cyan-400/40 hover:bg-cyan-500/30'
                         : 'bg-slate-800 hover:bg-slate-700 text-slate-200 border-slate-700'
                     }`}
                   >
@@ -4788,7 +4936,7 @@
                       if (role === 'admin') { setRole('usuario'); setActiveMainTab('buscador'); }
                       else { setAdminPass(''); setIsAdminLoginOpen(true); }
                     }}
-                    className="px-3 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 font-semibold text-xs cursor-pointer"
+                    className="px-2 py-2 text-slate-300 hover:text-white hover:underline font-semibold text-xs cursor-pointer"
                   >
                     {DB_ON && uid ? 'Sair' : role === 'admin' ? 'Sair do Admin' : 'Administrador'}
                   </button>
@@ -4802,7 +4950,7 @@
                     key={id}
                     onClick={() => setActiveMainTab(id)}
                     className={`flex-1 whitespace-nowrap px-2 py-1.5 rounded-lg text-xs font-semibold ${
-                      tab === id ? 'bg-indigo-600 text-white' : 'text-slate-300'
+                      tab === id ? 'bg-cyan-700 text-white' : 'text-slate-300'
                     }`}
                   >
                     {label}
@@ -4823,7 +4971,7 @@
                       value={searchQuery}
                       onChange={(e) => setSearchQuery(e.target.value)}
                       placeholder="Buscar por Petrobras, Vale, Boticário, Natura, Itaú, Neoenergia, BASF, Gerdau, FINEP, CNPq..."
-                      className="w-full bg-slate-800/90 border border-slate-700 text-white placeholder-slate-400 text-sm rounded-xl pl-10 pr-9 py-2.5 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition-all"
+                      className="w-full bg-slate-800/90 border border-slate-700 text-white placeholder-slate-400 text-sm rounded-xl pl-10 pr-9 py-2.5 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:border-transparent transition-all"
                     />
                     {searchQuery && (
                       <button
@@ -4849,7 +4997,7 @@
                     </div>
 
                     <div className="bg-slate-800/80 border border-slate-700/80 rounded-xl px-3 py-1.5 flex items-center gap-2">
-                      <Icon name="dollar" className="w-4 h-4 text-indigo-400 shrink-0" />
+                      <Icon name="dollar" className="w-4 h-4 text-cyan-400 shrink-0" />
                       <div>
                         <span className="text-[10px] text-slate-400 block leading-none">
                           Volume Global
@@ -4890,6 +5038,11 @@
           </header>
 
           {/* CONTEÚDO PRINCIPAL */}
+          {tab === 'inicio' && (
+            <Inicio editais={editais} connectors={connectors} irPara={(t) => { setActiveMainTab(t); window.scrollTo(0, 0); }} novoProjeto={() => { novoProjeto(); window.scrollTo(0, 0); }}
+              abrirEdital={setActiveEdital} curador={portfolioConfig} logado={!!uid} abrirConta={() => setContaModo('cadastrar')} />
+          )}
+          {tab !== 'inicio' && (
           <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
             {tab === 'buscador' ? (
               /* ================= ABA 1: EXPLORAR EDITAIS ================= */
@@ -4898,7 +5051,7 @@
                 <aside className="hidden lg:block w-72 shrink-0 bg-white rounded-2xl border border-slate-200/80 p-5 shadow-xs sticky top-36 max-h-[calc(100vh-10rem)] overflow-y-auto">
                   <div className="flex items-center justify-between mb-4 pb-3 border-b border-slate-100">
                     <div className="flex items-center gap-2 font-bold text-slate-900">
-                      <Icon name="filter" className="w-4 h-4 text-indigo-600" />
+                      <Icon name="filter" className="w-4 h-4 text-cyan-700" />
                       <span>Filtros Avançados</span>
                     </div>
                   </div>
@@ -4967,7 +5120,7 @@
                       }
                       className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold border transition-all cursor-pointer ${
                         selectedEsferas.includes('Estadual - FAPs')
-                          ? 'bg-indigo-600 text-white border-indigo-600 shadow-xs'
+                          ? 'bg-cyan-700 text-white border-cyan-700 shadow-xs'
                           : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'
                       }`}
                     >
@@ -5010,7 +5163,7 @@
                       <select
                         value={sortBy}
                         onChange={(e) => setSortBy(e.target.value)}
-                        className="rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1.5 font-semibold text-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                        className="rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1.5 font-semibold text-slate-700 focus:outline-none focus:ring-2 focus:ring-cyan-500"
                       >
                         <option value="prazo">Encerramento mais próximo</option>
                         <option value="valor">Maior teto por projeto</option>
@@ -5030,7 +5183,7 @@
                       </p>
                       <button
                         onClick={clearAllFilters}
-                        className="px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-semibold hover:bg-indigo-700 cursor-pointer"
+                        className="px-4 py-2 rounded-xl bg-cyan-700 text-white text-xs font-semibold hover:bg-cyan-800 cursor-pointer"
                       >
                         Limpar Filtros
                       </button>
@@ -5048,7 +5201,7 @@
                           <article
                             key={edital.id}
                             onClick={() => setActiveEdital(edital)}
-                            className="bg-white rounded-2xl border border-slate-200/90 hover:border-indigo-400 p-5 shadow-xs hover:shadow-md transition-all cursor-pointer group"
+                            className="bg-white rounded-2xl border border-slate-200/90 hover:border-cyan-400 p-5 shadow-xs hover:shadow-md transition-all cursor-pointer group"
                           >
                             <div className="flex flex-col gap-3">
                               {/* Linha Superior: Badges e Salvar */}
@@ -5076,7 +5229,7 @@
                                   >
                                     {edital.esfera} • {edital.uf}
                                   </span>
-                                  <span className="px-2.5 py-1 rounded-lg bg-indigo-50 text-indigo-700 text-xs font-semibold">
+                                  <span className="px-2.5 py-1 rounded-lg bg-cyan-50 text-cyan-800 text-xs font-semibold">
                                     {edital.modalidade}
                                   </span>
 
@@ -5122,7 +5275,7 @@
                                   title={isSaved ? 'Remover dos salvos' : 'Salvar edital'}
                                   className={`p-2 rounded-xl border transition-colors ${
                                     isSaved
-                                      ? 'bg-indigo-50 border-indigo-200 text-indigo-600'
+                                      ? 'bg-cyan-50 border-cyan-200 text-cyan-700'
                                       : 'border-slate-200 text-slate-400 hover:text-slate-700 hover:bg-slate-50'
                                   }`}
                                 >
@@ -5135,7 +5288,7 @@
 
                               {/* Título e Resumo */}
                               <div>
-                                <h3 className="text-base sm:text-lg font-bold text-slate-900 group-hover:text-indigo-600 transition-colors">
+                                <h3 className="text-base sm:text-lg font-bold text-slate-900 group-hover:text-cyan-700 transition-colors">
                                   {edital.titulo}
                                 </h3>
                                 <p className="text-sm text-slate-600 mt-1.5 line-clamp-2 leading-relaxed">
@@ -5166,7 +5319,7 @@
                                       edital.diasRestantes <= 25 ? 'text-amber-600' : 'text-slate-900'
                                     }`}
                                   >
-                                    {edital.fluxoContinuo ? 'Fluxo contínuo' : `${edital.dataLimite} (${edital.diasRestantes}d)`}
+                                    {edital.fluxoContinuo ? 'Fluxo contínuo' : `${prazoBr(edital.dataLimite)} (${edital.diasRestantes === 1 ? '1 dia' : `${edital.diasRestantes} dias`})`}
                                   </span>
                                 </div>
                                 <div>
@@ -5222,13 +5375,13 @@
                                     className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-bold transition-colors cursor-pointer"
                                   >
                                     <Icon name="download" className="w-3.5 h-3.5" />
-                                    <span>Baixar PDF</span>
+                                    <span>Baixar ficha</span>
                                   </button>
 
                                   <button
                                     type="button"
                                     onClick={() => setActiveEdital(edital)}
-                                    className="inline-flex items-center gap-1 text-xs font-bold text-indigo-600 hover:text-indigo-800 pl-1 cursor-pointer"
+                                    className="inline-flex items-center gap-1 text-xs font-bold text-cyan-700 hover:text-cyan-900 pl-1 cursor-pointer"
                                   >
                                     <span>Detalhes</span>
                                     <Icon name="chevronRight" className="w-4 h-4" />
@@ -5276,10 +5429,10 @@
             ) : tab === 'tap' ? (
               /* ================= ABA 2: MATCH COM TERMO DE ABERTURA (TAP) ================= */
               <div className="space-y-6">
-                <div className="bg-gradient-to-r from-indigo-950 via-slate-900 to-purple-950 rounded-2xl p-6 text-white shadow-md">
+                <div className="bg-gradient-to-r from-cyan-950 via-slate-900 to-purple-950 rounded-2xl p-6 text-white shadow-md">
                   <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
                     <div>
-                      <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-indigo-500/20 border border-indigo-400/30 text-indigo-200 text-xs font-bold mb-2">
+                      <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-cyan-500/20 border border-cyan-400/30 text-cyan-200 text-xs font-bold mb-2">
                         <Icon name="target" className="w-3.5 h-3.5" />
                         {siteTexts.tapBadge}
                       </span>
@@ -5321,7 +5474,7 @@
                   {/* Formulário do TAP */}
                   <div className="lg:col-span-5 bg-white rounded-2xl border border-slate-200/90 p-5 shadow-xs space-y-4">
                     <h3 className="font-bold text-slate-900 text-base flex items-center gap-2 pb-3 border-b border-slate-100">
-                      <Icon name="fileText" className="w-4 h-4 text-indigo-600" />
+                      <Icon name="fileText" className="w-4 h-4 text-cyan-700" />
                       <span>Dados do Termo de Abertura (TAP)</span>
                     </h3>
 
@@ -5333,7 +5486,7 @@
                         type="text"
                         value={tapData.titulo}
                         onChange={(e) => setTapData({ ...tapData, titulo: e.target.value })}
-                        className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                        className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs text-slate-900 focus:outline-none focus:ring-2 focus:ring-cyan-500"
                       />
                     </div>
 
@@ -5410,7 +5563,7 @@
                           onChange={(e) =>
                             setTapData({ ...tapData, possuiParceriaIct: e.target.checked })
                           }
-                          className="rounded border-slate-300 text-indigo-600"
+                          className="rounded border-slate-300 text-cyan-700"
                         />
                         <span>Possui ou aceita parceria com ICT / Universidade</span>
                       </label>
@@ -5422,7 +5575,7 @@
                           onChange={(e) =>
                             setTapData({ ...tapData, aceitaContrapartida: e.target.checked })
                           }
-                          className="rounded border-slate-300 text-indigo-600"
+                          className="rounded border-slate-300 text-cyan-700"
                         />
                         <span>Empresa possui caixa para contrapartida financeira (5% a 20%)</span>
                       </label>
@@ -5486,7 +5639,7 @@
                               </span>
                               <span className="text-xs font-semibold text-slate-500">
                                 Teto: {edital.tetoProjeto ? formatCurrency(edital.tetoProjeto) : 'ver normas'} • Prazo:{' '}
-                                {edital.dataLimite}
+                                {prazoBr(edital.dataLimite)}
                               </span>
                             </div>
                             <h4 className="font-bold text-slate-900 text-base">{edital.titulo}</h4>
@@ -5547,7 +5700,7 @@
                           <div className="flex flex-wrap items-center gap-2">
                             <button
                               onClick={() => setActiveEdital(edital)}
-                              className="text-xs font-semibold text-slate-600 hover:text-indigo-600 cursor-pointer"
+                              className="text-xs font-semibold text-slate-600 hover:text-cyan-700 cursor-pointer"
                             >
                               Ficha Técnica
                             </button>
@@ -5572,7 +5725,7 @@
                               className="inline-flex items-center gap-1 text-xs font-bold text-emerald-700 hover:underline cursor-pointer"
                             >
                               <Icon name="download" className="w-3.5 h-3.5" />
-                              <span>Baixar PDF</span>
+                              <span>Baixar ficha</span>
                             </button>
                           </div>
 
@@ -5584,7 +5737,7 @@
                                 slideIndex: 0
                               })
                             }
-                            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold shadow-xs transition-colors cursor-pointer"
+                            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-cyan-700 hover:bg-cyan-800 text-white text-xs font-bold shadow-xs transition-colors cursor-pointer"
                           >
                             <Icon name="presentation" className="w-3.5 h-3.5" />
                             <span>Gerar Apresentação Executiva (4 Slides)</span>
@@ -5606,7 +5759,7 @@
             ) : tab === 'alertas' ? (
               /* ================= USUÁRIO: MEUS ALERTAS ================= */
               <div className="space-y-6 max-w-4xl mx-auto">
-                <div className="bg-gradient-to-r from-indigo-950 to-slate-900 rounded-2xl p-6 text-white">
+                <div className="bg-gradient-to-r from-cyan-950 to-slate-900 rounded-2xl p-6 text-white">
                   <h2 className="text-xl font-bold">Meus alertas de oportunidade</h2>
                   <p className="text-xs sm:text-sm text-slate-300 mt-1">
                     Cadastre seu projeto (TAP) e avisamos quando a curadoria publicar um edital aderente.
@@ -5618,7 +5771,7 @@
                     <p className="text-xs text-slate-500">Preencha o TAP na aba “Mach a TAP” e ative o alerta, ou cadastre agora com o projeto atual.</p>
                     <div className="flex justify-center gap-2">
                       <button onClick={() => setActiveMainTab('tap')} className="px-4 py-2 rounded-xl bg-slate-100 text-slate-800 text-xs font-bold cursor-pointer">Preencher TAP</button>
-                      <button onClick={openRadar} className="px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-bold cursor-pointer">Cadastrar radar</button>
+                      <button onClick={openRadar} className="px-4 py-2 rounded-xl bg-cyan-700 text-white text-xs font-bold cursor-pointer">Cadastrar radar</button>
                     </div>
                   </div>
                 ) : (
@@ -5652,7 +5805,7 @@
                       <h3 className="font-bold text-slate-900 text-sm">Alertas recebidos ({myAlerts.length})</h3>
                       {myAlerts.length === 0 && <p className="text-xs text-slate-500">Nenhuma nova oportunidade até agora. Você será avisado assim que a curadoria publicar um edital com aderência suficiente.</p>}
                       {myAlerts.map((al) => (
-                        <div key={al.id} className={`rounded-xl border p-4 text-xs space-y-2 ${al.lido ? 'border-slate-200 bg-slate-50' : 'border-indigo-300 bg-indigo-50/50'}`}>
+                        <div key={al.id} className={`rounded-xl border p-4 text-xs space-y-2 ${al.lido ? 'border-slate-200 bg-slate-50' : 'border-cyan-300 bg-cyan-50/50'}`}>
                           <div className="flex justify-between gap-2">
                             <p className="font-bold text-slate-900">{al.titulo}</p>
                             <span className="font-extrabold text-emerald-600 shrink-0">{al.score}%</span>
@@ -5660,7 +5813,7 @@
                           <p className="text-slate-500">{al.orgao} • {al.criadoEm}</p>
                           <ul className="list-disc pl-4 text-slate-600">{al.motivos.map((m, k) => <li key={k}>{m}</li>)}</ul>
                           <div className="flex gap-2">
-                            <button onClick={() => { const ed = editais.find((e) => e.id === al.editalId); if (ed) setActiveEdital(ed); markRead(al.id); }} className="px-3 py-1.5 rounded-lg bg-indigo-600 text-white font-bold cursor-pointer">Ver edital</button>
+                            <button onClick={() => { const ed = editais.find((e) => e.id === al.editalId); if (ed) setActiveEdital(ed); markRead(al.id); }} className="px-3 py-1.5 rounded-lg bg-cyan-700 text-white font-bold cursor-pointer">Ver edital</button>
                             {!al.lido && <button onClick={() => markRead(al.id)} className="px-3 py-1.5 rounded-lg bg-white border border-slate-300 font-semibold cursor-pointer">Marcar como lido</button>}
                           </div>
                         </div>
@@ -5768,7 +5921,7 @@
                         className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-cyan-500 to-emerald-400 hover:opacity-95 text-slate-950 font-extrabold text-xs shadow-sm transition-all"
                       >
                         <Icon name="globe" className="w-4 h-4" />
-                        <span>Abrir Google Sites Completo</span>
+                        <span>Abrir portfólio</span>
                         <Icon name="externalLink" className="w-3.5 h-3.5" />
                       </a>
                       <button
@@ -5875,7 +6028,7 @@
                       Volume Total Mapeado
                     </span>
                     <div className="flex items-baseline justify-between mt-1">
-                      <span className="text-2xl font-extrabold text-indigo-600">
+                      <span className="text-2xl font-extrabold text-cyan-700">
                         {formatCompactCurrency(
                           editais.reduce((acc, item) => acc + (item.recursoGlobal || 0), 0)
                         )}
@@ -5980,7 +6133,7 @@
                               href={linkAbertos(item)}
                               target="_blank"
                               rel="noopener noreferrer"
-                              className="inline-flex items-center gap-1 text-xs font-semibold text-indigo-600 hover:underline"
+                              className="inline-flex items-center gap-1 text-xs font-semibold text-cyan-700 hover:underline"
                             >
                               <span>{rotuloAbertos(item)}</span>
                               <Icon name="externalLink" className="w-3.5 h-3.5" />
@@ -6012,6 +6165,7 @@
               </div>
             )}
           </main>
+          )}
 
           {contaModo && <ContaModal modo={contaModo} setModo={setContaModo} onAviso={showToast} />}
 
@@ -6035,7 +6189,7 @@
               >
                 <h3 className="font-bold text-slate-900 text-base">Acesso do administrador</h3>
                 <input type="password" autoFocus value={adminPass} onChange={(e) => setAdminPass(e.target.value)} placeholder="Senha" className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs text-slate-900" />
-                <button type="submit" className="w-full py-2.5 rounded-xl bg-indigo-600 text-white font-bold cursor-pointer">Entrar</button>
+                <button type="submit" className="w-full py-2.5 rounded-xl bg-cyan-700 text-white font-bold cursor-pointer">Entrar</button>
               </form>
             </div>
           )}
@@ -6074,7 +6228,7 @@
                     onClick={() => setSourcesModalTab('conectores')}
                     className={`pb-2.5 text-xs font-bold border-b-2 transition-colors cursor-pointer ${
                       sourcesModalTab === 'conectores'
-                        ? 'border-indigo-600 text-indigo-600'
+                        ? 'border-cyan-700 text-cyan-700'
                         : 'border-transparent text-slate-500 hover:text-slate-800'
                     }`}
                   >
@@ -6126,7 +6280,7 @@
                           </div>
                           <p className="text-xs text-slate-500">
                             Aba auditada: <strong>{conn.abaMonitorada}</strong> •{' '}
-                            <span className="text-indigo-600">{conn.urlAba}</span>
+                            <span className="text-cyan-700">{conn.urlAba}</span>
                           </p>
                         </div>
 
@@ -6278,7 +6432,7 @@
               <div className="relative bg-white rounded-2xl max-w-lg w-full p-6 shadow-2xl z-10 border border-slate-200 space-y-4">
                 <div className="flex items-center justify-between pb-3 border-b border-slate-100">
                   <div className="flex items-center gap-2">
-                    <Icon name="bellRing" className="w-5 h-5 text-indigo-600" />
+                    <Icon name="bellRing" className="w-5 h-5 text-cyan-700" />
                     <h3 className="font-bold text-slate-900 text-base">
                       Radar Automatizado &amp; Apresentação Executiva
                     </h3>
@@ -6386,7 +6540,7 @@
 
                   <button
                     type="submit"
-                    className="w-full py-2.5 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold flex items-center justify-center gap-2 cursor-pointer"
+                    className="w-full py-2.5 px-4 rounded-xl bg-cyan-700 hover:bg-cyan-800 text-white font-bold flex items-center justify-center gap-2 cursor-pointer"
                   >
                     <Icon name="send" className="w-4 h-4" />
                     <span>Ativar Radar &amp; Visualizar Apresentação de Match</span>
@@ -6427,7 +6581,7 @@
                         Oportunidade de Fomento: {presentationModalData.edital.orgao} (
                         {presentationModalData.edital.uf})
                       </h3>
-                      <p className="text-sm font-semibold text-indigo-700">
+                      <p className="text-sm font-semibold text-cyan-800">
                         {presentationModalData.edital.titulo}
                       </p>
                       <p className="text-xs text-slate-600">
@@ -6494,7 +6648,7 @@
                             className="flex justify-between p-2.5 rounded-xl bg-slate-100 font-semibold"
                           >
                             <span>{c.etapa}</span>
-                            <span className="text-indigo-700">{c.data}</span>
+                            <span className="text-cyan-800">{c.data}</span>
                           </div>
                         ))}
                       </div>
@@ -6551,7 +6705,7 @@
                           slideIndex: Math.min(3, prev.slideIndex + 1)
                         }))
                       }
-                      className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-indigo-600 text-white text-xs font-bold disabled:opacity-40 cursor-pointer"
+                      className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-cyan-700 text-white text-xs font-bold disabled:opacity-40 cursor-pointer"
                     >
                       <span>Próximo Slide</span>
                       <Icon name="chevronRight" className="w-4 h-4" />
@@ -6586,7 +6740,7 @@
                         className={`px-2.5 py-0.5 rounded text-white text-xs font-bold ${
                           activeEdital.esfera === 'Privado - Empresas & Institutos de P&D'
                             ? 'bg-purple-600'
-                            : 'bg-indigo-500'
+                            : 'bg-cyan-500'
                         }`}
                       >
                         {activeEdital.orgao}
@@ -6693,7 +6847,7 @@
                           className="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 border border-slate-200"
                         >
                           <span className="text-slate-700 font-medium">{et.etapa}</span>
-                          <span className="font-bold text-indigo-700">{et.data}</span>
+                          <span className="font-bold text-cyan-800">{et.data}</span>
                         </div>
                       ))}
                     </div>
@@ -6762,7 +6916,7 @@
                         href={linkAbertos(activeEdital)}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-indigo-600 hover:underline"
+                        className="text-cyan-700 hover:underline"
                       >
                         {linkAbertos(activeEdital)}
                       </a>
@@ -6860,14 +7014,14 @@
                       className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shadow-xs cursor-pointer"
                     >
                       <Icon name="download" className="w-4 h-4" />
-                      <span>Baixar PDF</span>
+                      <span>Baixar ficha</span>
                     </button>
 
                     <a
                       href={activeEdital.linkPortal || activeEdital.linkPdf}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold shadow-xs"
+                      className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-cyan-700 hover:bg-cyan-800 text-white text-xs font-bold shadow-xs"
                     >
                       <span>Portal Oficial</span>
                       <Icon name="externalLink" className="w-4 h-4" />
@@ -6918,7 +7072,7 @@
                         href={portfolioConfig.url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white font-bold"
+                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-cyan-700 hover:bg-cyan-800 text-white font-bold"
                       >
                         <span>Abrir Google Sites em Nova Aba</span>
                         <Icon name="externalLink" className="w-3.5 h-3.5" />
@@ -7042,10 +7196,10 @@
                   </div>
 
                   {/* Bloco 2: Gerador de Código Embed Iframe para o Google Sites */}
-                  <div className="bg-indigo-50/60 rounded-2xl border border-indigo-200 p-4 space-y-3">
+                  <div className="bg-cyan-50/60 rounded-2xl border border-cyan-200 p-4 space-y-3">
                     <div className="flex flex-wrap items-center justify-between gap-2">
-                      <span className="font-bold text-indigo-950 text-sm flex items-center gap-1.5">
-                        <Icon name="layout" className="w-4 h-4 text-indigo-600" />
+                      <span className="font-bold text-cyan-950 text-sm flex items-center gap-1.5">
+                        <Icon name="layout" className="w-4 h-4 text-cyan-700" />
                         <span>2. Incorporar como Widget no Google Sites (&lt;iframe&gt;)</span>
                       </span>
 
@@ -7087,15 +7241,15 @@
                           onClick={() => handleApplyEmbedPreset(mode.id)}
                           className={`p-3 rounded-xl border text-left transition-all cursor-pointer ${
                             portfolioConfig.embedMode === mode.id
-                              ? 'bg-indigo-600 text-white border-indigo-600 shadow-xs'
-                              : 'bg-white text-slate-800 border-slate-200 hover:border-indigo-300'
+                              ? 'bg-cyan-700 text-white border-cyan-700 shadow-xs'
+                              : 'bg-white text-slate-800 border-slate-200 hover:border-cyan-300'
                           }`}
                         >
                           <strong className="block text-xs">{mode.title}</strong>
                           <span
                             className={`text-[11px] block mt-0.5 ${
                               portfolioConfig.embedMode === mode.id
-                                ? 'text-indigo-100'
+                                ? 'text-cyan-100'
                                 : 'text-slate-500'
                             }`}
                           >
@@ -7131,7 +7285,7 @@
           )}
 
           {/* RODAPÉ INSTITUCIONAL VINCULADO AO PORTFÓLIO */}
-          <footer className="bg-slate-900 text-slate-400 border-t border-slate-800 mt-12">
+          <footer className="bg-slate-900 text-slate-400 border-t border-slate-800">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
               <div className="flex items-center gap-3 text-center sm:text-left">
                 <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-cyan-500 to-emerald-500 flex items-center justify-center text-white font-black text-sm shrink-0">
