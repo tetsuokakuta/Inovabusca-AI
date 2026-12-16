@@ -3746,7 +3746,7 @@
             </div>
           </div>
 
-          <div className="hidden md:block">
+          <div className="hidden lg:block">
             <div className="relative mt-5 border-t border-slate-600" style={{ height: linhas * 36 + 34 }}>
               <span className="absolute top-1.5 left-0 text-xs text-slate-300">hoje</span>
               {meses.map((m) => (
@@ -3755,7 +3755,7 @@
               {itens.map(({ e, x, l }) => (
                 <button key={e.id} onClick={() => abrirEdital(e)} onMouseEnter={() => setFocoId(e.id)} onFocus={() => setFocoId(e.id)}
                   aria-label={`${e.titulo}, prazo ${prazoBr(e.dataLimite)}`}
-                  className="absolute h-7 pl-2 pr-1 text-left text-xs font-semibold truncate cursor-pointer rounded-r-md"
+                  className="absolute h-7 pl-2 pr-1 text-left text-[11px] xl:text-xs font-semibold truncate cursor-pointer rounded-r-md"
                   style={{ left: `${x}%`, width: `${LARG}%`, top: 30 + l * 36, borderLeft: `3px solid ${COR_ESFERA(e)}`, background: foco.id === e.id ? COR_ESFERA(e) : '#1e293b', color: foco.id === e.id ? '#0f172a' : '#e2e8f0' }}>
                   {e.dataLimite.slice(8)}/{e.dataLimite.slice(5, 7)} {NOME_CURTO(e.orgao)}
                 </button>
@@ -3768,7 +3768,7 @@
             </button>
           </div>
 
-          <ul className="md:hidden mt-4 divide-y divide-slate-700 border-y border-slate-700">
+          <ul className="lg:hidden mt-4 divide-y divide-slate-700 border-y border-slate-700">
             {itens.slice(0, 5).map(({ e }) => (
               <li key={e.id}>
                 <button onClick={() => abrirEdital(e)} className="w-full text-left py-3 flex gap-3 cursor-pointer">
@@ -3779,8 +3779,8 @@
             ))}
           </ul>
           <button onClick={verTodos} className="mt-4 text-sm text-slate-300 hover:text-white underline underline-offset-4 cursor-pointer">
-            <span className="hidden md:inline">Mais {depois} com prazo posterior e {continuos} em fluxo contínuo</span>
-            <span className="md:hidden">Ver todos os {editais.length} editais</span>
+            <span className="hidden lg:inline">Mais {depois} com prazo posterior e {continuos} em fluxo contínuo</span>
+            <span className="lg:hidden">Ver todos os {editais.length} editais</span>
           </button>
         </section>
       );
