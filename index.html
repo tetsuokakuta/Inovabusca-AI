@@ -3438,7 +3438,7 @@
                 {modo === 'cadastrar' && (
                   <label className="flex items-start gap-2 text-slate-600 cursor-pointer">
                     <input type="checkbox" required checked={f.aceite} onChange={(e) => setF({ ...f, aceite: e.target.checked })} className="mt-0.5" />
-                    <span>Autorizo o InovaBusca AI a guardar meu cadastro, meus projetos e minhas pesquisas para encontrar editais compatíveis. Os administradores do site podem ver esses dados. Posso excluir minha conta e tudo que é meu quando quiser, em "Minha conta".</span>
+                    <span>Autorizo o InovaBusca AI a guardar meu cadastro, meus projetos e minhas pesquisas para encontrar editais compatíveis. Os administradores do site podem ver esses dados. Posso excluir minha conta e tudo que é meu quando quiser, em "Minha conta". Li a <a href="privacidade.html" target="_blank" rel="noopener" className="font-semibold text-cyan-800 underline">Política de Privacidade</a>.</span>
                   </label>
                 )}
                 {erro && <p role="alert" className="rounded-xl bg-rose-50 border border-rose-200 text-rose-800 p-2.5 font-semibold">{erro}</p>}
@@ -7317,6 +7317,7 @@
               </div>
 
               <div className="flex flex-wrap items-center gap-3">
+                <a href="privacidade.html" className="font-semibold text-slate-300 hover:text-white underline">Política de Privacidade</a>
                 <a
                   href={portfolioConfig.url}
                   target="_blank"
