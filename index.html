@@ -3370,14 +3370,75 @@
       </>
     );
 
+    const AceiteMensagens = ({ marcado, mudar }) => (
+      <label className="flex items-start gap-2 text-slate-600 cursor-pointer">
+        <input type="checkbox" checked={marcado} onChange={(e) => mudar(e.target.checked)} className="mt-0.5" />
+        <span>Opcional: quero receber alertas de editais, novidades e ofertas de consultoria por e-mail ou WhatsApp.</span>
+      </label>
+    );
+    const AceitePrivacidade = ({ marcado, mudar }) => (
+      <label className="flex items-start gap-2 text-slate-600 cursor-pointer">
+        <input type="checkbox" required checked={marcado} onChange={(e) => mudar(e.target.checked)} className="mt-0.5" />
+        <span>Autorizo o InovaBusca AI a guardar meu cadastro, meus projetos e minhas pesquisas para encontrar editais compatíveis. Os administradores do site podem ver esses dados. Posso excluir minha conta e tudo que é meu quando quiser, em "Minha conta". Li a <a href="privacidade.html" target="_blank" rel="noopener" className="font-semibold text-cyan-800 underline">Política de Privacidade</a>.</span>
+      </label>
+    );
+    // O botão só aparece quando o provedor Google está ativo no Supabase
+    let googleAtivo;
+    const verGoogle = () => (googleAtivo = googleAtivo || fetch(`${SUPABASE_URL}/auth/v1/settings`, { headers: { apikey: SUPABASE_KEY } })
+      .then((x) => x.json()).then((x) => !!(x.external && x.external.google)).catch(() => { googleAtivo = null; return false; }));
+
+    // Primeira entrada pelo Google: completa o cadastro e registra o aceite antes de usar a conta
+    function CompletarCadastro({ usuario, recarregar, sair, onAviso }) {
+      const [f, setF] = useState({ ...usuario, aceite: false, mensagens: false });
+      const [erro, setErro] = useState('');
+      const [ocupado, setOcupado] = useState(false);
+      const fazer = async (acao) => {
+        setErro(''); setOcupado(true);
+        try { await acao(); } catch (e) { setErro(msgErro(e)); } finally { setOcupado(false); }
+      };
+      const salvar = (ev) => {
+        ev.preventDefault();
+        const agora = new Date().toISOString();
+        fazer(async () => {
+          await sbRun((sb) => sb.from('usuarios').update({
+            nome: f.nome.trim(), perfil: f.perfil, uf: f.uf, instituicao: f.instituicao.trim(), whatsapp: f.whatsapp.trim(),
+            consentimento_em: agora, aceita_mensagens_em: f.mensagens ? agora : null
+          }).eq('id', usuario.id));
+          await recarregar(); onAviso('Cadastro concluído. Bem-vindo(a)!');
+        });
+      };
+      return (
+        <div className="fixed inset-0 z-50 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="Complete seu cadastro">
+          <div className="fixed inset-0 bg-slate-900/75" />
+          <form onSubmit={salvar} className="relative bg-white rounded-2xl max-w-md w-full max-h-[92vh] overflow-y-auto p-6 shadow-2xl z-10 space-y-3 text-xs">
+            <h3 className="font-bold text-slate-900 text-base">Complete seu cadastro</h3>
+            <p className="text-slate-600">Você entrou como {usuario.email}.</p>
+            <CamposPerfil f={f} set={setF} />
+            <AceitePrivacidade marcado={f.aceite} mudar={(v) => setF({ ...f, aceite: v })} />
+            <AceiteMensagens marcado={f.mensagens} mudar={(v) => setF({ ...f, mensagens: v })} />
+            {erro && <p role="alert" className="rounded-xl bg-rose-50 border border-rose-200 text-rose-800 p-2.5 font-semibold">{erro}</p>}
+            <button type="submit" disabled={ocupado} className="w-full py-2.5 rounded-xl bg-cyan-700 hover:bg-cyan-800 disabled:opacity-60 text-white font-bold cursor-pointer">{ocupado ? 'Aguarde…' : 'Concluir cadastro'}</button>
+            <button type="button" disabled={ocupado} onClick={() => fazer(async () => { await sbRun((sb) => sb.rpc('excluir_minha_conta')); await sair(); onAviso('Cadastro cancelado e dados apagados.'); })} className="w-full py-2 font-semibold text-slate-600 hover:underline cursor-pointer">Não aceito: cancelar e apagar meus dados</button>
+          </form>
+        </div>
+      );
+    }
+
     // modo: 'entrar' | 'cadastrar' | 'esqueci' | 'novaSenha' | 'admin'
     function ContaModal({ modo, setModo, onAviso }) {
-      const [f, setF] = useState({ nome: '', perfil: '', uf: '', instituicao: '', whatsapp: '', email: '', senha: '', senha2: '', aceite: false });
+      const [f, setF] = useState({ nome: '', perfil: '', uf: '', instituicao: '', whatsapp: '', email: '', senha: '', senha2: '', aceite: false, mensagens: false });
       const [erro, setErro] = useState('');
       const [enviado, setEnviado] = useState('');
       const [ocupado, setOcupado] = useState(false);
+      const [google, setGoogle] = useState(false);
+      useEffect(() => { let vivo = true; verGoogle().then((g) => { if (vivo) setGoogle(g); }); return () => { vivo = false; }; }, []);
       useEffect(() => { setErro(''); setEnviado(''); setF((p) => ({ ...p, senha: '', senha2: '' })); }, [modo]);
       const volta = window.location.origin + window.location.pathname;
+      const entrarComGoogle = async () => {
+        setErro(''); setOcupado(true);
+        try { await sbRun((sb) => sb.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: volta, queryParams: { prompt: 'select_account' } } })); }
+        catch (e) { setErro(msgErro(e)); setOcupado(false); }
+      };
       const enviar = async (ev) => {
         ev.preventDefault();
         setErro('');
@@ -3390,7 +3451,7 @@
               email, password: f.senha,
               options: {
                 emailRedirectTo: volta,
-                data: { nome: f.nome.trim(), perfil: f.perfil, uf: f.uf, instituicao: f.instituicao.trim(), whatsapp: f.whatsapp.trim(), consentimento: f.aceite }
+                data: { nome: f.nome.trim(), perfil: f.perfil, uf: f.uf, instituicao: f.instituicao.trim(), whatsapp: f.whatsapp.trim(), consentimento: f.aceite, mensagens: f.mensagens }
               }
             }));
             if (r.session) { setModo(null); onAviso('Cadastro concluído. Bem-vindo(a)!'); }
@@ -3427,6 +3488,12 @@
             </div>
             {enviado ? <p className="rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 p-3 text-sm">{enviado}</p> : (
               <>
+                {google && ['entrar', 'cadastrar'].includes(modo) && (
+                  <>
+                    <button type="button" disabled={ocupado} onClick={entrarComGoogle} className="w-full py-2.5 rounded-xl border border-slate-300 hover:bg-slate-50 disabled:opacity-60 text-slate-800 font-bold cursor-pointer">Entrar com Google</button>
+                    <p className="text-center text-slate-500">ou use seu e-mail</p>
+                  </>
+                )}
                 {modo === 'cadastrar' && <CamposPerfil f={f} set={setF} />}
                 {modo !== 'novaSenha' && <Campo rotulo={modo === 'admin' ? 'Usuário (e-mail)' : 'E-mail *'}><input type="email" required autoComplete="username" value={f.email} onChange={(e) => setF({ ...f, email: e.target.value })} className={CAMPO} /></Campo>}
                 {modo !== 'esqueci' && (
@@ -3435,12 +3502,8 @@
                   </Campo>
                 )}
                 {['cadastrar', 'novaSenha'].includes(modo) && <Campo rotulo="Repita a senha *"><input type="password" required maxLength={72} autoComplete="new-password" value={f.senha2} onChange={(e) => setF({ ...f, senha2: e.target.value })} className={CAMPO} /></Campo>}
-                {modo === 'cadastrar' && (
-                  <label className="flex items-start gap-2 text-slate-600 cursor-pointer">
-                    <input type="checkbox" required checked={f.aceite} onChange={(e) => setF({ ...f, aceite: e.target.checked })} className="mt-0.5" />
-                    <span>Autorizo o InovaBusca AI a guardar meu cadastro, meus projetos e minhas pesquisas para encontrar editais compatíveis. Os administradores do site podem ver esses dados. Posso excluir minha conta e tudo que é meu quando quiser, em "Minha conta". Li a <a href="privacidade.html" target="_blank" rel="noopener" className="font-semibold text-cyan-800 underline">Política de Privacidade</a>.</span>
-                  </label>
-                )}
+                {modo === 'cadastrar' && <AceitePrivacidade marcado={f.aceite} mudar={(v) => setF({ ...f, aceite: v })} />}
+                {modo === 'cadastrar' && <AceiteMensagens marcado={f.mensagens} mudar={(v) => setF({ ...f, mensagens: v })} />}
                 {erro && <p role="alert" className="rounded-xl bg-rose-50 border border-rose-200 text-rose-800 p-2.5 font-semibold">{erro}</p>}
                 <button type="submit" disabled={ocupado} className="w-full py-2.5 rounded-xl bg-cyan-700 hover:bg-cyan-800 disabled:opacity-60 text-white font-bold cursor-pointer">
                   {ocupado ? 'Aguarde…' : { entrar: 'Entrar', admin: 'Entrar', cadastrar: 'Criar cadastro', esqueci: 'Enviar link', novaSenha: 'Salvar senha' }[modo]}
@@ -3552,10 +3615,14 @@
             ))}
           </section>
 
-          <form onSubmit={(e) => { e.preventDefault(); const { nome, perfil: pf, uf, instituicao, whatsapp } = perfil; fazer((sb) => sb.from('usuarios').update({ nome, perfil: pf, uf, instituicao, whatsapp }).eq('id', usuario.id), 'Cadastro atualizado.'); }} className={`${CARTAO} space-y-3`}>
+          <form onSubmit={(e) => { e.preventDefault(); const { nome, perfil: pf, uf, instituicao, whatsapp, aceita_mensagens_em } = perfil; fazer((sb) => sb.from('usuarios').update({ nome, perfil: pf, uf, instituicao, whatsapp, aceita_mensagens_em }).eq('id', usuario.id), 'Cadastro atualizado.'); }} className={`${CARTAO} space-y-3`}>
             <h3 className="font-bold text-slate-900 text-base">Meu cadastro</h3>
             <p className="text-xs text-slate-500">E-mail de acesso: {usuario.email}</p>
             <CamposPerfil f={perfil} set={setPerfil} />
+            <label className="flex items-start gap-2 text-xs text-slate-600 cursor-pointer">
+              <input type="checkbox" checked={!!perfil.aceita_mensagens_em} onChange={(e) => setPerfil({ ...perfil, aceita_mensagens_em: e.target.checked ? (usuario.aceita_mensagens_em || new Date().toISOString()) : null })} className="mt-0.5" />
+              <span>Quero receber alertas de editais, novidades e ofertas de consultoria por e-mail ou WhatsApp.</span>
+            </label>
             <button type="submit" className="px-4 py-2 rounded-xl bg-cyan-700 text-white text-xs font-bold cursor-pointer">Salvar cadastro</button>
           </form>
 
@@ -3622,8 +3689,8 @@
       const T = {
         usuarios: {
           rotulo: 'Usuários', dados: d.usuarios,
-          cols: ['Nome', 'E-mail', 'WhatsApp', 'Perfil', 'Instituição', 'UF', 'Projetos', 'Pesquisas', 'Cadastro', 'Aceite LGPD'],
-          linha: (u) => [u.nome, u.email, u.whatsapp, u.perfil, u.instituicao, u.uf, conta(d.projetos, u.id), conta(d.pesquisas, u.id), dataBr(u.criado_em), dataBr(u.consentimento_em)]
+          cols: ['Nome', 'E-mail', 'WhatsApp', 'Perfil', 'Instituição', 'UF', 'Projetos', 'Pesquisas', 'Cadastro', 'Aceite LGPD', 'Aceita mensagens'],
+          linha: (u) => [u.nome, u.email, u.whatsapp, u.perfil, u.instituicao, u.uf, conta(d.projetos, u.id), conta(d.pesquisas, u.id), dataBr(u.criado_em), dataBr(u.consentimento_em), u.aceita_mensagens_em ? dataBr(u.aceita_mensagens_em) : 'Não']
         },
         projetos: {
           rotulo: 'Projetos (TAP)', dados: d.projetos,
@@ -6182,6 +6249,7 @@
           </main>
           )}
 
+          {meusDados && !meusDados.usuario.consentimento_em && <CompletarCadastro key={meusDados.usuario.id} usuario={meusDados.usuario} recarregar={carregarMeusDados} sair={sairDaConta} onAviso={showToast} />}
           {contaModo && <ContaModal modo={contaModo} setModo={setContaModo} onAviso={showToast} />}
 
           {isAdminLoginOpen && (

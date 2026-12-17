@@ -14,6 +14,8 @@ create table if not exists public.usuarios (
   consentimento_em timestamptz,
   criado_em timestamptz not null default now()
 );
+-- Autorização opcional para alertas, novidades e ofertas. Nula = não autorizou.
+alter table public.usuarios add column if not exists aceita_mensagens_em timestamptz;
 
 -- Projetos (TAP) de cada usuário
 create table if not exists public.projetos (
@@ -76,10 +78,11 @@ create or replace function public.ao_criar_conta() returns trigger
 language plpgsql security definer set search_path = '' as $$
 declare m jsonb := coalesce(new.raw_user_meta_data, '{}'::jsonb);
 begin
-  insert into public.usuarios(id, email, nome, whatsapp, instituicao, perfil, uf, consentimento_em)
-  values (new.id, coalesce(new.email, ''), left(coalesce(m->>'nome',''),150), left(coalesce(m->>'whatsapp',''),30),
+  insert into public.usuarios(id, email, nome, whatsapp, instituicao, perfil, uf, consentimento_em, aceita_mensagens_em)
+  values (new.id, coalesce(new.email, ''), left(coalesce(m->>'nome', m->>'full_name', m->>'name', ''),150), left(coalesce(m->>'whatsapp',''),30),
           left(coalesce(m->>'instituicao',''),200), left(coalesce(m->>'perfil',''),60), left(coalesce(m->>'uf',''),2),
-          case when m->>'consentimento' = 'true' then now() end)
+          case when m->>'consentimento' = 'true' then now() end,
+          case when m->>'mensagens' = 'true' then now() end)
   on conflict (id) do nothing;
   return new;
 end $$;
@@ -112,7 +115,7 @@ alter table public.administradores enable row level security;
 
 revoke all on public.usuarios, public.projetos, public.pesquisas, public.administradores from public, anon, authenticated;
 grant select on public.usuarios, public.administradores to authenticated;
-grant update (nome, whatsapp, instituicao, perfil, uf) on public.usuarios to authenticated;
+grant update (nome, whatsapp, instituicao, perfil, uf, aceita_mensagens_em, consentimento_em) on public.usuarios to authenticated;
 grant select, delete on public.projetos, public.pesquisas to authenticated;
 grant insert (titulo, tap, alerta_ativo, min_score, editais_vistos) on public.projetos to authenticated;
 grant update (titulo, tap, alerta_ativo, min_score, editais_vistos, atualizado_em) on public.projetos to authenticated;
