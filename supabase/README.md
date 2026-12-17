@@ -2,7 +2,7 @@
 
 | Banco | Tabelas | Quem acessa |
 |---|---|---|
-| Usuários externos | `usuarios` (cadastro), `projetos` (TAP), `pesquisas` (histórico do Mach a TAP) | Cada usuário vê e altera só o que é dele |
+| Usuários externos | `usuarios` (cadastro), `projetos` (TAP), `pesquisas` (histórico do Match a TAP) | Cada usuário vê e altera só o que é dele |
 | Administrador | `administradores` | Administrador entra com e-mail e senha e vê tudo (somente leitura) |
 
 As senhas ficam criptografadas no Supabase Auth, nunca nas tabelas nem no site.

@@ -3173,12 +3173,14 @@
     const getTok = () => { try { return localStorage.getItem('ib_tok') || ''; } catch (e) { return ''; } };
     const DEFAULT_TEXTS = {
       subMarca: 'Fomento Público, FAPs, Secretarias & P&D Privado',
-      tapBadge: 'Mach a TAP — Aderência Projeto × Fomento Público & P&D Privado',
+      tapBadge: 'Match a TAP — Aderência Projeto × Fomento Público & P&D Privado',
       tapTitulo: 'Diagnóstico Inteligente a partir do Termo de Abertura (TAP)',
       tapDescricao:
         'Preencha os parâmetros do seu projeto de inovação para cruzar automaticamente com as chamadas verificadas e curadas. Cadastre-se para ser avisado quando surgir uma nova oportunidade aderente.',
       alertaBotao: '{siteTexts.alertaBotao}'
     };
+    // Textos salvos antes da correção ainda podem trazer "Mach" no lugar de "Match"
+    const corrigirTextos = (t) => Object.fromEntries(Object.entries(t || {}).map(([k, v]) => [k, typeof v === 'string' ? v.replace(/\bMach a TAP\b/g, 'Match a TAP') : v]));
     function loadLS(key, fallback) {
       try {
         const v = JSON.parse(localStorage.getItem(key));
@@ -3482,7 +3484,7 @@
 
           <section className="space-y-3">
             <h3 className="font-bold text-slate-900 text-base">Meus projetos</h3>
-            {projetos.length === 0 && <p className={`${CARTAO} text-sm text-slate-600`}>Nenhum projeto salvo. Preencha os dados em "Mach a TAP" e clique em "Salvar pesquisa".</p>}
+            {projetos.length === 0 && <p className={`${CARTAO} text-sm text-slate-600`}>Nenhum projeto salvo. Preencha os dados em "Match a TAP" e clique em "Salvar pesquisa".</p>}
             {projetos.map((p) => {
               const novos = p.alerta_ativo ? novosDoProjeto(editais, p) : [];
               return (
@@ -3629,7 +3631,7 @@
           linha: (p) => [p.titulo, dono(p.user_id).nome, dono(p.user_id).email, p.tap.porte, p.tap.uf, p.tap.trlAtual, Number(p.tap.orcamentoDesejado || 0).toLocaleString('pt-BR'), p.tap.possuiParceriaIct ? 'Sim' : 'Não', p.tap.aceitaContrapartida ? 'Sim' : 'Não', p.tap.palavrasChave, dataBr(p.atualizado_em)]
         },
         pesquisas: {
-          rotulo: 'Pesquisas Mach a TAP', dados: d.pesquisas,
+          rotulo: 'Pesquisas Match a TAP', dados: d.pesquisas,
           cols: ['Projeto', 'Data', 'Usuário', 'E-mail', 'Melhor edital', 'Aderência', 'Situação', 'Anotações'],
           linha: (q) => [q.titulo, dataBr(q.criado_em), dono(q.user_id).nome, dono(q.user_id).email, q.resultados[0]?.titulo || '—', `${q.melhor_score}%`, q.situacao, q.anotacoes]
         },
@@ -3955,7 +3957,7 @@
       const [isAdminLoginOpen, setIsAdminLoginOpen] = useState(false);
       const [adminToken, setAdminToken] = useState('');
       const [adminPass, setAdminPass] = useState('');
-      const [siteTexts, setSiteTexts] = useState(() => ({ ...DEFAULT_TEXTS, ...loadLS('ib_texts', {}) }));
+      const [siteTexts, setSiteTexts] = useState(() => ({ ...DEFAULT_TEXTS, ...corrigirTextos(loadLS('ib_texts', {})) }));
       const [subscribers, setSubscribers] = useState(() => loadLS('ib_subs', []));
       const [alerts, setAlerts] = useState(() => loadLS('ib_alerts', []));
       const [myEmail, setMyEmail] = useState(() => loadLS('ib_me', ''));
@@ -3963,7 +3965,7 @@
       // Estado e helper de Toast de feedback
       const [toastMessage, setToastMessage] = useState(null);
 
-      // Banco de dados: sessão, dados do usuário e projeto aberto no Mach a TAP
+      // Banco de dados: sessão, dados do usuário e projeto aberto no Match a TAP
       const [contaModo, setContaModo] = useState(null);
       const [sessao, setSessao] = useState(null);
       const [meusDados, setMeusDados] = useState(null);
@@ -4497,7 +4499,7 @@
         if (!API_BASE) return;
         apiCall('GET', '/api/public').then((d) => {
           setEditais(d.editais); setConnectors(d.connectors);
-          if (d.texts) setSiteTexts((prev) => ({ ...prev, ...d.texts }));
+          if (d.texts) setSiteTexts((prev) => ({ ...prev, ...corrigirTextos(d.texts) }));
         }).catch(() => showToast('Servidor do radar indisponível: exibindo dados locais.'));
       }, []);
       // alertas do usuário (atualiza ao abrir a aba e a cada 2 min)
@@ -4521,11 +4523,11 @@
 
       const tabList = DB_ON
         ? role === 'admin'
-          ? [['banco', 'Banco de Dados'], ['buscador', 'Explorar Editais'], ['tap', 'Mach a TAP'], ['portfolio', `Curadoria (${pendingCuration.length})`], ['textos', 'Textos do Site']]
-          : [['inicio', 'Início'], ['buscador', 'Explorar Editais'], ['tap', 'Mach a TAP'], ...(meusDados ? [['conta', novidades ? `Minha conta (${novidades} nova${novidades > 1 ? 's' : ''})` : 'Minha conta']] : [])]
+          ? [['banco', 'Banco de Dados'], ['buscador', 'Explorar Editais'], ['tap', 'Match a TAP'], ['portfolio', `Curadoria (${pendingCuration.length})`], ['textos', 'Textos do Site']]
+          : [['inicio', 'Início'], ['buscador', 'Explorar Editais'], ['tap', 'Match a TAP'], ...(meusDados ? [['conta', novidades ? `Minha conta (${novidades} nova${novidades > 1 ? 's' : ''})` : 'Minha conta']] : [])]
         : role === 'admin'
-        ? [['inicio', 'Início'], ['buscador', 'Explorar Editais'], ['tap', 'Mach a TAP'], ['portfolio', `Curadoria (${pendingCuration.length})`], ['textos', 'Textos do Site'], ['assinantes', `Assinantes (${subscribers.length})`]]
-        : [['inicio', 'Início'], ['buscador', 'Explorar Editais'], ['tap', 'Mach a TAP'], ['alertas', unreadCount ? `Meus Alertas (${unreadCount})` : 'Meus Alertas']];
+        ? [['inicio', 'Início'], ['buscador', 'Explorar Editais'], ['tap', 'Match a TAP'], ['portfolio', `Curadoria (${pendingCuration.length})`], ['textos', 'Textos do Site'], ['assinantes', `Assinantes (${subscribers.length})`]]
+        : [['inicio', 'Início'], ['buscador', 'Explorar Editais'], ['tap', 'Match a TAP'], ['alertas', unreadCount ? `Meus Alertas (${unreadCount})` : 'Meus Alertas']];
 
       const renderFilterSidebar = () => (
         <div className="space-y-5 text-sm">
@@ -5768,7 +5770,7 @@
                 {!mySub ? (
                   <div className="bg-white rounded-2xl border border-slate-200/90 p-6 shadow-xs text-center space-y-3">
                     <p className="text-sm text-slate-700">Você ainda não tem um radar ativo.</p>
-                    <p className="text-xs text-slate-500">Preencha o TAP na aba “Mach a TAP” e ative o alerta, ou cadastre agora com o projeto atual.</p>
+                    <p className="text-xs text-slate-500">Preencha o TAP na aba “Match a TAP” e ative o alerta, ou cadastre agora com o projeto atual.</p>
                     <div className="flex justify-center gap-2">
                       <button onClick={() => setActiveMainTab('tap')} className="px-4 py-2 rounded-xl bg-slate-100 text-slate-800 text-xs font-bold cursor-pointer">Preencher TAP</button>
                       <button onClick={openRadar} className="px-4 py-2 rounded-xl bg-cyan-700 text-white text-xs font-bold cursor-pointer">Cadastrar radar</button>
@@ -5836,7 +5838,7 @@
                       <button onClick={() => { setSiteTexts(DEFAULT_TEXTS); showToast('Textos restaurados.'); }} className="px-3 py-2 rounded-xl bg-slate-100 text-slate-700 text-xs font-bold cursor-pointer">Restaurar padrão</button>
                     </div>
                   </div>
-                  {[['subMarca', 'Subtítulo da marca (cabeçalho)'], ['tapBadge', 'Selo da aba Mach a TAP'], ['tapTitulo', 'Título da aba Mach a TAP'], ['tapDescricao', 'Descrição da aba Mach a TAP', true], ['alertaBotao', 'Texto do botão de alerta']].map(([k, label, multi]) => (
+                  {[['subMarca', 'Subtítulo da marca (cabeçalho)'], ['tapBadge', 'Selo da aba Match a TAP'], ['tapTitulo', 'Título da aba Match a TAP'], ['tapDescricao', 'Descrição da aba Match a TAP', true], ['alertaBotao', 'Texto do botão de alerta']].map(([k, label, multi]) => (
                     <div key={k}>
                       <label className="text-xs font-bold text-slate-700 block mb-1">{label}</label>
                       {multi

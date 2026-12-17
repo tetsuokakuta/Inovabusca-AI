@@ -30,7 +30,7 @@ create table if not exists public.projetos (
 );
 create index if not exists projetos_user on public.projetos(user_id);
 
--- Pesquisas do Mach a TAP: retrato do projeto e do ranking no dia da pesquisa
+-- Pesquisas do Match a TAP: retrato do projeto e do ranking no dia da pesquisa
 create table if not exists public.pesquisas (
   id uuid primary key default gen_random_uuid(),
   user_id uuid not null default auth.uid() references auth.users(id) on delete cascade,
