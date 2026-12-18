@@ -177,3 +177,22 @@ create policy "admin apaga decisao" on public.curadoria_editais
   for delete to authenticated using (public.eh_admin());
 grant select on public.curadoria_editais to anon, authenticated;
 grant insert, update, delete on public.curadoria_editais to authenticated;
+
+-- Alertas de match por e-mail (função alertas-match + Resend), aplicado na migração "alertas_por_email"
+create extension if not exists pg_net;
+create extension if not exists pg_cron;
+alter table public.projetos add column if not exists editais_avisados text[] not null default '{}'::text[]
+  check (pg_column_size(editais_avisados) < 60000);
+-- senha interna (no Vault) que só o agendador e a função conhecem
+-- select vault.create_secret(encode(extensions.gen_random_bytes(24), 'hex'), 'alertas_token', 'Chamada diária da função alertas-match');
+create or replace function public.alertas_token_ok(t text) returns boolean
+language sql security definer set search_path = '' as $$
+  select exists (select 1 from vault.decrypted_secrets where name = 'alertas_token' and decrypted_secret = t);
+$$;
+revoke all on function public.alertas_token_ok(text) from public, anon, authenticated;
+grant execute on function public.alertas_token_ok(text) to service_role;
+-- todo dia às 07:07 (Brasília):
+-- select cron.schedule('alertas-match-diario', '7 10 * * *', $$ select net.http_post(
+--   url := 'https://zrwufsckryevlmwoblky.supabase.co/functions/v1/alertas-match',
+--   headers := jsonb_build_object('Content-Type','application/json','x-alertas-token',(select decrypted_secret from vault.decrypted_secrets where name='alertas_token')),
+--   body := '{}'::jsonb) $$);
