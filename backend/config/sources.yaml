@@ -13,6 +13,7 @@ sources:
   max_itens: 15
   rede: brasil
   busca: Petrobras Conexões para Inovação edital inscrições abertas
+  exige: petrobras
 - id: vale-itv
   nome: Vale Ventures & ITV
   esfera: Privado - Empresas & Institutos de P&D
@@ -27,6 +28,7 @@ sources:
   max_itens: 15
   modo: busca
   busca: site:vale.com (chamada OR edital OR desafio) inovação aberta
+  exige: \bvale\b
 - id: boticario
   nome: Grupo Boticário / Fundação
   esfera: Privado - Empresas & Institutos de P&D
@@ -41,6 +43,7 @@ sources:
   max_itens: 15
   modo: busca
   busca: site:fundacaogrupoboticario.org.br (edital OR chamada) apoio projetos
+  exige: botic[aá]rio
 - id: natura
   nome: Natura Campus
   esfera: Privado - Empresas & Institutos de P&D
@@ -55,6 +58,7 @@ sources:
   max_itens: 15
   modo: busca
   busca: site:naturacampus.com.br (chamada OR desafio OR edital)
+  exige: natura
 - id: itau
   nome: Itaú Unibanco & Cubo P&D
   esfera: Privado - Empresas & Institutos de P&D
@@ -81,6 +85,7 @@ sources:
   max_itens: 15
   modo: busca
   busca: Neoenergia chamada pública P&D ANEEL inovação
+  exige: neoenergia|elektro|coelba|cosern|celpe|iberdrola
 - id: basf
   nome: BASF AgroStart & P&D
   esfera: Privado - Empresas & Institutos de P&D
@@ -95,6 +100,7 @@ sources:
   max_itens: 15
   modo: busca
   busca: BASF AgroStart inscrições abertas
+  exige: basf|agrostart
 - id: gerdau
   nome: Gerdau Next & Open Innovation
   esfera: Privado - Empresas & Institutos de P&D
@@ -109,6 +115,7 @@ sources:
   max_itens: 15
   modo: busca
   busca: Gerdau Next (desafio OR chamada OR edital) startups inscrições
+  exige: gerdau
 - id: embraer-pd
   nome: Embraer Open Innovation / P&D
   esfera: Privado - Empresas & Institutos de P&D
@@ -123,6 +130,7 @@ sources:
   max_itens: 15
   modo: busca
   busca: Embraer (chamada OR desafio) inovação aberta inscrições
+  exige: embraer
 - id: weg-ventures
   nome: Weg Ventures / P&D Industrial
   esfera: Privado - Empresas & Institutos de P&D
@@ -137,6 +145,7 @@ sources:
   max_itens: 15
   modo: busca
   busca: WEG (chamada OR desafio) startups inovação aberta inscrições
+  exige: \bweg\b
 - id: finep
   nome: FINEP
   esfera: Federal
@@ -163,6 +172,7 @@ sources:
   max_itens: 15
   rede: brasil
   busca: site:gov.br/cnpq chamada pública inscrições abertas
+  exige: cnpq
 - id: capes
   nome: CAPES
   esfera: Federal
@@ -177,6 +187,7 @@ sources:
   max_itens: 15
   rede: brasil
   busca: site:gov.br/capes edital inscrições abertas
+  exige: capes
 - id: embrapii
   nome: Embrapii
   esfera: Federal
@@ -275,6 +286,7 @@ sources:
   max_itens: 15
   rede: brasil
   busca: site:secti.pe.gov.br edital inscrições
+  exige: secti|pernambuco
 - id: sict-pr
   nome: SICT-PR
   esfera: Estadual - Secretarias de Desenvolvimento

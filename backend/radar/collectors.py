@@ -11,6 +11,8 @@ log = logging.getLogger("radar.collect")
 INCLUDE = r"edital|editais|regulamento|chamada|chamamento|sele[cç][aã]o p[uú]blica|desafio|programa|call" \
           r"|(organiza|realiza|promo)[cç][aã]o de (eventos?|reuni)|eventos? (cient|t[eé]cnic|tecnol[oó]g)|proeventos|paep"
 GENERICO = r"^(saiba mais|leia mais|ver (mais|detalhes|edital|chamada)|detalhes|acesse( aqui)?|abrir|chamada|edital)$"
+# o buscador traz muita vaga de emprego e notícia velha: isto nunca é edital de fomento
+EXCLUDE_BUSCA = r"est[aá]gi|trainee|jovem aprendiz|vagas? de emprego|\bvagas\b|concurso p[uú]blico|olimp[ií]ada|resultado|contemplad|anuncia (os )?(vencedor|selecionad)"
 EXCLUDE = r"resultado|homologa|retifica|errata|encerrad|anterior|cookie|login|privacidade|acessibilidade|mapa do site"
 _robots = {}
 
@@ -102,7 +104,12 @@ def buscar(src: dict) -> list[RawItem]:
         url, titulo = res.get("url", ""), BeautifulSoup(res.get("title", ""), "html.parser").get_text(" ", strip=True)
         resumo = " ".join(BeautifulSoup(t, "html.parser").get_text(" ", strip=True)
                           for t in [res.get("description", "")] + (res.get("extra_snippets") or []))
+        tudo = f"{titulo} {resumo} {url}"
         if not url or url in seen or not (inc.search(titulo + " " + resumo) or inc.search(url)) or exc.search(titulo) or exc.search(url):
+            continue
+        if re.search(EXCLUDE_BUSCA, titulo, re.I) or re.search(EXCLUDE_BUSCA, url, re.I):
+            continue
+        if src.get("exige") and not re.search(src["exige"], tudo, re.I):   # tem de falar da própria fonte
             continue
         seen.add(url)
         pdf = url if url.lower().split("?")[0].endswith(".pdf") else None

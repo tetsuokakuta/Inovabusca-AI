@@ -153,3 +153,16 @@ def test_busca_sem_chave_registra_erro(tmp_path, monkeypatch):
     r = estado.rodar(caminho, ["natura"])
     assert r["fontes"]["natura"]["erros"] == 1
     assert "BRAVE_API_KEY" in [f for f in json.load(open(caminho))["fontes"] if f["id"] == "natura"][0]["ultimo_erro"]
+
+def test_busca_filtra_ruido(monkeypatch):
+    from radar import collectors as col
+    monkeypatch.setenv("BRAVE_API_KEY", "x"); monkeypatch.setattr(col.time, "sleep", lambda s: None)
+    class R:
+        status_code, text = 200, ""
+        def json(s): return {"web": {"results": [
+            {"url": "https://x.com/a", "title": "Gerdau abre inscrições para programa de estágio", "description": "chamada"},
+            {"url": "https://x.com/b", "title": "Desafio de inovação aberta da ABDI", "description": "chamada aberta"},
+            {"url": "https://x.com/c", "title": "Gerdau Next lança chamada para startups", "description": "inscrições até 10/03/2027"}]}}
+    monkeypatch.setattr(col.requests, "get", lambda *a, **k: R())
+    itens = col.buscar({"id": "gerdau", "busca": "q", "exige": "gerdau"})
+    assert [i.url_pagina for i in itens] == ["https://x.com/c"]
