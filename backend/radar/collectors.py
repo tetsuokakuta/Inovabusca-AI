@@ -12,7 +12,7 @@ INCLUDE = r"edital|editais|regulamento|chamada|chamamento|sele[cç][aã]o p[uú]
           r"|(organiza|realiza|promo)[cç][aã]o de (eventos?|reuni)|eventos? (cient|t[eé]cnic|tecnol[oó]g)|proeventos|paep"
 GENERICO = r"^(saiba mais|leia mais|ver (mais|detalhes|edital|chamada)|detalhes|acesse( aqui)?|abrir|chamada|edital)$"
 # o buscador traz muita vaga de emprego e notícia velha: isto nunca é edital de fomento
-EXCLUDE_BUSCA = r"est[aá]gi|trainee|jovem aprendiz|vagas? de emprego|\bvagas\b|concurso p[uú]blico|olimp[ií]ada|resultado|contemplad|anuncia (os )?(vencedor|selecionad)"
+EXCLUDE_BUSCA = r"est[aá]gi|trainee|jovem aprendiz|vagas? de emprego|\bvagas\b|\bconcursos?\b|olimp[ií]ada|resultado|contemplad|anuncia (os )?(vencedor|selecionad)"
 EXCLUDE = r"resultado|homologa|retifica|errata|encerrad|anterior|cookie|login|privacidade|acessibilidade|mapa do site"
 _robots = {}
 
