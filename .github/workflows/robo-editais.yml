@@ -46,9 +46,9 @@ jobs:
           FONTES: ${{ github.event.inputs.fontes }}
         run: |
           if [ -n "$FONTES" ]; then
-            python -m radar robo --estado ../dados/editais-robo.json --only $FONTES
+            timeout -s INT 45m python -m radar robo --estado ../dados/editais-robo.json --only $FONTES
           else
-            python -m radar robo --estado ../dados/editais-robo.json
+            timeout -s INT 45m python -m radar robo --estado ../dados/editais-robo.json
           fi
 
       - name: Salvar resultado

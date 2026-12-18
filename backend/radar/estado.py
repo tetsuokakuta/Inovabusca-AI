@@ -4,7 +4,7 @@ Cada execução (GitHub Actions, todo dia) carrega o JSON num SQLite temporário
 roda o pipeline normal e grava o JSON de volta. A publicação no site é decidida
 pela curadoria (tabela curadoria_editais no Supabase), não aqui.
 """
-import datetime as dt, json, os
+import datetime as dt, json, logging, os, socket
 from . import db, pipeline
 
 GUARDA_EXPIRADOS_DIAS = 60
@@ -57,9 +57,14 @@ def exportar(c, caminho: str) -> dict:
 
 
 def rodar(caminho: str, only: list[str] | None = None) -> dict:
+    socket.setdefaulttimeout(40)        # nenhum site lento trava o robô (inclui robots.txt)
     db.init()
     c = db.conn(); carregar(c, caminho); c.close()
-    resumo = pipeline.run_all(only)
+    try:
+        resumo = pipeline.run_all(only)
+    except KeyboardInterrupt:           # tempo esgotado (timeout -s INT): salva o que já coletou
+        logging.getLogger("radar").warning("tempo esgotado: salvando as fontes já visitadas")
+        resumo = {"interrompido": True}
     c = db.conn(); saida = exportar(c, caminho); c.close()
     st = {}
     for e in saida["editais"]:
