@@ -199,3 +199,10 @@ grant execute on function public.alertas_token_ok(text) to service_role;
 --   url := 'https://zrwufsckryevlmwoblky.supabase.co/functions/v1/alertas-match',
 --   headers := jsonb_build_object('Content-Type','application/json','x-alertas-token',(select decrypted_secret from vault.decrypted_secrets where name='alertas_token')),
 --   body := '{}'::jsonb) $$);
+
+-- Propostas no formato do template e robô de pré-análise (funcionalidade paga; ainda fora do site)
+-- Migrações aplicadas: "propostas_e_pre_analises" e "creditos_pre_analise".
+-- Tabelas: propostas (dono lê/edita; admin lê), pre_analises (só a função grava),
+-- creditos e creditos_movimentos (dono vê; só admin ou o futuro webhook de pagamento adiciona).
+-- Funções: gastar_credito(uuid,text) e devolver_credito(uuid,text), executáveis só pelo service_role.
+-- Ver supabase/functions/pre-analise/index.ts.
