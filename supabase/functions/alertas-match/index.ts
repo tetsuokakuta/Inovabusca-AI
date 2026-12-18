@@ -14,6 +14,8 @@ const prazoBr = (d?: string) => (/^\d{4}-\d{2}-\d{2}$/.test(d || "") ? d!.split(
 const vigente = (e: any) => e.fluxoContinuo || !e.dataLimite || new Date(`${e.dataLimite}T23:59:59-03:00`) >= new Date();
 const json = (b: unknown, status = 200) => new Response(JSON.stringify(b), { status, headers: { "Content-Type": "application/json" } });
 
+const TEMAS_ABERTOS = ["todas as áreas", "inovação empresarial", "inovação industrial", "p&d empresarial", "tecnologia e inovação", "pesquisa científica", "startups", "pequenas empresas", "empreendedorismo inovador", "crédito"];
+
 // Mesma conta do "Match a TAP" do site (index.html, computeTapMatches)
 function pontuar(edital: any, tap: any) {
   const kw = String(tap.palavrasChave || "").split(",").map((k: string) => k.trim().toLowerCase()).filter(Boolean);
@@ -23,13 +25,15 @@ function pontuar(edital: any, tap: any) {
   s += edital.uf === "Nacional" || edital.uf === tap.uf ? 22 : -35;
   s += portes.includes(tap.porte) ? 20 : -20;
   const orc = Number(tap.orcamentoDesejado) || 0;
-  if (edital.tetoProjeto && orc >= (edital.minimoProjeto || 0) * 0.8 && orc <= edital.tetoProjeto * 1.15) s += 18;
+  if (edital.tetoProjeto && orc >= (edital.minimoProjeto || 0) * 0.8 && orc <= edital.tetoProjeto) s += 18;
+  else if (edital.tetoProjeto && orc > edital.tetoProjeto && orc <= edital.tetoProjeto * 1.15) s += 10;
   else if (edital.tetoProjeto && orc > edital.tetoProjeto) s += 4;
   if (!edital.exigeContrapartidaFinanceira) s += 10; else s += tap.aceitaContrapartida ? 8 : -12;
   if (String(edital.parceriaIct || "").toLowerCase().includes("obrigatória")) s += tap.possuiParceriaIct ? 10 : -15;
   else if (tap.possuiParceriaIct) s += 5;
   const temasOk = temas.filter((t) => texto.includes(t.toLowerCase()) || kw.some((k) => t.toLowerCase().includes(k) || k.includes(t.toLowerCase())));
   if (temasOk.length) s += Math.min(20, temasOk.length * 8);
+  else if (temas.length && !temas.some((t) => TEMAS_ABERTOS.includes(t.toLowerCase()))) s -= 15;
   return { score: Math.max(12, Math.min(99, s)), temas: temasOk };
 }
 

@@ -3136,6 +3136,9 @@
         return fallback;
       }
     }
+    // Temas que indicam edital aberto a qualquer área: não perdem pontos por tema
+    const TEMAS_ABERTOS = ['todas as áreas', 'inovação empresarial', 'inovação industrial', 'p&d empresarial', 'tecnologia e inovação', 'pesquisa científica', 'startups', 'pequenas empresas', 'empreendedorismo inovador', 'crédito'];
+
     function computeTapMatches(editais, tapData) {
         const keywords = tapData.palavrasChave
           .split(',')
@@ -3171,16 +3174,18 @@
               lacunas.push(`Focado em: ${edital.portes.join(', ')}`);
             }
 
-            if (
-              edital.tetoProjeto &&
-              tapData.orcamentoDesejado >= edital.minimoProjeto * 0.8 &&
-              tapData.orcamentoDesejado <= edital.tetoProjeto * 1.15
-            ) {
+            const orc = tapData.orcamentoDesejado;
+            if (edital.tetoProjeto && orc >= (edital.minimoProjeto || 0) * 0.8 && orc <= edital.tetoProjeto) {
               score += 18;
               motivos.push(
-                `Orçamento (${formatCompactCurrency(tapData.orcamentoDesejado)}) alinhado ao teto (${formatCompactCurrency(edital.tetoProjeto)})`
+                `Orçamento (${formatCompactCurrency(orc)}) dentro do teto (${formatCompactCurrency(edital.tetoProjeto)})`
               );
-            } else if (edital.tetoProjeto && tapData.orcamentoDesejado > edital.tetoProjeto) {
+            } else if (edital.tetoProjeto && orc > edital.tetoProjeto && orc <= edital.tetoProjeto * 1.15) {
+              score += 10;
+              lacunas.push(
+                `Orçamento ${Math.round((orc / edital.tetoProjeto - 1) * 100)}% acima do teto de ${formatCompactCurrency(edital.tetoProjeto)}: ajuste para enviar`
+              );
+            } else if (edital.tetoProjeto && orc > edital.tetoProjeto) {
               score += 4;
               lacunas.push(
                 `Orçamento desejado supera o teto de ${formatCompactCurrency(edital.tetoProjeto)}`
@@ -3216,9 +3221,13 @@
                 fullText.includes(t.toLowerCase()) ||
                 keywords.some((k) => t.toLowerCase().includes(k) || k.includes(t.toLowerCase()))
             );
+            const temaAberto = edital.temas.some((t) => TEMAS_ABERTOS.includes(t.toLowerCase()));
             if (matchedThemes.length > 0) {
               score += Math.min(20, matchedThemes.length * 8);
               motivos.push(`Aderência temática: ${matchedThemes.join(', ')}`);
+            } else if (edital.temas.length && !temaAberto) {
+              score -= 15;
+              lacunas.push(`Tema do edital diferente do projeto: ${edital.temas.join(', ')}`);
             }
 
             const finalScore = Math.max(12, Math.min(99, score));
