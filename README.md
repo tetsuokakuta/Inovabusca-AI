@@ -14,7 +14,7 @@ com dois perfis: **usuário** (consulta pelo projeto/TAP e recebe alertas) e **a
 
 ## Ver o site
 
-Com o GitHub Pages ativo: `https://tetsuokakuta.github.io/Inovabusca-AI/`
+Endereço do site: `https://inovabusca.com.br` (domínio próprio no GitHub Pages; o endereço antigo `https://tetsuokakuta.github.io/Inovabusca-AI/` redireciona para ele)
 
 Em modo demonstração (`API_BASE` vazio no `index.html`) os editais são reais, conferidos em 15/12/2026, e não se atualizam sozinhos: sem o robô, é preciso editar o `index.html`. As alterações ficam só no navegador.
 Acesso de administrador na demonstração: senha `kakuta2026` (apenas demonstrativa: não protege nada e deixa de valer quando o banco de dados é ligado).

@@ -13,7 +13,7 @@ As senhas ficam criptografadas no Supabase Auth, nunca nas tabelas nem no site.
 2. **SQL Editor**: cole todo o `schema.sql` e clique em **Run**.
 3. **Authentication > Users > Add user**: crie o administrador com e-mail e uma senha forte, marcando a confirmação automática do e-mail.
 4. **SQL Editor**: rode `select tornar_admin('email-do-administrador');`
-5. **Authentication > URL Configuration**: em *Site URL* e *Redirect URLs*, coloque `https://tetsuokakuta.github.io/Inovabusca-AI/`.
+5. **Authentication > URL Configuration**: em *Site URL* e *Redirect URLs*, coloque `https://inovabusca.com.br` em *Site URL* e acrescente `https://inovabusca.com.br/**` em *Redirect URLs*.
 6. **Authentication**: tamanho mínimo de senha = 8.
 7. **SMTP próprio** (Resend, Brevo etc.): sem ele o Supabase só envia e-mails de confirmação e de nova senha para a equipe do projeto, e usuários externos não conseguem concluir o cadastro.
 8. No `index.html`, preencha `SUPABASE_URL` e `SUPABASE_KEY` (chave **publishable/anon**). Nunca use a chave `secret`/`service_role` no site.
