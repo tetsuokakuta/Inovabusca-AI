@@ -1,0 +1,6 @@
+# Só o necessário para o robô diário (GitHub Actions), sem a API
+requests>=2.31
+beautifulsoup4>=4.12
+pypdf>=4.0
+pyyaml>=6.0
+playwright>=1.44

@@ -1,0 +1,62 @@
+# Robô de editais: roda todo dia às 05:30 (Brasília) e também pelo botão "Run workflow".
+# Visita as fontes de backend/config/sources.yaml, faz o duplo check e grava o resultado
+# em dados/editais-robo.json. O site lê esse arquivo; só vai ao público o que a curadoria aprovar.
+name: Robô de editais
+
+on:
+  schedule:
+    - cron: "30 8 * * *"
+  workflow_dispatch:
+    inputs:
+      fontes:
+        description: "Só estas fontes (ids separados por espaço). Vazio = todas."
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: robo-editais
+  cancel-in-progress: false
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: backend/requirements-robo.txt
+
+      - name: Instalar o robô
+        run: |
+          pip install -r backend/requirements-robo.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Buscar editais
+        working-directory: backend
+        env:
+          RADAR_DB: /tmp/radar.db
+          RADAR_USER_AGENT: "InovaBuscaBot/1.0 (+https://inovabusca.com.br)"
+          FONTES: ${{ github.event.inputs.fontes }}
+        run: |
+          if [ -n "$FONTES" ]; then
+            python -m radar robo --estado ../dados/editais-robo.json --only $FONTES
+          else
+            python -m radar robo --estado ../dados/editais-robo.json
+          fi
+
+      - name: Salvar resultado
+        run: |
+          git config user.name "Robô InovaBusca"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dados/editais-robo.json
+          if git diff --cached --quiet; then echo "Nada mudou."; exit 0; fi
+          git commit -m "Robô: editais de $(TZ=America/Sao_Paulo date +%d/%m/%Y)"
+          git pull --rebase origin main
+          git push

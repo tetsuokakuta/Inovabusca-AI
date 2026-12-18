@@ -91,3 +91,23 @@ def test_fluxo_completo(tmp_path, monkeypatch):
         assert len(al) == 1 and al[0]["score"] >= 70
         assert cl.get("/api/alerts", params={"email": "ana@x.com", "token": "errado"}).status_code == 401
         pipeline.run_all(["finep"]); assert len(cl.get("/api/alerts", params={"email": "ana@x.com", "token": tk}).json()) == 1  # sem duplicar
+
+def test_robo_estado_json(tmp_path, monkeypatch):
+    """O robô diário guarda o estado no JSON e não duplica editais entre execuções."""
+    from radar import config, estado, collectors as col
+    monkeypatch.setattr(config, "DB_PATH", str(tmp_path / "r.db"))
+    caminho = str(tmp_path / "dados" / "editais-robo.json")
+    def falso(src):
+        if src["id"] != "finep": raise RuntimeError("fonte fora do ar")
+        return [col.RawItem("finep", "Chamada Bioeconomia", "http://x/p1", None, "aberta", TEXTO)]
+    monkeypatch.setattr(col, "collect", falso)
+    r1 = estado.rodar(caminho, ["finep", "cnpq"])
+    import json
+    d = json.load(open(caminho, encoding="utf-8"))
+    assert len(d["editais"]) == 1 and d["editais"][0]["payload"]["orgao"]
+    assert r1["fontes"]["finep"]["novos"] == 1 and r1["fontes"]["cnpq"]["erros"] == 1
+    assert [f for f in d["fontes"] if f["id"] == "cnpq"][0]["ultimo_erro"]
+    os.remove(config.DB_PATH)                       # nova máquina do GitHub: só o JSON sobrevive
+    r2 = estado.rodar(caminho, ["finep"])
+    d2 = json.load(open(caminho, encoding="utf-8"))
+    assert r2["fontes"]["finep"]["novos"] == 0 and len(d2["editais"]) == 1 and len(d2["execucoes"]) == 2

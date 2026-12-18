@@ -3102,6 +3102,12 @@
     const API_BASE = '';
     // Sem servidor, só é real o que foi conferido na fonte; o restante é exemplo ilustrativo.
     const ehExemplo = (e) => !API_BASE && !e.conferidoEm;
+    // Robô diário (GitHub Actions): grava o que encontrou neste arquivo do próprio site.
+    // Vai ao público só o que a curadoria aprovar (tabela curadoria_editais no banco).
+    const ROBO_URL = 'dados/editais-robo.json';
+    const ROBO_GITHUB = 'https://github.com/tetsuokakuta/Inovabusca-AI/actions/workflows/robo-editais.yml';
+    const vigente = (e) => !!e && (e.fluxoContinuo || !e.dataLimite || new Date(`${e.dataLimite}T23:59:59`) >= new Date());
+    const comPrazoAtual = (e) => ({ ...e, diasRestantes: e.fluxoContinuo ? 9999 : e.dataLimite ? diasAte(e.dataLimite) : 0 });
     async function apiCall(method, path, body, token) {
       const r = await fetch(API_BASE + path, {
         method,
@@ -4051,13 +4057,15 @@
 
         const publishedEdital = {
           ...item,
+          ...(item.doRobo ? { conferidoEm: new Date().toLocaleDateString('pt-BR') } : {}),
           curadoria: {
             aprovado: true,
             parecerTecnico: parecer,
-            revisadoEm: 'Agora mesmo',
+            revisadoEm: item.doRobo ? new Date().toLocaleDateString('pt-BR') : 'Agora mesmo',
             curadorNome: portfolioConfig.nomeCurador
           }
         };
+        if (item.doRobo && DB_ON) decidirRobo(item, 'publicado', parecer, publishedEdital);
 
         setEditais((prev) => [publishedEdital, ...prev]);
         setPendingCuration((prev) => prev.filter((p) => p.id !== item.id));
@@ -4088,6 +4096,7 @@
           acaoTomada: 'Bloqueado na Curadoria'
         };
 
+        if (item.doRobo && DB_ON) decidirRobo(item, 'retido', motivo, item);
         setQuarantineItems((prev) => [blockedItem, ...prev]);
         setPendingCuration((prev) => prev.filter((p) => p.id !== item.id));
         showToast(`Item retido pela curadoria e movido para o Log de Bloqueados.`);
@@ -4523,6 +4532,39 @@
           if (d.texts) setSiteTexts((prev) => ({ ...prev, ...corrigirTextos(d.texts) }));
         }).catch(() => showToast('Servidor do radar indisponível: exibindo dados locais.'));
       }, []);
+      // robô diário: editais aprovados pela curadoria (para todos) e fila do robô (para o administrador)
+      const [robo, setRobo] = useState(null);
+      const carregarRobo = async () => {
+        if (API_BASE) return;
+        let dados = null, decisoes = [];
+        try { const r = await fetch(ROBO_URL, { cache: 'no-cache' }); if (r.ok) dados = await r.json(); } catch (e) {}
+        if (DB_ON) { try { decisoes = await sbRun((sb) => sb.from('curadoria_editais').select('*')); } catch (e) {} }
+        const decididos = new Set(decisoes.map((d) => d.edital_id));
+        const publicados = decisoes.filter((d) => d.decisao === 'publicado' && vigente(d.payload)).map((d) => comPrazoAtual(d.payload));
+        if (publicados.length) setEditais((prev) => { const ids = new Set(publicados.map((e) => e.id)); return [...publicados, ...prev.filter((e) => !ids.has(e.id))]; });
+        const retidos = decisoes.filter((d) => d.decisao === 'retido').map((d) => ({
+          id: `q-${d.edital_id}`, orgao: d.payload.orgao, uf: d.payload.uf, titulo: d.payload.titulo,
+          abaVerificada: d.payload.duploCheck?.abaOficialUrl || 'Curadoria', check1Status: 'PASSOU', check2Status: 'PASSOU',
+          motivoBloqueio: `[Retido por ${d.curador || 'curadoria'}]: ${d.parecer || 'sem motivo informado'}`,
+          timestamp: dataBr(d.decidido_em), acaoTomada: 'Retido na Curadoria'
+        }));
+        const lista = dados?.editais || [];
+        const bloqueados = lista.filter((e) => e.status === 'quarantined' && e.quarentena).slice(0, 60).map((e) => e.quarentena);
+        if (retidos.length || bloqueados.length)
+          setQuarantineItems((prev) => { const ids = new Set([...retidos, ...bloqueados].map((q) => q.id)); return [...retidos, ...bloqueados, ...prev.filter((q) => !ids.has(q.id))]; });
+        if (!dados) return;
+        setRobo({ atualizadoEm: dados.atualizadoEm, fontes: dados.fontes || [], ultima: (dados.execucoes || [])[0] || null });
+        const fila = lista.filter((e) => e.status === 'pending' && !decididos.has(e.id) && vigente(e.payload)).map((e) => ({ ...comPrazoAtual(e.payload), doRobo: true }));
+        setPendingCuration(fila);
+        setCuratorNotesDraft((prev) => { const m = { ...prev }; fila.forEach((e) => { if (m[e.id] === undefined) m[e.id] = e.parecerCuradorSugerido || ''; }); return m; });
+      };
+      useEffect(() => { carregarRobo(); }, [role]);
+      // grava a decisão da curadoria sobre um edital do robô
+      const decidirRobo = (item, decisao, parecer, payload) => {
+        const { doRobo, ...limpo } = payload;
+        return sbRun((sb) => sb.from('curadoria_editais').upsert({ edital_id: item.id, decisao, parecer, curador: portfolioConfig.nomeCurador, payload: limpo }))
+          .catch((e) => { showToast(`Não foi possível gravar a decisão: ${msgErro(e)}`); carregarRobo(); });
+      };
       // alertas do usuário (atualiza ao abrir a aba e a cada 2 min)
       useEffect(() => {
         if (!API_BASE || !myEmail || role === 'admin') return;
@@ -4951,6 +4993,13 @@
                       onClick={() => apiCall('POST', '/api/admin/run', null, adminToken).then(() => showToast('Robô iniciado: novos editais chegarão à fila de curadoria.')).catch(() => showToast('Falha ao iniciar o robô.'))}
                       className="px-3 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-semibold text-xs cursor-pointer"
                     >Rodar robô</button>
+                  )}
+                  {!API_BASE && (
+                    <a
+                      href={ROBO_GITHUB} target="_blank" rel="noopener"
+                      title="O robô roda sozinho todo dia às 5h30. Para rodar agora: Run workflow no GitHub."
+                      className="px-3 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-semibold text-xs cursor-pointer"
+                    >Rodar robô</a>
                   )}
                   </>)}
                   <button
@@ -6078,6 +6127,17 @@
                         o parecer estratégico da <strong>{portfolioConfig.empresa}</strong> antes de
                         entrarem na vitrine principal.
                       </p>
+                      {robo && (() => {
+                        const comErro = robo.fontes.filter((f) => f.ativo !== false && f.ultimo_erro);
+                        const novos = robo.ultima ? Object.values(robo.ultima.resumo || {}).reduce((t, x) => t + (x.novos || 0), 0) : 0;
+                        return (
+                          <p className="text-xs text-slate-600 mt-2">
+                            <b>Robô diário:</b> última busca em {dataBr(robo.atualizadoEm)}, {novos} {novos === 1 ? 'edital novo' : 'editais novos'}.
+                            {comErro.length > 0 && <> {comErro.length} {comErro.length === 1 ? 'fonte não respondeu' : 'fontes não responderam'}: {comErro.map((f) => f.nome).join(', ')}.</>}
+                            {' '}<a href={ROBO_GITHUB} target="_blank" rel="noopener" className="font-semibold text-cyan-800 underline">Ver no GitHub</a>
+                          </p>
+                        );
+                      })()}
                     </div>
                   </div>
 

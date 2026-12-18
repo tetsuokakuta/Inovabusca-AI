@@ -152,3 +152,28 @@ create policy apagar on public.pesquisas for delete to authenticated using (user
 
 drop policy if exists ver on public.administradores;
 create policy ver on public.administradores for select to authenticated using (id = (select auth.uid()) or (select public.eh_admin()));
+
+-- =========================================================================
+-- Curadoria dos editais do robô diário (dados/editais-robo.json)
+-- 'publicado' aparece para todos no site; 'retido' só o administrador vê.
+-- =========================================================================
+create table if not exists public.curadoria_editais (
+  edital_id   text primary key,
+  decisao     text not null check (decisao in ('publicado', 'retido')),
+  parecer     text,
+  curador     text,
+  payload     jsonb not null,
+  decidido_em timestamptz not null default now(),
+  decidido_por uuid default auth.uid()
+);
+alter table public.curadoria_editais enable row level security;
+create policy "publicados para todos, retidos para admin" on public.curadoria_editais
+  for select using (decisao = 'publicado' or public.eh_admin());
+create policy "admin registra decisao" on public.curadoria_editais
+  for insert to authenticated with check (public.eh_admin());
+create policy "admin altera decisao" on public.curadoria_editais
+  for update to authenticated using (public.eh_admin()) with check (public.eh_admin());
+create policy "admin apaga decisao" on public.curadoria_editais
+  for delete to authenticated using (public.eh_admin());
+grant select on public.curadoria_editais to anon, authenticated;
+grant insert, update, delete on public.curadoria_editais to authenticated;
