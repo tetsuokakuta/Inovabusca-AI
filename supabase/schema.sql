@@ -206,3 +206,7 @@ grant execute on function public.alertas_token_ok(text) to service_role;
 -- creditos e creditos_movimentos (dono vê; só admin ou o futuro webhook de pagamento adiciona).
 -- Funções: gastar_credito(uuid,text) e devolver_credito(uuid,text), executáveis só pelo service_role.
 -- Ver supabase/functions/pre-analise/index.ts.
+-- Régua de avaliação por edital (migração "regua_de_avaliacao_dos_editais"): tabela editais_regua
+-- (status rascunho | aprovada | sem_criterios). Funções: regua-edital (lê o PDF e extrai a régua; só admin)
+-- e pre-analise (habilitação formal + nota de mérito pela régua aprovada; gasta 1 crédito).
+-- Ambas precisam do segredo ANTHROPIC_API_KEY nas Edge Functions.
