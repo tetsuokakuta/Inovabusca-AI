@@ -1,6 +1,75 @@
 {
- "atualizadoEm": "2026-12-18T16:42:23+00:00",
+ "atualizadoEm": "2026-12-18T16:45:31+00:00",
  "execucoes": [
+  {
+   "inicio": "2026-12-18T16:45:05",
+   "fim": "2026-12-18T16:45:31",
+   "resumo": {
+    "petrobras": {
+     "achados": 0,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 1
+    },
+    "vale-itv": {
+     "achados": 0,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 1
+    },
+    "boticario": {
+     "achados": 0,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 1
+    },
+    "natura": {
+     "achados": 0,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 1
+    },
+    "neoenergia": {
+     "achados": 0,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 1
+    },
+    "basf": {
+     "achados": 0,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 1
+    },
+    "gerdau": {
+     "achados": 0,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 1
+    },
+    "embraer-pd": {
+     "achados": 0,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 1
+    },
+    "weg-ventures": {
+     "achados": 0,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 1
+    }
+   }
+  },
   {
    "inicio": "2026-12-18T16:40:22",
    "fim": "2026-12-18T16:42:23",
@@ -313,8 +382,8 @@
    "id": "basf",
    "nome": "BASF AgroStart & P&D",
    "ativo": true,
-   "ultima_sync": "2026-12-18T16:40:35",
-   "ultimo_erro": "422 Client Error:  for url: https://api.search.brave.com/res/v1/web/search?q=BASF+AgroStart+inscri%C3%A7%C3%B5es+abertas&country=BR&search_lang=pt-br&count=20&freshness=py&extra_snippets=true"
+   "ultima_sync": "2026-12-18T16:45:26",
+   "ultimo_erro": "buscador respondeu 422: {\"error\":{\"code\":\"SUBSCRIPTION_TOKEN_INVALID\",\"detail\":\"The provided subscription token is invalid.\",\"meta\":{\"component\":\"authentication\"},\"status\":422},\"type\":\"ErrorResponse\"}"
   },
   {
    "id": "bndes",
@@ -327,8 +396,8 @@
    "id": "boticario",
    "nome": "Grupo Boticário / Fundação",
    "ativo": true,
-   "ultima_sync": "2026-12-18T16:40:35",
-   "ultimo_erro": "422 Client Error:  for url: https://api.search.brave.com/res/v1/web/search?q=site%3Afundacaogrupoboticario.org.br+%28edital+OR+chamada%29+apoio+projetos&country=BR&search_lang=pt-br&count=20&freshness=py&extra_snippets=true"
+   "ultima_sync": "2026-12-18T16:45:22",
+   "ultimo_erro": "buscador respondeu 422: {\"error\":{\"code\":\"SUBSCRIPTION_TOKEN_INVALID\",\"detail\":\"The provided subscription token is invalid.\",\"meta\":{\"component\":\"authentication\"},\"status\":422},\"type\":\"ErrorResponse\"}"
   },
   {
    "id": "capes",
@@ -355,8 +424,8 @@
    "id": "embraer-pd",
    "nome": "Embraer Open Innovation / P&D",
    "ativo": true,
-   "ultima_sync": "2026-12-18T16:40:36",
-   "ultimo_erro": "422 Client Error:  for url: https://api.search.brave.com/res/v1/web/search?q=Embraer+%28chamada+OR+desafio%29+inova%C3%A7%C3%A3o+aberta+inscri%C3%A7%C3%B5es&country=BR&search_lang=pt-br&count=20&freshness=py&extra_snippets=true"
+   "ultima_sync": "2026-12-18T16:45:29",
+   "ultimo_erro": "buscador respondeu 422: {\"error\":{\"code\":\"SUBSCRIPTION_TOKEN_INVALID\",\"detail\":\"The provided subscription token is invalid.\",\"meta\":{\"component\":\"authentication\"},\"status\":422},\"type\":\"ErrorResponse\"}"
   },
   {
    "id": "embrapii",
@@ -418,8 +487,8 @@
    "id": "gerdau",
    "nome": "Gerdau Next & Open Innovation",
    "ativo": true,
-   "ultima_sync": "2026-12-18T16:40:36",
-   "ultimo_erro": "422 Client Error:  for url: https://api.search.brave.com/res/v1/web/search?q=Gerdau+Next+%28desafio+OR+chamada+OR+edital%29+startups+inscri%C3%A7%C3%B5es&country=BR&search_lang=pt-br&count=20&freshness=py&extra_snippets=true"
+   "ultima_sync": "2026-12-18T16:45:28",
+   "ultimo_erro": "buscador respondeu 422: {\"error\":{\"code\":\"SUBSCRIPTION_TOKEN_INVALID\",\"detail\":\"The provided subscription token is invalid.\",\"meta\":{\"component\":\"authentication\"},\"status\":422},\"type\":\"ErrorResponse\"}"
   },
   {
    "id": "itau",
@@ -432,22 +501,22 @@
    "id": "natura",
    "nome": "Natura Campus",
    "ativo": true,
-   "ultima_sync": "2026-12-18T16:40:35",
-   "ultimo_erro": "422 Client Error:  for url: https://api.search.brave.com/res/v1/web/search?q=site%3Anaturacampus.com.br+%28chamada+OR+desafio+OR+edital%29&country=BR&search_lang=pt-br&count=20&freshness=py&extra_snippets=true"
+   "ultima_sync": "2026-12-18T16:45:24",
+   "ultimo_erro": "buscador respondeu 422: {\"error\":{\"code\":\"SUBSCRIPTION_TOKEN_INVALID\",\"detail\":\"The provided subscription token is invalid.\",\"meta\":{\"component\":\"authentication\"},\"status\":422},\"type\":\"ErrorResponse\"}"
   },
   {
    "id": "neoenergia",
    "nome": "Neoenergia / Iberdrola (P&D ANEEL)",
    "ativo": true,
-   "ultima_sync": "2026-12-18T16:40:35",
-   "ultimo_erro": "422 Client Error:  for url: https://api.search.brave.com/res/v1/web/search?q=Neoenergia+chamada+p%C3%BAblica+P%26D+ANEEL+inova%C3%A7%C3%A3o&country=BR&search_lang=pt-br&count=20&freshness=py&extra_snippets=true"
+   "ultima_sync": "2026-12-18T16:45:25",
+   "ultimo_erro": "buscador respondeu 422: {\"error\":{\"code\":\"SUBSCRIPTION_TOKEN_INVALID\",\"detail\":\"The provided subscription token is invalid.\",\"meta\":{\"component\":\"authentication\"},\"status\":422},\"type\":\"ErrorResponse\"}"
   },
   {
    "id": "petrobras",
    "nome": "Petrobras Conexões para Inovação",
    "ativo": true,
-   "ultima_sync": "2026-12-18T16:40:34",
-   "ultimo_erro": "422 Client Error:  for url: https://api.search.brave.com/res/v1/web/search?q=Petrobras+Conex%C3%B5es+para+Inova%C3%A7%C3%A3o+edital+inscri%C3%A7%C3%B5es+abertas&country=BR&search_lang=pt-br&count=20&freshness=py&extra_snippets=true"
+   "ultima_sync": "2026-12-18T16:45:19",
+   "ultimo_erro": "buscador respondeu 422: {\"error\":{\"code\":\"SUBSCRIPTION_TOKEN_INVALID\",\"detail\":\"The provided subscription token is invalid.\",\"meta\":{\"component\":\"authentication\"},\"status\":422},\"type\":\"ErrorResponse\"}"
   },
   {
    "id": "sde-ba",
@@ -509,15 +578,15 @@
    "id": "vale-itv",
    "nome": "Vale Ventures & ITV",
    "ativo": true,
-   "ultima_sync": "2026-12-18T16:40:34",
-   "ultimo_erro": "422 Client Error:  for url: https://api.search.brave.com/res/v1/web/search?q=site%3Avale.com+%28chamada+OR+edital+OR+desafio%29+inova%C3%A7%C3%A3o+aberta&country=BR&search_lang=pt-br&count=20&freshness=py&extra_snippets=true"
+   "ultima_sync": "2026-12-18T16:45:21",
+   "ultimo_erro": "buscador respondeu 422: {\"error\":{\"code\":\"SUBSCRIPTION_TOKEN_INVALID\",\"detail\":\"The provided subscription token is invalid.\",\"meta\":{\"component\":\"authentication\"},\"status\":422},\"type\":\"ErrorResponse\"}"
   },
   {
    "id": "weg-ventures",
    "nome": "Weg Ventures / P&D Industrial",
    "ativo": true,
-   "ultima_sync": "2026-12-18T16:40:36",
-   "ultimo_erro": "422 Client Error:  for url: https://api.search.brave.com/res/v1/web/search?q=WEG+%28chamada+OR+desafio%29+startups+inova%C3%A7%C3%A3o+aberta+inscri%C3%A7%C3%B5es&country=BR&search_lang=pt-br&count=20&freshness=py&extra_snippets=true"
+   "ultima_sync": "2026-12-18T16:45:31",
+   "ultimo_erro": "buscador respondeu 422: {\"error\":{\"code\":\"SUBSCRIPTION_TOKEN_INVALID\",\"detail\":\"The provided subscription token is invalid.\",\"meta\":{\"component\":\"authentication\"},\"status\":422},\"type\":\"ErrorResponse\"}"
   }
  ],
  "editais": [
