@@ -84,11 +84,16 @@ def buscar(src: dict) -> list[RawItem]:
     chave = os.getenv("BRAVE_API_KEY", "")
     if not chave:
         raise RuntimeError("busca desligada: falta o segredo BRAVE_API_KEY no GitHub")
-    r = requests.get(BRAVE_URL, timeout=30, params={
-        "q": src["busca"], "country": "BR", "search_lang": "pt-br", "count": 20,
-        "freshness": src.get("frescor", "py"), "extra_snippets": "true"},
-        headers={"Accept": "application/json", "X-Subscription-Token": chave})
-    r.raise_for_status()
+    cab = {"Accept": "application/json", "X-Subscription-Token": chave}
+    params = {"q": src["busca"], "country": "BR", "count": 20,
+              "freshness": src.get("frescor", "py"), "extra_snippets": "true"}
+    r = requests.get(BRAVE_URL, timeout=30, params=params, headers=cab)
+    if r.status_code == 422:                 # parâmetro recusado: tenta só com o essencial
+        log.warning("buscador recusou parâmetros (%s): %s", src["id"], r.text[:300])
+        time.sleep(1.2)
+        r = requests.get(BRAVE_URL, timeout=30, params={"q": src["busca"], "count": 20}, headers=cab)
+    if r.status_code >= 400:
+        raise RuntimeError(f"buscador respondeu {r.status_code}: {r.text[:200]}")
     time.sleep(1.2)                        # limite de requisições por segundo do plano
     inc = re.compile(src.get("include") or INCLUDE, re.I)
     exc = re.compile(src.get("exclude") or EXCLUDE, re.I)

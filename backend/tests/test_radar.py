@@ -119,6 +119,7 @@ def test_busca_pelo_buscador(tmp_path, monkeypatch):
     monkeypatch.setattr(config, "DB_PATH", str(tmp_path / "r.db"))
     monkeypatch.setenv("BRAVE_API_KEY", "teste")
     class R:
+        status_code, text = 200, ""
         def __init__(s, d): s.d = d
         def raise_for_status(s): pass
         def json(s): return s.d
