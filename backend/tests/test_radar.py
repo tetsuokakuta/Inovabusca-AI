@@ -111,3 +111,41 @@ def test_robo_estado_json(tmp_path, monkeypatch):
     r2 = estado.rodar(caminho, ["finep"])
     d2 = json.load(open(caminho, encoding="utf-8"))
     assert r2["fontes"]["finep"]["novos"] == 0 and len(d2["editais"]) == 1 and len(d2["execucoes"]) == 2
+
+def test_busca_pelo_buscador(tmp_path, monkeypatch):
+    """Fontes que proíbem robôs: o item vem do buscador e vai à curadoria marcado; prazo vencido fica de fora."""
+    from radar import config, estado, collectors as col
+    import json
+    monkeypatch.setattr(config, "DB_PATH", str(tmp_path / "r.db"))
+    monkeypatch.setenv("BRAVE_API_KEY", "teste")
+    class R:
+        def __init__(s, d): s.d = d
+        def raise_for_status(s): pass
+        def json(s): return s.d
+    pedidos = []
+    def get(url, **kw):
+        pedidos.append(kw["params"]["q"])
+        return R({"web": {"results": [
+            {"url": "https://vale.com/chamada-x", "title": "Chamada <b>Vale</b> Inovação Aberta 2027",
+             "description": "Inscrições até 20/03/2027 para startups.", "extra_snippets": ["Desafio de mineração"]},
+            {"url": "https://vale.com/chamada-velha", "title": "Chamada Vale 2025", "description": "Inscrições até 10/01/2025."},
+            {"url": "https://vale.com/cookies", "title": "Política de cookies", "description": "cookie"}]}})
+    monkeypatch.setattr(col.requests, "get", get)
+    monkeypatch.setattr(col.time, "sleep", lambda s: None)
+    caminho = str(tmp_path / "e.json")
+    estado.rodar(caminho, ["vale-itv"])
+    d = json.load(open(caminho, encoding="utf-8"))
+    st = {e["payload"]["titulo"]: (e["status"], e["payload"].get("viaBusca")) for e in d["editais"]}
+    assert st["Chamada Vale Inovação Aberta 2027"] == ("pending", True)
+    assert st["Chamada Vale 2025"][0] == "quarantined" and len(st) == 2
+    assert pedidos and "site:vale.com" in pedidos[0]
+
+def test_busca_sem_chave_registra_erro(tmp_path, monkeypatch):
+    from radar import config, estado
+    import json
+    monkeypatch.setattr(config, "DB_PATH", str(tmp_path / "r.db"))
+    monkeypatch.delenv("BRAVE_API_KEY", raising=False)
+    caminho = str(tmp_path / "e.json")
+    r = estado.rodar(caminho, ["natura"])
+    assert r["fontes"]["natura"]["erros"] == 1
+    assert "BRAVE_API_KEY" in [f for f in json.load(open(caminho))["fontes"] if f["id"] == "natura"][0]["ultimo_erro"]

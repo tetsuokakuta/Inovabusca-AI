@@ -62,3 +62,12 @@ Onde existir API ou RSS oficial (FINEP, CNPq, FAPs maiores), prefira-o e escreva
 - Valores e prazos em tabelas complexas podem sair errados ou vazios; o duplo check manda para quarentena se não achar a data.
 - SQLite atende bem a centenas de editais e assinantes; para volume maior, migre para PostgreSQL.
 - Confira os termos de uso de cada portal antes de ligar o agendador.
+
+## Busca ampliada (robô diário no GitHub Actions)
+
+- **Caminho 1, buscador:** fontes com `modo: busca` (sites que proíbem robôs no robots.txt) e fontes com `busca:` que não respondem
+  são consultadas pela Brave Search API, sem visitar o site. Precisa do segredo `BRAVE_API_KEY` no GitHub
+  (Settings > Secrets and variables > Actions). Os achados vão à curadoria marcados como "Achado pelo buscador".
+- **Caminho 2, robô no Brasil:** fontes com `rede: brasil` (CNPq, CAPES, Petrobras, SECTI-PE) recusam servidores fora do país.
+  Cadastre um computador ou servidor no Brasil como runner do repositório com o rótulo `brasil` e crie a variável
+  `RUNNER_BRASIL = sim`. Até lá, essas fontes usam o buscador.

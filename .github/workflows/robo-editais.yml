@@ -44,6 +44,10 @@ jobs:
           RADAR_DB: /tmp/radar.db
           RADAR_USER_AGENT: "InovaBuscaBot/1.0 (+https://inovabusca.com.br)"
           FONTES: ${{ github.event.inputs.fontes }}
+          # Caminho 1: buscador para sites que proíbem robôs (segredo criado em Settings > Secrets)
+          BRAVE_API_KEY: ${{ secrets.BRAVE_API_KEY }}
+          # Caminho 2: com o robô no Brasil ligado, as fontes "rede: brasil" ficam com ele
+          RADAR_PULAR_REDE_BRASIL: ${{ vars.RUNNER_BRASIL == 'sim' && '1' || '0' }}
         run: |
           if [ -n "$FONTES" ]; then
             timeout -s INT 45m python -m radar robo --estado ../dados/editais-robo.json --only $FONTES
@@ -58,5 +62,42 @@ jobs:
           git add dados/editais-robo.json
           if git diff --cached --quiet; then echo "Nada mudou."; exit 0; fi
           git commit -m "Robô: editais de $(TZ=America/Sao_Paulo date +%d/%m/%Y)"
+          git pull --rebase origin main
+          git push
+
+  # Caminho 2: fontes que recusam servidores fora do Brasil (CNPq, CAPES, Petrobras, SECTI-PE).
+  # Roda num computador ou servidor no Brasil cadastrado como "runner" com o rótulo "brasil".
+  # Fica desligado até existir a variável RUNNER_BRASIL = sim (Settings > Secrets and variables > Variables).
+  coletar-brasil:
+    needs: coletar
+    if: ${{ vars.RUNNER_BRASIL == 'sim' }}
+    runs-on: [self-hosted, brasil]
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar o robô
+        run: pip install -r backend/requirements-robo.txt
+
+      - name: Buscar editais das fontes brasileiras
+        working-directory: backend
+        env:
+          RADAR_DB: ${{ runner.temp }}/radar.db
+          RADAR_USER_AGENT: "InovaBuscaBot/1.0 (+https://inovabusca.com.br)"
+        run: python -m radar robo --estado ../dados/editais-robo.json --only cnpq capes petrobras secti-pe
+
+      - name: Salvar resultado
+        run: |
+          git config user.name "Robô InovaBusca (Brasil)"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dados/editais-robo.json
+          if git diff --cached --quiet; then echo "Nada mudou."; exit 0; fi
+          git commit -m "Robô Brasil: editais de $(TZ=America/Sao_Paulo date +%d/%m/%Y)"
           git pull --rebase origin main
           git push

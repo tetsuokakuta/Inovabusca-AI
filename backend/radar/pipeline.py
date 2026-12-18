@@ -1,5 +1,5 @@
 """Orquestra: coletar -> extrair -> duplo check -> fila de curadoria / quarentena -> publicar -> alertar."""
-import datetime as dt, hashlib, json, logging, re
+import datetime as dt, hashlib, json, logging, os, re
 from . import db, collectors, extract, doublecheck, match, notify
 
 log = logging.getLogger("radar.pipeline")
@@ -47,11 +47,20 @@ def run_source(c, src: dict, today: dt.date) -> dict:
         try:
             text = extract.download_pdf_text(it.url_pdf) if it.url_pdf else it.texto
         except Exception as e:
-            log.warning("PDF falhou %s: %s", it.url_pdf, e); text = ""
+            log.warning("PDF falhou %s: %s", it.url_pdf, e); text = it.texto
         f = extract.extract_fields(text, it.titulo)
         dc = doublecheck.run(it, f, src["aba_monitorada"], src["url_aba"], today)
         p = build_payload(src, it, f, dc, today)
-        st, q = ("pending", None) if dc["aprovado"] else ("quarantined", quarantine_row(p, dc))
+        if it.via_busca:
+            # Achado pelo buscador: o robô não leu o regulamento. Só fica de fora se o prazo
+            # lido no resumo já venceu; o resto vai à curadoria marcado para conferência manual.
+            vencido = bool(f["deadline"] and f["deadline"] < today)
+            p["viaBusca"] = True
+            p["pontosAtencao"] = ["Encontrado pelo buscador: o site da fonte não permite robôs ou não respondeu. "
+                                  "Abra o link e confira prazo, valores e regras antes de publicar."]
+            st, q = ("quarantined", quarantine_row(p, dc)) if vencido else ("pending", None)
+        else:
+            st, q = ("pending", None) if dc["aprovado"] else ("quarantined", quarantine_row(p, dc))
         c.execute("INSERT INTO editais VALUES(?,?,?,?,?,?,?,?,?)",
                   (p["id"], src["id"], it.url_pagina, st, db.j(p), db.j(q) if q else None, now(), now(), p["dataLimite"]))
         stats["novos"] += 1; stats["pendentes" if st == "pending" else "bloqueados"] += 1
@@ -67,8 +76,10 @@ def run_all(only: list[str] | None = None) -> dict:
     db.init(); c = db.conn(); today = dt.date.today(); started = now(); resumo = {}
     cfg = db.load_sources_cfg()
     ativos = {r["id"] for r in c.execute("SELECT id FROM sources WHERE ativo=1")}
+    pular_brasil = os.getenv("RADAR_PULAR_REDE_BRASIL") == "1"   # quem cuida delas é o robô no Brasil
     for sid, src in cfg.items():
         if sid not in ativos or (only and sid not in only): continue
+        if pular_brasil and src.get("rede") == "brasil" and not only: continue
         resumo[sid] = run_source(c, src, today); c.commit()
     expire_old(c, today)
     c.execute("INSERT INTO runs(started,finished,resumo) VALUES(?,?,?)", (started, now(), db.j(resumo))); c.commit(); c.close()

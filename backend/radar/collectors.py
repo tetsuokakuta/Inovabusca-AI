@@ -1,5 +1,5 @@
 """Coleta: lê a página 'editais abertos' de cada fonte e descobre chamadas + PDFs."""
-import re, time, logging
+import os, re, time, logging
 from dataclasses import dataclass
 from urllib.parse import urljoin, urlparse, parse_qs
 import urllib.robotparser as robotparser
@@ -22,6 +22,7 @@ class RawItem:
     url_pdf: str | None
     contexto: str          # texto ao redor do link na listagem (usado no check 1)
     texto: str = ""        # texto da própria página, quando não há PDF (pagina_unica)
+    via_busca: bool = False  # achado pelo buscador (a página da fonte não foi visitada)
 
 def allowed(url: str) -> bool:
     p = urlparse(url); base = f"{p.scheme}://{p.netloc}"
@@ -74,8 +75,46 @@ def _pdf_in(html: str, base: str) -> str | None:
     pref = [u for u, t in links if re.search(r"edital|chamada|regulamento|chamamento", u + " " + t, re.I)]
     return (pref or pdfs or [None])[0]
 
+BRAVE_URL = "https://api.search.brave.com/res/v1/web/search"
+
+def buscar(src: dict) -> list[RawItem]:
+    """Caminho 1: consulta um buscador (Brave Search API) em vez de visitar o site.
+    Usado onde o site proíbe robôs ou recusa conexões de fora do Brasil.
+    Só lê título, link e resumo que o buscador já indexou."""
+    chave = os.getenv("BRAVE_API_KEY", "")
+    if not chave:
+        raise RuntimeError("busca desligada: falta o segredo BRAVE_API_KEY no GitHub")
+    r = requests.get(BRAVE_URL, timeout=30, params={
+        "q": src["busca"], "country": "BR", "search_lang": "pt-br", "count": 20,
+        "freshness": src.get("frescor", "py"), "extra_snippets": "true"},
+        headers={"Accept": "application/json", "X-Subscription-Token": chave})
+    r.raise_for_status()
+    time.sleep(1.2)                        # limite de requisições por segundo do plano
+    inc = re.compile(src.get("include") or INCLUDE, re.I)
+    exc = re.compile(src.get("exclude") or EXCLUDE, re.I)
+    items, seen = [], set()
+    for res in (r.json().get("web") or {}).get("results", []):
+        url, titulo = res.get("url", ""), BeautifulSoup(res.get("title", ""), "html.parser").get_text(" ", strip=True)
+        resumo = " ".join(BeautifulSoup(t, "html.parser").get_text(" ", strip=True)
+                          for t in [res.get("description", "")] + (res.get("extra_snippets") or []))
+        if not url or url in seen or not (inc.search(titulo + " " + resumo) or inc.search(url)) or exc.search(titulo) or exc.search(url):
+            continue
+        seen.add(url)
+        pdf = url if url.lower().split("?")[0].endswith(".pdf") else None
+        items.append(RawItem(src["id"], titulo, url, pdf, resumo[:600], resumo, via_busca=True))
+        if len(items) >= src.get("max_itens", 15): break
+    return items
+
 def collect(src: dict) -> list[RawItem]:
-    html = fetch(src["url_aba"], src.get("render", "http"))
+    if src.get("modo") == "busca":
+        return buscar(src)
+    try:
+        html = fetch(src["url_aba"], src.get("render", "http"))
+    except (requests.ConnectionError, requests.Timeout) as e:
+        if src.get("busca") and os.getenv("BRAVE_API_KEY"):   # site fora de alcance: usa o buscador
+            log.warning("%s fora de alcance (%s): usando o buscador", src["id"], type(e).__name__)
+            return buscar(src)
+        raise
     soup = BeautifulSoup(html, "html.parser")
     if src.get("pagina_unica"):             # a própria página é a oportunidade (ex.: auxílio em fluxo contínuo)
         texto = (soup.find("main") or soup).get_text("\n", strip=True)
