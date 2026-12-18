@@ -167,8 +167,11 @@ create table if not exists public.curadoria_editais (
   decidido_por uuid default auth.uid()
 );
 alter table public.curadoria_editais enable row level security;
-create policy "publicados para todos, retidos para admin" on public.curadoria_editais
-  for select using (decisao = 'publicado' or public.eh_admin());
+-- duas regras separadas: o visitante (anon) não pode chamar eh_admin()
+create policy "publicados para todos" on public.curadoria_editais
+  for select to anon, authenticated using (decisao = 'publicado');
+create policy "admin ve tudo" on public.curadoria_editais
+  for select to authenticated using (public.eh_admin());
 create policy "admin registra decisao" on public.curadoria_editais
   for insert to authenticated with check (public.eh_admin());
 create policy "admin altera decisao" on public.curadoria_editais
