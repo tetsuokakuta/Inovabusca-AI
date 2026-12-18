@@ -1,6 +1,96 @@
 {
- "atualizadoEm": "2026-12-18T14:27:19+00:00",
+ "atualizadoEm": "2026-12-18T16:42:23+00:00",
  "execucoes": [
+  {
+   "inicio": "2026-12-18T16:40:22",
+   "fim": "2026-12-18T16:42:23",
+   "resumo": {
+    "petrobras": {
+     "achados": 0,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 1
+    },
+    "vale-itv": {
+     "achados": 0,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 1
+    },
+    "boticario": {
+     "achados": 0,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 1
+    },
+    "natura": {
+     "achados": 0,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 1
+    },
+    "neoenergia": {
+     "achados": 0,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 1
+    },
+    "basf": {
+     "achados": 0,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 1
+    },
+    "gerdau": {
+     "achados": 0,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 1
+    },
+    "embraer-pd": {
+     "achados": 0,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 1
+    },
+    "weg-ventures": {
+     "achados": 0,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 1
+    },
+    "cnpq": {
+     "achados": 15,
+     "novos": 15,
+     "pendentes": 3,
+     "bloqueados": 12,
+     "erros": 0
+    },
+    "capes": {
+     "achados": 15,
+     "novos": 15,
+     "pendentes": 1,
+     "bloqueados": 14,
+     "erros": 0
+    },
+    "secti-pe": {
+     "achados": 0,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    }
+   }
+  },
   {
    "inicio": "2026-12-18T14:01:20",
    "fim": "2026-12-18T14:27:19",
@@ -223,8 +313,8 @@
    "id": "basf",
    "nome": "BASF AgroStart & P&D",
    "ativo": true,
-   "ultima_sync": "2026-12-18T14:01:34",
-   "ultimo_erro": "robots.txt bloqueia https://agriculture.basf.com/global/en/innovations-for-agriculture/agrostart"
+   "ultima_sync": "2026-12-18T16:40:35",
+   "ultimo_erro": "422 Client Error:  for url: https://api.search.brave.com/res/v1/web/search?q=BASF+AgroStart+inscri%C3%A7%C3%B5es+abertas&country=BR&search_lang=pt-br&count=20&freshness=py&extra_snippets=true"
   },
   {
    "id": "bndes",
@@ -237,22 +327,22 @@
    "id": "boticario",
    "nome": "Grupo Boticário / Fundação",
    "ativo": true,
-   "ultima_sync": "2026-12-18T14:01:33",
-   "ultimo_erro": "robots.txt bloqueia https://fundacaogrupoboticario.org.br/"
+   "ultima_sync": "2026-12-18T16:40:35",
+   "ultimo_erro": "422 Client Error:  for url: https://api.search.brave.com/res/v1/web/search?q=site%3Afundacaogrupoboticario.org.br+%28edital+OR+chamada%29+apoio+projetos&country=BR&search_lang=pt-br&count=20&freshness=py&extra_snippets=true"
   },
   {
    "id": "capes",
    "nome": "CAPES",
    "ativo": true,
-   "ultima_sync": "2026-12-18T14:07:18",
-   "ultimo_erro": "HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /capes/pt-br/assuntos/editais-e-resultados-capes (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+   "ultima_sync": "2026-12-18T16:42:22",
+   "ultimo_erro": null
   },
   {
    "id": "cnpq",
    "nome": "CNPq",
    "ativo": true,
-   "ultima_sync": "2026-12-18T14:05:36",
-   "ultimo_erro": "HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /cnpq/pt-br/chamadas/abertas-para-submissao (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+   "ultima_sync": "2026-12-18T16:41:22",
+   "ultimo_erro": null
   },
   {
    "id": "confap",
@@ -265,8 +355,8 @@
    "id": "embraer-pd",
    "nome": "Embraer Open Innovation / P&D",
    "ativo": true,
-   "ultima_sync": "2026-12-18T14:01:35",
-   "ultimo_erro": "robots.txt bloqueia https://embraer.com/"
+   "ultima_sync": "2026-12-18T16:40:36",
+   "ultimo_erro": "422 Client Error:  for url: https://api.search.brave.com/res/v1/web/search?q=Embraer+%28chamada+OR+desafio%29+inova%C3%A7%C3%A3o+aberta+inscri%C3%A7%C3%B5es&country=BR&search_lang=pt-br&count=20&freshness=py&extra_snippets=true"
   },
   {
    "id": "embrapii",
@@ -328,8 +418,8 @@
    "id": "gerdau",
    "nome": "Gerdau Next & Open Innovation",
    "ativo": true,
-   "ultima_sync": "2026-12-18T14:01:34",
-   "ultimo_erro": "robots.txt bloqueia https://www2.gerdau.com.br/"
+   "ultima_sync": "2026-12-18T16:40:36",
+   "ultimo_erro": "422 Client Error:  for url: https://api.search.brave.com/res/v1/web/search?q=Gerdau+Next+%28desafio+OR+chamada+OR+edital%29+startups+inscri%C3%A7%C3%B5es&country=BR&search_lang=pt-br&count=20&freshness=py&extra_snippets=true"
   },
   {
    "id": "itau",
@@ -342,22 +432,22 @@
    "id": "natura",
    "nome": "Natura Campus",
    "ativo": true,
-   "ultima_sync": "2026-12-18T14:01:33",
-   "ultimo_erro": "robots.txt bloqueia https://naturacampus.com.br/"
+   "ultima_sync": "2026-12-18T16:40:35",
+   "ultimo_erro": "422 Client Error:  for url: https://api.search.brave.com/res/v1/web/search?q=site%3Anaturacampus.com.br+%28chamada+OR+desafio+OR+edital%29&country=BR&search_lang=pt-br&count=20&freshness=py&extra_snippets=true"
   },
   {
    "id": "neoenergia",
    "nome": "Neoenergia / Iberdrola (P&D ANEEL)",
    "ativo": true,
-   "ultima_sync": "2026-12-18T14:01:34",
-   "ultimo_erro": "robots.txt bloqueia https://www.neoenergia.com/pesquisa-desenvolvimento-inovacao"
+   "ultima_sync": "2026-12-18T16:40:35",
+   "ultimo_erro": "422 Client Error:  for url: https://api.search.brave.com/res/v1/web/search?q=Neoenergia+chamada+p%C3%BAblica+P%26D+ANEEL+inova%C3%A7%C3%A3o&country=BR&search_lang=pt-br&count=20&freshness=py&extra_snippets=true"
   },
   {
    "id": "petrobras",
    "nome": "Petrobras Conexões para Inovação",
    "ativo": true,
-   "ultima_sync": "2026-12-18T14:01:32",
-   "ultimo_erro": "HTTPSConnectionPool(host='conexoes-inovacao.petrobras.com.br', port=443): Max retries exceeded with url: /conexoesinovacao/s/?language=pt_BR (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:101"
+   "ultima_sync": "2026-12-18T16:40:34",
+   "ultimo_erro": "422 Client Error:  for url: https://api.search.brave.com/res/v1/web/search?q=Petrobras+Conex%C3%B5es+para+Inova%C3%A7%C3%A3o+edital+inscri%C3%A7%C3%B5es+abertas&country=BR&search_lang=pt-br&count=20&freshness=py&extra_snippets=true"
   },
   {
    "id": "sde-ba",
@@ -384,8 +474,8 @@
    "id": "secti-pe",
    "nome": "SECTI-PE",
    "ativo": true,
-   "ultima_sync": "2026-12-18T14:16:33",
-   "ultimo_erro": "HTTPSConnectionPool(host='www.secti.pe.gov.br', port=443): Max retries exceeded with url: /editais (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.secti.pe.gov.br', port=443) at 0x75378415d550>, 'Connection to www.secti.pe.gov.br timed out. (connect timeout=30)'))"
+   "ultima_sync": "2026-12-18T16:42:23",
+   "ultimo_erro": null
   },
   {
    "id": "sede-mg",
@@ -419,18 +509,2055 @@
    "id": "vale-itv",
    "nome": "Vale Ventures & ITV",
    "ativo": true,
-   "ultima_sync": "2026-12-18T14:01:33",
-   "ultimo_erro": "robots.txt bloqueia https://vale.com/pt/vale-ventures"
+   "ultima_sync": "2026-12-18T16:40:34",
+   "ultimo_erro": "422 Client Error:  for url: https://api.search.brave.com/res/v1/web/search?q=site%3Avale.com+%28chamada+OR+edital+OR+desafio%29+inova%C3%A7%C3%A3o+aberta&country=BR&search_lang=pt-br&count=20&freshness=py&extra_snippets=true"
   },
   {
    "id": "weg-ventures",
    "nome": "Weg Ventures / P&D Industrial",
    "ativo": true,
-   "ultima_sync": "2026-12-18T14:01:35",
-   "ultimo_erro": "robots.txt bloqueia https://www.weg.net/institutional/BR/pt/"
+   "ultima_sync": "2026-12-18T16:40:36",
+   "ultimo_erro": "422 Client Error:  for url: https://api.search.brave.com/res/v1/web/search?q=WEG+%28chamada+OR+desafio%29+startups+inova%C3%A7%C3%A3o+aberta+inscri%C3%A7%C3%B5es&country=BR&search_lang=pt-br&count=20&freshness=py&extra_snippets=true"
   }
  ],
  "editais": [
+  {
+   "id": "capes-672da672",
+   "source_id": "capes",
+   "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-stic-amsud-capes",
+   "status": "quarantined",
+   "payload": {
+    "id": "capes-672da672",
+    "titulo": "Programa CAPES/STIC-AMSUD",
+    "orgao": "CAPES",
+    "connectorId": "capes",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+     "abaNome": "Editais e Chamadas > Editais Abertos",
+     "check1AbaAbertos": "Confirmado na aba \"Editais e Chamadas > Editais Abertos\"",
+     "check2VigenciaPdf": "Prazo vencido em 29/10/2026",
+     "dataCheck": "Hoje, 16:42",
+     "hashVerificacao": "SHA256:ab5ccf9c",
+     "motivoBloqueio": "Prazo vencido em 29/10/2026"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": -50,
+    "dataLimite": "2026-10-29",
+    "cronograma": [
+     {
+      "etapa": "Data Limite de Submissão de Propostas",
+      "data": "29/10/2026"
+     }
+    ],
+    "tetoProjeto": 7005354.75,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ICT / Pesquisador"
+    ],
+    "temas": [
+     "Saúde"
+    ],
+    "resumoObjetivo": "1.1. O presente Edital unificado dos Programas CAPES/MATH-Amsud, CAPES/STIC-Amsud e CAPES/CLIMAT-Amsud tem por objeto a seleção de até 15 (quinze) projetos conjuntos de pesquisa, sendo 5 (cinco) para cada programa",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Campos extraídos automaticamente: conferir valores, porte e contrapartida no PDF."
+    ],
+    "linkPortal": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-stic-amsud-capes",
+    "linkPdf": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2891614_sei_2891436_edital_26_2026.pdf/@@display-file/file",
+    "nomeArquivoPdf": "file",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial."
+   },
+   "quarentena": {
+    "id": "q-capes-672da672",
+    "orgao": "CAPES",
+    "uf": "Nacional",
+    "titulo": "Programa CAPES/STIC-AMSUD",
+    "abaVerificada": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+    "check1Status": "PASSOU",
+    "check2Status": "FALHOU",
+    "motivoBloqueio": "Prazo vencido em 29/10/2026",
+    "timestamp": "Hoje, 16:42",
+    "acaoTomada": "Bloqueado automaticamente"
+   },
+   "first_seen": "2026-12-18T16:42:22",
+   "last_seen": "2026-12-18T16:42:22",
+   "data_limite": "2026-10-29"
+  },
+  {
+   "id": "capes-9e22e5b7",
+   "source_id": "capes",
+   "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-math-amsud",
+   "status": "quarantined",
+   "payload": {
+    "id": "capes-9e22e5b7",
+    "titulo": "Programa CAPES/MATH-AMSUD",
+    "orgao": "CAPES",
+    "connectorId": "capes",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+     "abaNome": "Editais e Chamadas > Editais Abertos",
+     "check1AbaAbertos": "Confirmado na aba \"Editais e Chamadas > Editais Abertos\"",
+     "check2VigenciaPdf": "Prazo vencido em 29/10/2026",
+     "dataCheck": "Hoje, 16:42",
+     "hashVerificacao": "SHA256:b8b08e23",
+     "motivoBloqueio": "Prazo vencido em 29/10/2026"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": -50,
+    "dataLimite": "2026-10-29",
+    "cronograma": [
+     {
+      "etapa": "Data Limite de Submissão de Propostas",
+      "data": "29/10/2026"
+     }
+    ],
+    "tetoProjeto": 7005354.75,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ICT / Pesquisador"
+    ],
+    "temas": [
+     "Saúde"
+    ],
+    "resumoObjetivo": "1.1. O presente Edital unificado dos Programas CAPES/MATH-Amsud, CAPES/STIC-Amsud e CAPES/CLIMAT-Amsud tem por objeto a seleção de até 15 (quinze) projetos conjuntos de pesquisa, sendo 5 (cinco) para cada programa",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Campos extraídos automaticamente: conferir valores, porte e contrapartida no PDF."
+    ],
+    "linkPortal": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-math-amsud",
+    "linkPdf": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2891614_sei_2891436_edital_26_2026.pdf/@@display-file/file",
+    "nomeArquivoPdf": "file",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial."
+   },
+   "quarentena": {
+    "id": "q-capes-9e22e5b7",
+    "orgao": "CAPES",
+    "uf": "Nacional",
+    "titulo": "Programa CAPES/MATH-AMSUD",
+    "abaVerificada": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+    "check1Status": "PASSOU",
+    "check2Status": "FALHOU",
+    "motivoBloqueio": "Prazo vencido em 29/10/2026",
+    "timestamp": "Hoje, 16:42",
+    "acaoTomada": "Bloqueado automaticamente"
+   },
+   "first_seen": "2026-12-18T16:42:19",
+   "last_seen": "2026-12-18T16:42:19",
+   "data_limite": "2026-10-29"
+  },
+  {
+   "id": "capes-60bd1130",
+   "source_id": "capes",
+   "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-capes-augm",
+   "status": "quarantined",
+   "payload": {
+    "id": "capes-60bd1130",
+    "titulo": "Programa CAPES/AUGM",
+    "orgao": "CAPES",
+    "connectorId": "capes",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+     "abaNome": "Editais e Chamadas > Editais Abertos",
+     "check1AbaAbertos": "Confirmado na aba \"Editais e Chamadas > Editais Abertos\"",
+     "check2VigenciaPdf": "Vigência não identificada no PDF (revisão manual)",
+     "dataCheck": "Hoje, 16:42",
+     "hashVerificacao": "SHA256:03e05bef",
+     "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ME",
+     "EPP",
+     "Média Empresa",
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Resumo não identificado automaticamente — preencher na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Campos extraídos automaticamente: conferir valores, porte e contrapartida no PDF."
+    ],
+    "linkPortal": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-capes-augm",
+    "linkPdf": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2865911_lista_de_inscritos.pdf/@@display-file/file",
+    "nomeArquivoPdf": "file",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial."
+   },
+   "quarentena": {
+    "id": "q-capes-60bd1130",
+    "orgao": "CAPES",
+    "uf": "Nacional",
+    "titulo": "Programa CAPES/AUGM",
+    "abaVerificada": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+    "check1Status": "PASSOU",
+    "check2Status": "FALHOU",
+    "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)",
+    "timestamp": "Hoje, 16:42",
+    "acaoTomada": "Bloqueado automaticamente"
+   },
+   "first_seen": "2026-12-18T16:42:15",
+   "last_seen": "2026-12-18T16:42:15",
+   "data_limite": ""
+  },
+  {
+   "id": "capes-b5e059cf",
+   "source_id": "capes",
+   "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/franca/programa-capes-brafitec",
+   "status": "quarantined",
+   "payload": {
+    "id": "capes-b5e059cf",
+    "titulo": "Programa CAPES/Brafitec",
+    "orgao": "CAPES",
+    "connectorId": "capes",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+     "abaNome": "Editais e Chamadas > Editais Abertos",
+     "check1AbaAbertos": "Confirmado na aba \"Editais e Chamadas > Editais Abertos\"",
+     "check2VigenciaPdf": "PDF ausente ou ilegível",
+     "dataCheck": "Hoje, 16:42",
+     "hashVerificacao": "SHA256:8e4efbff",
+     "motivoBloqueio": "PDF ausente ou ilegível"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ME",
+     "EPP",
+     "Média Empresa",
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Resumo não identificado automaticamente — preencher na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Campos extraídos automaticamente: conferir valores, porte e contrapartida no PDF."
+    ],
+    "linkPortal": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/franca/programa-capes-brafitec",
+    "linkPdf": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/resultados-dos-editais/edital_2944790_edital.pdf/@@display-file/file",
+    "nomeArquivoPdf": "file",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial."
+   },
+   "quarentena": {
+    "id": "q-capes-b5e059cf",
+    "orgao": "CAPES",
+    "uf": "Nacional",
+    "titulo": "Programa CAPES/Brafitec",
+    "abaVerificada": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+    "check1Status": "PASSOU",
+    "check2Status": "FALHOU",
+    "motivoBloqueio": "PDF ausente ou ilegível",
+    "timestamp": "Hoje, 16:42",
+    "acaoTomada": "Bloqueado automaticamente"
+   },
+   "first_seen": "2026-12-18T16:42:14",
+   "last_seen": "2026-12-18T16:42:14",
+   "data_limite": ""
+  },
+  {
+   "id": "capes-2efb053f",
+   "source_id": "capes",
+   "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/franca/programa-catedra-maison-du-bresil",
+   "status": "quarantined",
+   "payload": {
+    "id": "capes-2efb053f",
+    "titulo": "Programa Cátedra Maison du Brésil",
+    "orgao": "CAPES",
+    "connectorId": "capes",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+     "abaNome": "Editais e Chamadas > Editais Abertos",
+     "check1AbaAbertos": "Confirmado na aba \"Editais e Chamadas > Editais Abertos\"",
+     "check2VigenciaPdf": "Vigência não identificada no PDF (revisão manual)",
+     "dataCheck": "Hoje, 16:42",
+     "hashVerificacao": "SHA256:96b06a2f",
+     "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Resumo não identificado automaticamente — preencher na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Campos extraídos automaticamente: conferir valores, porte e contrapartida no PDF."
+    ],
+    "linkPortal": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/franca/programa-catedra-maison-du-bresil",
+    "linkPdf": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2906273_sei_2905993_edital_18_2026___resultado_final.pdf/@@display-file/file",
+    "nomeArquivoPdf": "file",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial."
+   },
+   "quarentena": {
+    "id": "q-capes-2efb053f",
+    "orgao": "CAPES",
+    "uf": "Nacional",
+    "titulo": "Programa Cátedra Maison du Brésil",
+    "abaVerificada": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+    "check1Status": "PASSOU",
+    "check2Status": "FALHOU",
+    "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)",
+    "timestamp": "Hoje, 16:42",
+    "acaoTomada": "Bloqueado automaticamente"
+   },
+   "first_seen": "2026-12-18T16:42:09",
+   "last_seen": "2026-12-18T16:42:09",
+   "data_limite": ""
+  },
+  {
+   "id": "capes-b3991799",
+   "source_id": "capes",
+   "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/programa-aurora",
+   "status": "quarantined",
+   "payload": {
+    "id": "capes-b3991799",
+    "titulo": "Programa AURORA - Continuidade da Trajetória de Mães Cientistas",
+    "orgao": "CAPES",
+    "connectorId": "capes",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+     "abaNome": "Editais e Chamadas > Editais Abertos",
+     "check1AbaAbertos": "Confirmado na aba \"Editais e Chamadas > Editais Abertos\"",
+     "check2VigenciaPdf": "Vigência não identificada no PDF (revisão manual)",
+     "dataCheck": "Hoje, 16:42",
+     "hashVerificacao": "SHA256:f6520ac1",
+     "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ICT / Pesquisador"
+    ],
+    "temas": [
+     "Agtech"
+    ],
+    "resumoObjetivo": "Resumo não identificado automaticamente — preencher na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Campos extraídos automaticamente: conferir valores, porte e contrapartida no PDF."
+    ],
+    "linkPortal": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/programa-aurora",
+    "linkPdf": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/resultados-dos-editais/edital_2946994_sei_2946617_edital_16_2026__resultado_final_3__ciclo.pdf/@@display-file/file",
+    "nomeArquivoPdf": "file",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial."
+   },
+   "quarentena": {
+    "id": "q-capes-b3991799",
+    "orgao": "CAPES",
+    "uf": "Nacional",
+    "titulo": "Programa AURORA - Continuidade da Trajetória de Mães Cientistas",
+    "abaVerificada": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+    "check1Status": "PASSOU",
+    "check2Status": "FALHOU",
+    "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)",
+    "timestamp": "Hoje, 16:42",
+    "acaoTomada": "Bloqueado automaticamente"
+   },
+   "first_seen": "2026-12-18T16:42:09",
+   "last_seen": "2026-12-18T16:42:09",
+   "data_limite": ""
+  },
+  {
+   "id": "capes-0645ed6c",
+   "source_id": "capes",
+   "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/alemanha/programa-bolsas-para-pesquisa-capeshumboldt",
+   "status": "quarantined",
+   "payload": {
+    "id": "capes-0645ed6c",
+    "titulo": "Programa Bolsas para Pesquisa CAPES/Humboldt",
+    "orgao": "CAPES",
+    "connectorId": "capes",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+     "abaNome": "Editais e Chamadas > Editais Abertos",
+     "check1AbaAbertos": "Confirmado na aba \"Editais e Chamadas > Editais Abertos\"",
+     "check2VigenciaPdf": "Vigência não identificada no PDF (revisão manual)",
+     "dataCheck": "Hoje, 16:42",
+     "hashVerificacao": "SHA256:b94bd20e",
+     "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Resumo não identificado automaticamente — preencher na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Campos extraídos automaticamente: conferir valores, porte e contrapartida no PDF."
+    ],
+    "linkPortal": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/alemanha/programa-bolsas-para-pesquisa-capeshumboldt",
+    "linkPdf": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/lista_listagem_2941135_lista_de_inscritos_27.pdf/@@display-file/file",
+    "nomeArquivoPdf": "file",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial."
+   },
+   "quarentena": {
+    "id": "q-capes-0645ed6c",
+    "orgao": "CAPES",
+    "uf": "Nacional",
+    "titulo": "Programa Bolsas para Pesquisa CAPES/Humboldt",
+    "abaVerificada": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+    "check1Status": "PASSOU",
+    "check2Status": "FALHOU",
+    "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)",
+    "timestamp": "Hoje, 16:42",
+    "acaoTomada": "Bloqueado automaticamente"
+   },
+   "first_seen": "2026-12-18T16:42:07",
+   "last_seen": "2026-12-18T16:42:07",
+   "data_limite": ""
+  },
+  {
+   "id": "capes-d3eb8db8",
+   "source_id": "capes",
+   "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/politica-de-novacao-para-bolsistas-e-ex-bolsistas-no-exterior",
+   "status": "quarantined",
+   "payload": {
+    "id": "capes-d3eb8db8",
+    "titulo": "Política de Novação para Bolsistas e Ex-bolsistas no Exterior",
+    "orgao": "CAPES",
+    "connectorId": "capes",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+     "abaNome": "Editais e Chamadas > Editais Abertos",
+     "check1AbaAbertos": "Confirmado na aba \"Editais e Chamadas > Editais Abertos\"",
+     "check2VigenciaPdf": "Vigência não identificada no PDF (revisão manual)",
+     "dataCheck": "Hoje, 16:42",
+     "hashVerificacao": "SHA256:b5b2de7a",
+     "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ME",
+     "EPP",
+     "Média Empresa",
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Resumo não identificado automaticamente — preencher na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Campos extraídos automaticamente: conferir valores, porte e contrapartida no PDF."
+    ],
+    "linkPortal": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/politica-de-novacao-para-bolsistas-e-ex-bolsistas-no-exterior",
+    "linkPdf": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/documentos/portaria_2931258_sei_2923336_portaria_gab_458.pdf/@@display-file/file",
+    "nomeArquivoPdf": "file",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial."
+   },
+   "quarentena": {
+    "id": "q-capes-d3eb8db8",
+    "orgao": "CAPES",
+    "uf": "Nacional",
+    "titulo": "Política de Novação para Bolsistas e Ex-bolsistas no Exterior",
+    "abaVerificada": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+    "check1Status": "PASSOU",
+    "check2Status": "FALHOU",
+    "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)",
+    "timestamp": "Hoje, 16:42",
+    "acaoTomada": "Bloqueado automaticamente"
+   },
+   "first_seen": "2026-12-18T16:42:06",
+   "last_seen": "2026-12-18T16:42:06",
+   "data_limite": ""
+  },
+  {
+   "id": "capes-be605c9c",
+   "source_id": "capes",
+   "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/pe-de-meia-licenciaturas",
+   "status": "pending",
+   "payload": {
+    "id": "capes-be605c9c",
+    "titulo": "Pé-de-meia Licenciaturas",
+    "orgao": "CAPES",
+    "connectorId": "capes",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": true,
+     "abaOficialUrl": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+     "abaNome": "Editais e Chamadas > Editais Abertos",
+     "check1AbaAbertos": "Confirmado na aba \"Editais e Chamadas > Editais Abertos\"",
+     "check2VigenciaPdf": "Vigência validada no PDF (submissão até 31/12/2026)",
+     "dataCheck": "Hoje, 16:42",
+     "hashVerificacao": "SHA256:505b5bb7",
+     "motivoBloqueio": null
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 13,
+    "dataLimite": "2026-12-31",
+    "cronograma": [
+     {
+      "etapa": "Data Limite de Submissão de Propostas",
+      "data": "31/12/2026"
+     }
+    ],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ME",
+     "EPP",
+     "Média Empresa",
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Resumo não identificado automaticamente — preencher na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Campos extraídos automaticamente: conferir valores, porte e contrapartida no PDF."
+    ],
+    "linkPortal": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/pe-de-meia-licenciaturas",
+    "linkPdf": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949181_sei_2949040_edital_2_2026___alteracao.pdf/@@display-file/file",
+    "nomeArquivoPdf": "file",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial."
+   },
+   "quarentena": null,
+   "first_seen": "2026-12-18T16:42:05",
+   "last_seen": "2026-12-18T16:42:05",
+   "data_limite": "2026-12-31"
+  },
+  {
+   "id": "capes-0fd7e2e1",
+   "source_id": "capes",
+   "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/estados-unidos/programa-capes-purdue-para-projetos-conjuntos-de-pesquisa",
+   "status": "quarantined",
+   "payload": {
+    "id": "capes-0fd7e2e1",
+    "titulo": "Programa CAPES/Purdue para Projetos Conjuntos de Pesquisa",
+    "orgao": "CAPES",
+    "connectorId": "capes",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+     "abaNome": "Editais e Chamadas > Editais Abertos",
+     "check1AbaAbertos": "Confirmado na aba \"Editais e Chamadas > Editais Abertos\"",
+     "check2VigenciaPdf": "Vigência não identificada no PDF (revisão manual)",
+     "dataCheck": "Hoje, 16:42",
+     "hashVerificacao": "SHA256:e5365504",
+     "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Resumo não identificado automaticamente — preencher na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Campos extraídos automaticamente: conferir valores, porte e contrapartida no PDF."
+    ],
+    "linkPortal": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/estados-unidos/programa-capes-purdue-para-projetos-conjuntos-de-pesquisa",
+    "linkPdf": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/resultados-dos-editais/edital_2930517_sei_2929327_edital_5_2026___resultado_final.pdf/@@display-file/file",
+    "nomeArquivoPdf": "file",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial."
+   },
+   "quarentena": {
+    "id": "q-capes-0fd7e2e1",
+    "orgao": "CAPES",
+    "uf": "Nacional",
+    "titulo": "Programa CAPES/Purdue para Projetos Conjuntos de Pesquisa",
+    "abaVerificada": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+    "check1Status": "PASSOU",
+    "check2Status": "FALHOU",
+    "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)",
+    "timestamp": "Hoje, 16:42",
+    "acaoTomada": "Bloqueado automaticamente"
+   },
+   "first_seen": "2026-12-18T16:42:04",
+   "last_seen": "2026-12-18T16:42:04",
+   "data_limite": ""
+  },
+  {
+   "id": "capes-5dc201b8",
+   "source_id": "capes",
+   "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/desenvolvimento-regional/redes-de-pesquisa-e-desenvolvimento/programa-rede-de-pesquisa-e-desenvolvimento-da-amazonia-legal",
+   "status": "quarantined",
+   "payload": {
+    "id": "capes-5dc201b8",
+    "titulo": "Programa Rede de Pesquisa e Desenvolvimento da Amazônia Legal",
+    "orgao": "CAPES",
+    "connectorId": "capes",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+     "abaNome": "Editais e Chamadas > Editais Abertos",
+     "check1AbaAbertos": "Confirmado na aba \"Editais e Chamadas > Editais Abertos\"",
+     "check2VigenciaPdf": "Vigência não identificada no PDF (revisão manual)",
+     "dataCheck": "Hoje, 16:42",
+     "hashVerificacao": "SHA256:d5c850f3",
+     "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ME",
+     "EPP",
+     "Média Empresa",
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Resumo não identificado automaticamente — preencher na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Campos extraídos automaticamente: conferir valores, porte e contrapartida no PDF."
+    ],
+    "linkPortal": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/desenvolvimento-regional/redes-de-pesquisa-e-desenvolvimento/programa-rede-de-pesquisa-e-desenvolvimento-da-amazonia-legal",
+    "linkPdf": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2925238_sei_2924200_edital_n__6_2026.pdf/@@display-file/file",
+    "nomeArquivoPdf": "file",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial."
+   },
+   "quarentena": {
+    "id": "q-capes-5dc201b8",
+    "orgao": "CAPES",
+    "uf": "Nacional",
+    "titulo": "Programa Rede de Pesquisa e Desenvolvimento da Amazônia Legal",
+    "abaVerificada": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+    "check1Status": "PASSOU",
+    "check2Status": "FALHOU",
+    "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)",
+    "timestamp": "Hoje, 16:42",
+    "acaoTomada": "Bloqueado automaticamente"
+   },
+   "first_seen": "2026-12-18T16:42:04",
+   "last_seen": "2026-12-18T16:42:04",
+   "data_limite": ""
+  },
+  {
+   "id": "capes-ec3811dc",
+   "source_id": "capes",
+   "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/franca/cofecub",
+   "status": "quarantined",
+   "payload": {
+    "id": "capes-ec3811dc",
+    "titulo": "Programa CAPES/Cofecub",
+    "orgao": "CAPES",
+    "connectorId": "capes",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+     "abaNome": "Editais e Chamadas > Editais Abertos",
+     "check1AbaAbertos": "Confirmado na aba \"Editais e Chamadas > Editais Abertos\"",
+     "check2VigenciaPdf": "Vigência não identificada no PDF (revisão manual)",
+     "dataCheck": "Hoje, 16:41",
+     "hashVerificacao": "SHA256:ec2fd44f",
+     "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Resumo não identificado automaticamente — preencher na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Campos extraídos automaticamente: conferir valores, porte e contrapartida no PDF."
+    ],
+    "linkPortal": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/franca/cofecub",
+    "linkPdf": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/Lista_Listagem_2841501_Lista_de_inscritos.pdf/@@display-file/file",
+    "nomeArquivoPdf": "file",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial."
+   },
+   "quarentena": {
+    "id": "q-capes-ec3811dc",
+    "orgao": "CAPES",
+    "uf": "Nacional",
+    "titulo": "Programa CAPES/Cofecub",
+    "abaVerificada": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+    "check1Status": "PASSOU",
+    "check2Status": "FALHOU",
+    "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)",
+    "timestamp": "Hoje, 16:41",
+    "acaoTomada": "Bloqueado automaticamente"
+   },
+   "first_seen": "2026-12-18T16:41:55",
+   "last_seen": "2026-12-18T16:41:55",
+   "data_limite": ""
+  },
+  {
+   "id": "capes-918f698e",
+   "source_id": "capes",
+   "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/mes-docentes",
+   "status": "quarantined",
+   "payload": {
+    "id": "capes-918f698e",
+    "titulo": "Programa CAPES/MES-CUBA - Docentes",
+    "orgao": "CAPES",
+    "connectorId": "capes",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+     "abaNome": "Editais e Chamadas > Editais Abertos",
+     "check1AbaAbertos": "Confirmado na aba \"Editais e Chamadas > Editais Abertos\"",
+     "check2VigenciaPdf": "Vigência não identificada no PDF (revisão manual)",
+     "dataCheck": "Hoje, 16:41",
+     "hashVerificacao": "SHA256:619469c5",
+     "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ME",
+     "EPP",
+     "Média Empresa",
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Resumo não identificado automaticamente — preencher na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Campos extraídos automaticamente: conferir valores, porte e contrapartida no PDF."
+    ],
+    "linkPortal": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/mes-docentes",
+    "linkPdf": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/lista_listagem_2854147_lista_de_inscritos_docentes.pdf/@@display-file/file",
+    "nomeArquivoPdf": "file",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial."
+   },
+   "quarentena": {
+    "id": "q-capes-918f698e",
+    "orgao": "CAPES",
+    "uf": "Nacional",
+    "titulo": "Programa CAPES/MES-CUBA - Docentes",
+    "abaVerificada": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+    "check1Status": "PASSOU",
+    "check2Status": "FALHOU",
+    "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)",
+    "timestamp": "Hoje, 16:41",
+    "acaoTomada": "Bloqueado automaticamente"
+   },
+   "first_seen": "2026-12-18T16:41:51",
+   "last_seen": "2026-12-18T16:41:51",
+   "data_limite": ""
+  },
+  {
+   "id": "capes-561fb277",
+   "source_id": "capes",
+   "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/programa-catedra-jorge-amado",
+   "status": "quarantined",
+   "payload": {
+    "id": "capes-561fb277",
+    "titulo": "Programa Cátedra Jorge Amado",
+    "orgao": "CAPES",
+    "connectorId": "capes",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+     "abaNome": "Editais e Chamadas > Editais Abertos",
+     "check1AbaAbertos": "Confirmado na aba \"Editais e Chamadas > Editais Abertos\"",
+     "check2VigenciaPdf": "Vigência não identificada no PDF (revisão manual)",
+     "dataCheck": "Hoje, 16:41",
+     "hashVerificacao": "SHA256:7c1ae51d",
+     "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Resumo não identificado automaticamente — preencher na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Campos extraídos automaticamente: conferir valores, porte e contrapartida no PDF."
+    ],
+    "linkPortal": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/programa-catedra-jorge-amado",
+    "linkPdf": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2845089_sei_2843522_edital_n__11_2026.pdf/@@display-file/file",
+    "nomeArquivoPdf": "file",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial."
+   },
+   "quarentena": {
+    "id": "q-capes-561fb277",
+    "orgao": "CAPES",
+    "uf": "Nacional",
+    "titulo": "Programa Cátedra Jorge Amado",
+    "abaVerificada": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+    "check1Status": "PASSOU",
+    "check2Status": "FALHOU",
+    "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)",
+    "timestamp": "Hoje, 16:41",
+    "acaoTomada": "Bloqueado automaticamente"
+   },
+   "first_seen": "2026-12-18T16:41:49",
+   "last_seen": "2026-12-18T16:41:49",
+   "data_limite": ""
+  },
+  {
+   "id": "capes-c836567b",
+   "source_id": "capes",
+   "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/mes-projetos",
+   "status": "quarantined",
+   "payload": {
+    "id": "capes-c836567b",
+    "titulo": "Programa Capes/MES-Cuba - Projetos",
+    "orgao": "CAPES",
+    "connectorId": "capes",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+     "abaNome": "Editais e Chamadas > Editais Abertos",
+     "check1AbaAbertos": "Confirmado na aba \"Editais e Chamadas > Editais Abertos\"",
+     "check2VigenciaPdf": "PDF ausente ou ilegível",
+     "dataCheck": "Hoje, 16:41",
+     "hashVerificacao": "SHA256:2919350c",
+     "motivoBloqueio": "PDF ausente ou ilegível"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ME",
+     "EPP",
+     "Média Empresa",
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Resumo não identificado automaticamente — preencher na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Campos extraídos automaticamente: conferir valores, porte e contrapartida no PDF."
+    ],
+    "linkPortal": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/mes-projetos",
+    "linkPdf": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/mes-projetos",
+    "nomeArquivoPdf": "edital.pdf",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial."
+   },
+   "quarentena": {
+    "id": "q-capes-c836567b",
+    "orgao": "CAPES",
+    "uf": "Nacional",
+    "titulo": "Programa Capes/MES-Cuba - Projetos",
+    "abaVerificada": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+    "check1Status": "PASSOU",
+    "check2Status": "FALHOU",
+    "motivoBloqueio": "PDF ausente ou ilegível",
+    "timestamp": "Hoje, 16:41",
+    "acaoTomada": "Bloqueado automaticamente"
+   },
+   "first_seen": "2026-12-18T16:41:49",
+   "last_seen": "2026-12-18T16:41:49",
+   "data_limite": ""
+  },
+  {
+   "id": "cnpq-95de50d9",
+   "source_id": "cnpq",
+   "url_origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamada-publica-cnpq-N-31-2026",
+   "status": "quarantined",
+   "payload": {
+    "id": "cnpq-95de50d9",
+    "titulo": "Chamada Pública CNPq/Petrobras nº 31/2026 - Projeto InspirAÇÃO",
+    "orgao": "CNPq",
+    "connectorId": "cnpq",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+     "abaNome": "Chamadas Públicas > Abertas",
+     "check1AbaAbertos": "Confirmado na aba \"Chamadas Públicas > Abertas\"",
+     "check2VigenciaPdf": "Prazo vencido em 08/12/2026",
+     "dataCheck": "Hoje, 16:41",
+     "hashVerificacao": "SHA256:ce2f25e0",
+     "motivoBloqueio": "Prazo vencido em 08/12/2026"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": -10,
+    "dataLimite": "2026-12-08",
+    "cronograma": [
+     {
+      "etapa": "Data Limite de Submissão de Propostas",
+      "data": "08/12/2026"
+     }
+    ],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 30240000.0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Apoiar instituições interessadas em integrar o Projeto InspirAÇÃO por meio da concessão de bolsas de Apoio Técnico em Extensão no País (ATP-B) a jovens negras estudantes do ensino médio",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Campos extraídos automaticamente: conferir valores, porte e contrapartida no PDF."
+    ],
+    "linkPortal": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamada-publica-cnpq-N-31-2026",
+    "linkPdf": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamadapublica31_2026_CNPq_Petrobras_projetoinspirAO_2825317.pdf",
+    "nomeArquivoPdf": "chamadapublica31_2026_CNPq_Petrobras_projetoinspirAO_2825317.pdf",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial."
+   },
+   "quarentena": {
+    "id": "q-cnpq-95de50d9",
+    "orgao": "CNPq",
+    "uf": "Nacional",
+    "titulo": "Chamada Pública CNPq/Petrobras nº 31/2026 - Projeto InspirAÇÃO",
+    "abaVerificada": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+    "check1Status": "PASSOU",
+    "check2Status": "FALHOU",
+    "motivoBloqueio": "Prazo vencido em 08/12/2026",
+    "timestamp": "Hoje, 16:41",
+    "acaoTomada": "Bloqueado automaticamente"
+   },
+   "first_seen": "2026-12-18T16:41:22",
+   "last_seen": "2026-12-18T16:41:22",
+   "data_limite": "2026-12-08"
+  },
+  {
+   "id": "cnpq-fe6b4303",
+   "source_id": "cnpq",
+   "url_origem": "http://www.facebook.com/sharer.php?u=https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamada-publica-cnpq-N-31-2026",
+   "status": "quarantined",
+   "payload": {
+    "id": "cnpq-fe6b4303",
+    "titulo": "Compartilhe por Facebook",
+    "orgao": "CNPq",
+    "connectorId": "cnpq",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+     "abaNome": "Chamadas Públicas > Abertas",
+     "check1AbaAbertos": "Confirmado na aba \"Chamadas Públicas > Abertas\"",
+     "check2VigenciaPdf": "PDF ausente ou ilegível",
+     "dataCheck": "Hoje, 16:41",
+     "hashVerificacao": "SHA256:97f3808c",
+     "motivoBloqueio": "PDF ausente ou ilegível"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ME",
+     "EPP",
+     "Média Empresa",
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Resumo não identificado automaticamente — preencher na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Campos extraídos automaticamente: conferir valores, porte e contrapartida no PDF."
+    ],
+    "linkPortal": "http://www.facebook.com/sharer.php?u=https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamada-publica-cnpq-N-31-2026",
+    "linkPdf": "http://www.facebook.com/sharer.php?u=https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamada-publica-cnpq-N-31-2026",
+    "nomeArquivoPdf": "edital.pdf",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial."
+   },
+   "quarentena": {
+    "id": "q-cnpq-fe6b4303",
+    "orgao": "CNPq",
+    "uf": "Nacional",
+    "titulo": "Compartilhe por Facebook",
+    "abaVerificada": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+    "check1Status": "PASSOU",
+    "check2Status": "FALHOU",
+    "motivoBloqueio": "PDF ausente ou ilegível",
+    "timestamp": "Hoje, 16:41",
+    "acaoTomada": "Bloqueado automaticamente"
+   },
+   "first_seen": "2026-12-18T16:41:22",
+   "last_seen": "2026-12-18T16:41:22",
+   "data_limite": ""
+  },
+  {
+   "id": "cnpq-f06bac46",
+   "source_id": "cnpq",
+   "url_origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/Chamada_35_2026.pdf",
+   "status": "pending",
+   "payload": {
+    "id": "cnpq-f06bac46",
+    "titulo": "Chamada CNPq nº 35/2026 - Desinformação Digital, Regulação e Responsabilização Social de Plataformas Digitais e Mercado Publicitário",
+    "orgao": "CNPq",
+    "connectorId": "cnpq",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": true,
+     "abaOficialUrl": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+     "abaNome": "Chamadas Públicas > Abertas",
+     "check1AbaAbertos": "Confirmado na aba \"Chamadas Públicas > Abertas\"",
+     "check2VigenciaPdf": "Vigência validada no PDF (submissão até 10/06/2027)",
+     "dataCheck": "Hoje, 16:41",
+     "hashVerificacao": "SHA256:dea05744",
+     "motivoBloqueio": null
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 174,
+    "dataLimite": "2027-06-10",
+    "cronograma": [
+     {
+      "etapa": "Data Limite de Submissão de Propostas",
+      "data": "10/06/2027"
+     }
+    ],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 3000000.0,
+    "exigeContrapartidaFinanceira": true,
+    "resumoContrapartida": "Exige contrapartida (conferir)",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ICT / Pesquisador"
+    ],
+    "temas": [
+     "Inteligência Artificial"
+    ],
+    "resumoObjetivo": "Apoiar projetos de pesquisa que visem contribuir significativamente para o  desenvolvimento científico e tecnológico e a inovação do País, mediante estudos para  prevenção e enfrentamento à desinformação, com foco no mapeamento empírico, no  diagnóstico normativo, na regulação e na responsabilidade social do mercado  publicitário, do marketing digital e das plataformas digitais",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Campos extraídos automaticamente: conferir valores, porte e contrapartida no PDF."
+    ],
+    "linkPortal": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/Chamada_35_2026.pdf",
+    "linkPdf": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/Chamada_35_2026.pdf",
+    "nomeArquivoPdf": "Chamada_35_2026.pdf",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial."
+   },
+   "quarentena": null,
+   "first_seen": "2026-12-18T16:41:20",
+   "last_seen": "2026-12-18T16:41:20",
+   "data_limite": "2027-06-10"
+  },
+  {
+   "id": "cnpq-adf6963b",
+   "source_id": "cnpq",
+   "url_origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/chamada-publica-cnpq-N-35-2026",
+   "status": "pending",
+   "payload": {
+    "id": "cnpq-adf6963b",
+    "titulo": "Chamada CNPq nº 35/2026 - Desinformação Digital, Regulação e Responsabilização Social de Plataformas Digitais e Mercado Publicitário",
+    "orgao": "CNPq",
+    "connectorId": "cnpq",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": true,
+     "abaOficialUrl": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+     "abaNome": "Chamadas Públicas > Abertas",
+     "check1AbaAbertos": "Confirmado na aba \"Chamadas Públicas > Abertas\"",
+     "check2VigenciaPdf": "Vigência validada no PDF (submissão até 10/06/2027)",
+     "dataCheck": "Hoje, 16:41",
+     "hashVerificacao": "SHA256:46a45da1",
+     "motivoBloqueio": null
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 174,
+    "dataLimite": "2027-06-10",
+    "cronograma": [
+     {
+      "etapa": "Data Limite de Submissão de Propostas",
+      "data": "10/06/2027"
+     }
+    ],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 3000000.0,
+    "exigeContrapartidaFinanceira": true,
+    "resumoContrapartida": "Exige contrapartida (conferir)",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ICT / Pesquisador"
+    ],
+    "temas": [
+     "Inteligência Artificial"
+    ],
+    "resumoObjetivo": "Apoiar projetos de pesquisa que visem contribuir significativamente para o  desenvolvimento científico e tecnológico e a inovação do País, mediante estudos para  prevenção e enfrentamento à desinformação, com foco no mapeamento empírico, no  diagnóstico normativo, na regulação e na responsabilidade social do mercado  publicitário, do marketing digital e das plataformas digitais",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Campos extraídos automaticamente: conferir valores, porte e contrapartida no PDF."
+    ],
+    "linkPortal": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/chamada-publica-cnpq-N-35-2026",
+    "linkPdf": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/Chamada_35_2026.pdf",
+    "nomeArquivoPdf": "Chamada_35_2026.pdf",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial."
+   },
+   "quarentena": null,
+   "first_seen": "2026-12-18T16:41:19",
+   "last_seen": "2026-12-18T16:41:19",
+   "data_limite": "2027-06-10"
+  },
+  {
+   "id": "cnpq-cb015371",
+   "source_id": "cnpq",
+   "url_origem": "https://www.linkedin.com/shareArticle?mini=true&url=https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/chamada-publica-cnpq-N-35-2026&title=Chamada%20CNPq%20n%C2%BA%2035/2026%20-%20Desinforma%C3%A7%C3%A3o%20Digital%2C%20Regula%C3%A7%C3%A3o%20e%20Responsabiliza%C3%A7%C3%A3o%20Social%20de%20Plataformas%20Digitais%20e%20Mercado%20Publicit%C3%A1rio",
+   "status": "quarantined",
+   "payload": {
+    "id": "cnpq-cb015371",
+    "titulo": "Compartilhe por LinkedIn",
+    "orgao": "CNPq",
+    "connectorId": "cnpq",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+     "abaNome": "Chamadas Públicas > Abertas",
+     "check1AbaAbertos": "Confirmado na aba \"Chamadas Públicas > Abertas\"",
+     "check2VigenciaPdf": "PDF ausente ou ilegível",
+     "dataCheck": "Hoje, 16:41",
+     "hashVerificacao": "SHA256:f02f22de",
+     "motivoBloqueio": "PDF ausente ou ilegível"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ME",
+     "EPP",
+     "Média Empresa",
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Resumo não identificado automaticamente — preencher na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Campos extraídos automaticamente: conferir valores, porte e contrapartida no PDF."
+    ],
+    "linkPortal": "https://www.linkedin.com/shareArticle?mini=true&url=https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/chamada-publica-cnpq-N-35-2026&title=Chamada%20CNPq%20n%C2%BA%2035/2026%20-%20Desinforma%C3%A7%C3%A3o%20Digital%2C%20Regula%C3%A7%C3%A3o%20e%20Responsabiliza%C3%A7%C3%A3o%20Social%20de%20Plataformas%20Digitais%20e%20Mercado%20Publicit%C3%A1rio",
+    "linkPdf": "https://www.linkedin.com/shareArticle?mini=true&url=https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/chamada-publica-cnpq-N-35-2026&title=Chamada%20CNPq%20n%C2%BA%2035/2026%20-%20Desinforma%C3%A7%C3%A3o%20Digital%2C%20Regula%C3%A7%C3%A3o%20e%20Responsabiliza%C3%A7%C3%A3o%20Social%20de%20Plataformas%20Digitais%20e%20Mercado%20Publicit%C3%A1rio",
+    "nomeArquivoPdf": "edital.pdf",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial."
+   },
+   "quarentena": {
+    "id": "q-cnpq-cb015371",
+    "orgao": "CNPq",
+    "uf": "Nacional",
+    "titulo": "Compartilhe por LinkedIn",
+    "abaVerificada": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+    "check1Status": "PASSOU",
+    "check2Status": "FALHOU",
+    "motivoBloqueio": "PDF ausente ou ilegível",
+    "timestamp": "Hoje, 16:41",
+    "acaoTomada": "Bloqueado automaticamente"
+   },
+   "first_seen": "2026-12-18T16:41:19",
+   "last_seen": "2026-12-18T16:41:19",
+   "data_limite": ""
+  },
+  {
+   "id": "cnpq-cbef31a0",
+   "source_id": "cnpq",
+   "url_origem": "https://twitter.com/share?text=Chamada%20CNPq%20n%C2%BA%2035/2026%20-%20Desinforma%C3%A7%C3%A3o%20Digital%2C%20Regula%C3%A7%C3%A3o%20e%20Responsabiliza%C3%A7%C3%A3o%20Social%20de%20Plataformas%20Digitais%20e%20Mercado%20Publicit%C3%A1rio&url=https://www.gov.br/cnpq/resolveuid/46ac3a15d6764a1395de88dc272b2151",
+   "status": "quarantined",
+   "payload": {
+    "id": "cnpq-cbef31a0",
+    "titulo": "Compartilhe por Twitter",
+    "orgao": "CNPq",
+    "connectorId": "cnpq",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+     "abaNome": "Chamadas Públicas > Abertas",
+     "check1AbaAbertos": "Confirmado na aba \"Chamadas Públicas > Abertas\"",
+     "check2VigenciaPdf": "PDF ausente ou ilegível",
+     "dataCheck": "Hoje, 16:41",
+     "hashVerificacao": "SHA256:24dd516a",
+     "motivoBloqueio": "PDF ausente ou ilegível"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ME",
+     "EPP",
+     "Média Empresa",
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Resumo não identificado automaticamente — preencher na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Campos extraídos automaticamente: conferir valores, porte e contrapartida no PDF."
+    ],
+    "linkPortal": "https://twitter.com/share?text=Chamada%20CNPq%20n%C2%BA%2035/2026%20-%20Desinforma%C3%A7%C3%A3o%20Digital%2C%20Regula%C3%A7%C3%A3o%20e%20Responsabiliza%C3%A7%C3%A3o%20Social%20de%20Plataformas%20Digitais%20e%20Mercado%20Publicit%C3%A1rio&url=https://www.gov.br/cnpq/resolveuid/46ac3a15d6764a1395de88dc272b2151",
+    "linkPdf": "https://twitter.com/share?text=Chamada%20CNPq%20n%C2%BA%2035/2026%20-%20Desinforma%C3%A7%C3%A3o%20Digital%2C%20Regula%C3%A7%C3%A3o%20e%20Responsabiliza%C3%A7%C3%A3o%20Social%20de%20Plataformas%20Digitais%20e%20Mercado%20Publicit%C3%A1rio&url=https://www.gov.br/cnpq/resolveuid/46ac3a15d6764a1395de88dc272b2151",
+    "nomeArquivoPdf": "edital.pdf",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial."
+   },
+   "quarentena": {
+    "id": "q-cnpq-cbef31a0",
+    "orgao": "CNPq",
+    "uf": "Nacional",
+    "titulo": "Compartilhe por Twitter",
+    "abaVerificada": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+    "check1Status": "PASSOU",
+    "check2Status": "FALHOU",
+    "motivoBloqueio": "PDF ausente ou ilegível",
+    "timestamp": "Hoje, 16:41",
+    "acaoTomada": "Bloqueado automaticamente"
+   },
+   "first_seen": "2026-12-18T16:41:19",
+   "last_seen": "2026-12-18T16:41:19",
+   "data_limite": ""
+  },
+  {
+   "id": "cnpq-cf4b8e40",
+   "source_id": "cnpq",
+   "url_origem": "https://api.whatsapp.com/send?text=https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/chamada-publica-cnpq-N-35-2026",
+   "status": "quarantined",
+   "payload": {
+    "id": "cnpq-cf4b8e40",
+    "titulo": "Compartilhe por WhatsApp",
+    "orgao": "CNPq",
+    "connectorId": "cnpq",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+     "abaNome": "Chamadas Públicas > Abertas",
+     "check1AbaAbertos": "Confirmado na aba \"Chamadas Públicas > Abertas\"",
+     "check2VigenciaPdf": "PDF ausente ou ilegível",
+     "dataCheck": "Hoje, 16:41",
+     "hashVerificacao": "SHA256:2cab2983",
+     "motivoBloqueio": "PDF ausente ou ilegível"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ME",
+     "EPP",
+     "Média Empresa",
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Resumo não identificado automaticamente — preencher na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Campos extraídos automaticamente: conferir valores, porte e contrapartida no PDF."
+    ],
+    "linkPortal": "https://api.whatsapp.com/send?text=https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/chamada-publica-cnpq-N-35-2026",
+    "linkPdf": "https://api.whatsapp.com/send?text=https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/chamada-publica-cnpq-N-35-2026",
+    "nomeArquivoPdf": "edital.pdf",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial."
+   },
+   "quarentena": {
+    "id": "q-cnpq-cf4b8e40",
+    "orgao": "CNPq",
+    "uf": "Nacional",
+    "titulo": "Compartilhe por WhatsApp",
+    "abaVerificada": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+    "check1Status": "PASSOU",
+    "check2Status": "FALHOU",
+    "motivoBloqueio": "PDF ausente ou ilegível",
+    "timestamp": "Hoje, 16:41",
+    "acaoTomada": "Bloqueado automaticamente"
+   },
+   "first_seen": "2026-12-18T16:41:19",
+   "last_seen": "2026-12-18T16:41:19",
+   "data_limite": ""
+  },
+  {
+   "id": "cnpq-d55aa843",
+   "source_id": "cnpq",
+   "url_origem": "http://www.facebook.com/sharer.php?u=https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/chamada-publica-cnpq-N-35-2026",
+   "status": "quarantined",
+   "payload": {
+    "id": "cnpq-d55aa843",
+    "titulo": "Compartilhe por Facebook",
+    "orgao": "CNPq",
+    "connectorId": "cnpq",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+     "abaNome": "Chamadas Públicas > Abertas",
+     "check1AbaAbertos": "Confirmado na aba \"Chamadas Públicas > Abertas\"",
+     "check2VigenciaPdf": "PDF ausente ou ilegível",
+     "dataCheck": "Hoje, 16:41",
+     "hashVerificacao": "SHA256:5bb8f78b",
+     "motivoBloqueio": "PDF ausente ou ilegível"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ME",
+     "EPP",
+     "Média Empresa",
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Resumo não identificado automaticamente — preencher na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Campos extraídos automaticamente: conferir valores, porte e contrapartida no PDF."
+    ],
+    "linkPortal": "http://www.facebook.com/sharer.php?u=https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/chamada-publica-cnpq-N-35-2026",
+    "linkPdf": "http://www.facebook.com/sharer.php?u=https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/chamada-publica-cnpq-N-35-2026",
+    "nomeArquivoPdf": "edital.pdf",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial."
+   },
+   "quarentena": {
+    "id": "q-cnpq-d55aa843",
+    "orgao": "CNPq",
+    "uf": "Nacional",
+    "titulo": "Compartilhe por Facebook",
+    "abaVerificada": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+    "check1Status": "PASSOU",
+    "check2Status": "FALHOU",
+    "motivoBloqueio": "PDF ausente ou ilegível",
+    "timestamp": "Hoje, 16:41",
+    "acaoTomada": "Bloqueado automaticamente"
+   },
+   "first_seen": "2026-12-18T16:41:19",
+   "last_seen": "2026-12-18T16:41:19",
+   "data_limite": ""
+  },
+  {
+   "id": "cnpq-fab06d2a",
+   "source_id": "cnpq",
+   "url_origem": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas",
+   "status": "quarantined",
+   "payload": {
+    "id": "cnpq-fab06d2a",
+    "titulo": "Busca de Chamadas Abertas para Submissão de Propostas",
+    "orgao": "CNPq",
+    "connectorId": "cnpq",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+     "abaNome": "Chamadas Públicas > Abertas",
+     "check1AbaAbertos": "Confirmado na aba \"Chamadas Públicas > Abertas\"",
+     "check2VigenciaPdf": "Vigência não identificada no PDF (revisão manual)",
+     "dataCheck": "Hoje, 16:41",
+     "hashVerificacao": "SHA256:a5f40515",
+     "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ICT / Pesquisador"
+    ],
+    "temas": [
+     "Bioeconomia"
+    ],
+    "resumoObjetivo": "Resumo não identificado automaticamente — preencher na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Campos extraídos automaticamente: conferir valores, porte e contrapartida no PDF."
+    ],
+    "linkPortal": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas",
+    "linkPdf": "https://www.gov.br/cnpq/pt-br/acesso-a-informacao/acoes-e-programas/carta-de-servicos-06-25.pdf",
+    "nomeArquivoPdf": "carta-de-servicos-06-25.pdf",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial."
+   },
+   "quarentena": {
+    "id": "q-cnpq-fab06d2a",
+    "orgao": "CNPq",
+    "uf": "Nacional",
+    "titulo": "Busca de Chamadas Abertas para Submissão de Propostas",
+    "abaVerificada": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+    "check1Status": "PASSOU",
+    "check2Status": "FALHOU",
+    "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)",
+    "timestamp": "Hoje, 16:41",
+    "acaoTomada": "Bloqueado automaticamente"
+   },
+   "first_seen": "2026-12-18T16:41:18",
+   "last_seen": "2026-12-18T16:41:18",
+   "data_limite": ""
+  },
+  {
+   "id": "cnpq-76dc96c0",
+   "source_id": "cnpq",
+   "url_origem": "https://www.gov.br/cnpq/pt-br/assuntos/popularizacao-da-ciencia/programa-editorial",
+   "status": "quarantined",
+   "payload": {
+    "id": "cnpq-76dc96c0",
+    "titulo": "Programa Editorial",
+    "orgao": "CNPq",
+    "connectorId": "cnpq",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+     "abaNome": "Chamadas Públicas > Abertas",
+     "check1AbaAbertos": "Confirmado na aba \"Chamadas Públicas > Abertas\"",
+     "check2VigenciaPdf": "Vigência não identificada no PDF (revisão manual)",
+     "dataCheck": "Hoje, 16:41",
+     "hashVerificacao": "SHA256:e2ab9af5",
+     "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ICT / Pesquisador"
+    ],
+    "temas": [
+     "Bioeconomia"
+    ],
+    "resumoObjetivo": "Resumo não identificado automaticamente — preencher na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Campos extraídos automaticamente: conferir valores, porte e contrapartida no PDF."
+    ],
+    "linkPortal": "https://www.gov.br/cnpq/pt-br/assuntos/popularizacao-da-ciencia/programa-editorial",
+    "linkPdf": "https://www.gov.br/cnpq/pt-br/acesso-a-informacao/acoes-e-programas/carta-de-servicos-06-25.pdf",
+    "nomeArquivoPdf": "carta-de-servicos-06-25.pdf",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial."
+   },
+   "quarentena": {
+    "id": "q-cnpq-76dc96c0",
+    "orgao": "CNPq",
+    "uf": "Nacional",
+    "titulo": "Programa Editorial",
+    "abaVerificada": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+    "check1Status": "PASSOU",
+    "check2Status": "FALHOU",
+    "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)",
+    "timestamp": "Hoje, 16:41",
+    "acaoTomada": "Bloqueado automaticamente"
+   },
+   "first_seen": "2026-12-18T16:41:14",
+   "last_seen": "2026-12-18T16:41:14",
+   "data_limite": ""
+  },
+  {
+   "id": "cnpq-1a46b50d",
+   "source_id": "cnpq",
+   "url_origem": "https://www.gov.br/cnpq/pt-br/chamadas/analise-em-andamento",
+   "status": "quarantined",
+   "payload": {
+    "id": "cnpq-1a46b50d",
+    "titulo": "Chamadas em Análise",
+    "orgao": "CNPq",
+    "connectorId": "cnpq",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+     "abaNome": "Chamadas Públicas > Abertas",
+     "check1AbaAbertos": "Confirmado na aba \"Chamadas Públicas > Abertas\"",
+     "check2VigenciaPdf": "Prazo vencido em 30/09/2026",
+     "dataCheck": "Hoje, 16:41",
+     "hashVerificacao": "SHA256:b85f402c",
+     "motivoBloqueio": "Prazo vencido em 30/09/2026"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": -79,
+    "dataLimite": "2026-09-30",
+    "cronograma": [
+     {
+      "etapa": "Data Limite de Submissão de Propostas",
+      "data": "30/09/2026"
+     }
+    ],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 4925000.0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ME",
+     "ICT / Pesquisador"
+    ],
+    "temas": [
+     "Saúde"
+    ],
+    "resumoObjetivo": "social ou estatutário a pesquisa básica ou aplicada de caráter científico ou tecnológico ou o desenvolvimento de novos produtos, serviços ou processos",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Campos extraídos automaticamente: conferir valores, porte e contrapartida no PDF."
+    ],
+    "linkPortal": "https://www.gov.br/cnpq/pt-br/chamadas/analise-em-andamento",
+    "linkPdf": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-20-2026/chamada_publica_20_2026_atlanticas_2714776.pdf",
+    "nomeArquivoPdf": "chamada_publica_20_2026_atlanticas_2714776.pdf",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial."
+   },
+   "quarentena": {
+    "id": "q-cnpq-1a46b50d",
+    "orgao": "CNPq",
+    "uf": "Nacional",
+    "titulo": "Chamadas em Análise",
+    "abaVerificada": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+    "check1Status": "PASSOU",
+    "check2Status": "FALHOU",
+    "motivoBloqueio": "Prazo vencido em 30/09/2026",
+    "timestamp": "Hoje, 16:41",
+    "acaoTomada": "Bloqueado automaticamente"
+   },
+   "first_seen": "2026-12-18T16:41:11",
+   "last_seen": "2026-12-18T16:41:11",
+   "data_limite": "2026-09-30"
+  },
+  {
+   "id": "cnpq-b0eb7456",
+   "source_id": "cnpq",
+   "url_origem": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+   "status": "pending",
+   "payload": {
+    "id": "cnpq-b0eb7456",
+    "titulo": "Chamadas Abertas",
+    "orgao": "CNPq",
+    "connectorId": "cnpq",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": true,
+     "abaOficialUrl": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+     "abaNome": "Chamadas Públicas > Abertas",
+     "check1AbaAbertos": "Confirmado na aba \"Chamadas Públicas > Abertas\"",
+     "check2VigenciaPdf": "Vigência validada no PDF (submissão até 10/06/2027)",
+     "dataCheck": "Hoje, 16:41",
+     "hashVerificacao": "SHA256:a200002e",
+     "motivoBloqueio": null
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 174,
+    "dataLimite": "2027-06-10",
+    "cronograma": [
+     {
+      "etapa": "Data Limite de Submissão de Propostas",
+      "data": "10/06/2027"
+     }
+    ],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 3000000.0,
+    "exigeContrapartidaFinanceira": true,
+    "resumoContrapartida": "Exige contrapartida (conferir)",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ICT / Pesquisador"
+    ],
+    "temas": [
+     "Inteligência Artificial"
+    ],
+    "resumoObjetivo": "Apoiar projetos de pesquisa que visem contribuir significativamente para o  desenvolvimento científico e tecnológico e a inovação do País, mediante estudos para  prevenção e enfrentamento à desinformação, com foco no mapeamento empírico, no  diagnóstico normativo, na regulação e na responsabilidade social do mercado  publicitário, do marketing digital e das plataformas digitais",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Campos extraídos automaticamente: conferir valores, porte e contrapartida no PDF."
+    ],
+    "linkPortal": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+    "linkPdf": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/Chamada_35_2026.pdf",
+    "nomeArquivoPdf": "Chamada_35_2026.pdf",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial."
+   },
+   "quarentena": null,
+   "first_seen": "2026-12-18T16:41:10",
+   "last_seen": "2026-12-18T16:41:10",
+   "data_limite": "2027-06-10"
+  },
+  {
+   "id": "cnpq-a3a7b66c",
+   "source_id": "cnpq",
+   "url_origem": "https://www.gov.br/cnpq/pt-br/acesso-a-informacao/acoes-e-programas/carta-de-servicos-06-25.pdf",
+   "status": "quarantined",
+   "payload": {
+    "id": "cnpq-a3a7b66c",
+    "titulo": "Carta de Serviços",
+    "orgao": "CNPq",
+    "connectorId": "cnpq",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+     "abaNome": "Chamadas Públicas > Abertas",
+     "check1AbaAbertos": "Confirmado na aba \"Chamadas Públicas > Abertas\"",
+     "check2VigenciaPdf": "Vigência não identificada no PDF (revisão manual)",
+     "dataCheck": "Hoje, 16:41",
+     "hashVerificacao": "SHA256:90ec3a85",
+     "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ICT / Pesquisador"
+    ],
+    "temas": [
+     "Bioeconomia"
+    ],
+    "resumoObjetivo": "Resumo não identificado automaticamente — preencher na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Campos extraídos automaticamente: conferir valores, porte e contrapartida no PDF."
+    ],
+    "linkPortal": "https://www.gov.br/cnpq/pt-br/acesso-a-informacao/acoes-e-programas/carta-de-servicos-06-25.pdf",
+    "linkPdf": "https://www.gov.br/cnpq/pt-br/acesso-a-informacao/acoes-e-programas/carta-de-servicos-06-25.pdf",
+    "nomeArquivoPdf": "carta-de-servicos-06-25.pdf",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial."
+   },
+   "quarentena": {
+    "id": "q-cnpq-a3a7b66c",
+    "orgao": "CNPq",
+    "uf": "Nacional",
+    "titulo": "Carta de Serviços",
+    "abaVerificada": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+    "check1Status": "PASSOU",
+    "check2Status": "FALHOU",
+    "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)",
+    "timestamp": "Hoje, 16:41",
+    "acaoTomada": "Bloqueado automaticamente"
+   },
+   "first_seen": "2026-12-18T16:41:09",
+   "last_seen": "2026-12-18T16:41:09",
+   "data_limite": ""
+  },
+  {
+   "id": "cnpq-fafaa7e4",
+   "source_id": "cnpq",
+   "url_origem": "https://www.gov.br/cnpq/pt-br/acesso-a-informacao/acoes-e-programas/programas-financiados-pelo-fundo-de-amparo-ao-trabalhador",
+   "status": "quarantined",
+   "payload": {
+    "id": "cnpq-fafaa7e4",
+    "titulo": "Programas financiados pelo Fundo de Amparo ao Trabalhador",
+    "orgao": "CNPq",
+    "connectorId": "cnpq",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+     "abaNome": "Chamadas Públicas > Abertas",
+     "check1AbaAbertos": "Confirmado na aba \"Chamadas Públicas > Abertas\"",
+     "check2VigenciaPdf": "Vigência não identificada no PDF (revisão manual)",
+     "dataCheck": "Hoje, 16:41",
+     "hashVerificacao": "SHA256:39772eb8",
+     "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ICT / Pesquisador"
+    ],
+    "temas": [
+     "Bioeconomia"
+    ],
+    "resumoObjetivo": "Resumo não identificado automaticamente — preencher na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Campos extraídos automaticamente: conferir valores, porte e contrapartida no PDF."
+    ],
+    "linkPortal": "https://www.gov.br/cnpq/pt-br/acesso-a-informacao/acoes-e-programas/programas-financiados-pelo-fundo-de-amparo-ao-trabalhador",
+    "linkPdf": "https://www.gov.br/cnpq/pt-br/acesso-a-informacao/acoes-e-programas/carta-de-servicos-06-25.pdf",
+    "nomeArquivoPdf": "carta-de-servicos-06-25.pdf",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial."
+   },
+   "quarentena": {
+    "id": "q-cnpq-fafaa7e4",
+    "orgao": "CNPq",
+    "uf": "Nacional",
+    "titulo": "Programas financiados pelo Fundo de Amparo ao Trabalhador",
+    "abaVerificada": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+    "check1Status": "PASSOU",
+    "check2Status": "FALHOU",
+    "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)",
+    "timestamp": "Hoje, 16:41",
+    "acaoTomada": "Bloqueado automaticamente"
+   },
+   "first_seen": "2026-12-18T16:41:06",
+   "last_seen": "2026-12-18T16:41:06",
+   "data_limite": ""
+  },
+  {
+   "id": "cnpq-cc8b9631",
+   "source_id": "cnpq",
+   "url_origem": "https://www.gov.br/cnpq/pt-br/acesso-a-informacao/acoes-e-programas",
+   "status": "quarantined",
+   "payload": {
+    "id": "cnpq-cc8b9631",
+    "titulo": "Ações e Programas",
+    "orgao": "CNPq",
+    "connectorId": "cnpq",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+     "abaNome": "Chamadas Públicas > Abertas",
+     "check1AbaAbertos": "Confirmado na aba \"Chamadas Públicas > Abertas\"",
+     "check2VigenciaPdf": "Vigência não identificada no PDF (revisão manual)",
+     "dataCheck": "Hoje, 16:41",
+     "hashVerificacao": "SHA256:dd74ecb1",
+     "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ICT / Pesquisador"
+    ],
+    "temas": [
+     "Bioeconomia"
+    ],
+    "resumoObjetivo": "Resumo não identificado automaticamente — preencher na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Campos extraídos automaticamente: conferir valores, porte e contrapartida no PDF."
+    ],
+    "linkPortal": "https://www.gov.br/cnpq/pt-br/acesso-a-informacao/acoes-e-programas",
+    "linkPdf": "https://www.gov.br/cnpq/pt-br/acesso-a-informacao/acoes-e-programas/carta-de-servicos-06-25.pdf",
+    "nomeArquivoPdf": "carta-de-servicos-06-25.pdf",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial."
+   },
+   "quarentena": {
+    "id": "q-cnpq-cc8b9631",
+    "orgao": "CNPq",
+    "uf": "Nacional",
+    "titulo": "Ações e Programas",
+    "abaVerificada": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+    "check1Status": "PASSOU",
+    "check2Status": "FALHOU",
+    "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)",
+    "timestamp": "Hoje, 16:41",
+    "acaoTomada": "Bloqueado automaticamente"
+   },
+   "first_seen": "2026-12-18T16:41:02",
+   "last_seen": "2026-12-18T16:41:02",
+   "data_limite": ""
+  },
   {
    "id": "sebrae-1ac6652a",
    "source_id": "sebrae",
