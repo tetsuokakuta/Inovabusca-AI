@@ -135,9 +135,12 @@ def test_busca_pelo_buscador(tmp_path, monkeypatch):
     caminho = str(tmp_path / "e.json")
     estado.rodar(caminho, ["vale-itv"])
     d = json.load(open(caminho, encoding="utf-8"))
-    st = {e["payload"]["titulo"]: (e["status"], e["payload"].get("viaBusca")) for e in d["editais"]}
-    assert st["Chamada Vale Inovação Aberta 2027"] == ("pending", True)
-    assert st["Chamada Vale 2025"][0] == "quarantined" and len(st) == 2
+    st = {e["url_origem"]: (e["status"], e["payload"].get("viaBusca")) for e in d["editais"]}
+    assert st["https://vale.com/chamada-x"] == ("pending", True)
+    assert st["https://vale.com/chamada-velha"][0] == "quarantined" and len(st) == 2
+    # nada do texto do buscador fica gravado (termos da Brave): só o link
+    bruto = json.dumps(d, ensure_ascii=False)
+    assert "Inovação Aberta 2027" not in bruto and "startups" not in bruto and "mineração" not in bruto
     assert pedidos and "site:vale.com" in pedidos[0]
 
 def test_busca_sem_chave_registra_erro(tmp_path, monkeypatch):

@@ -101,7 +101,9 @@ def buscar(src: dict) -> list[RawItem]:
             continue
         seen.add(url)
         pdf = url if url.lower().split("?")[0].endswith(".pdf") else None
-        items.append(RawItem(src["id"], titulo, url, pdf, resumo[:600], resumo, via_busca=True))
+        # Termos da Brave: as respostas não podem ser guardadas. Título e resumo só servem
+        # para filtrar e ler o prazo agora; o que fica gravado é o link da página oficial.
+        items.append(RawItem(src["id"], titulo, url, pdf, "", resumo, via_busca=True))
         if len(items) >= src.get("max_itens", 15): break
     return items
 

@@ -55,6 +55,14 @@ def run_source(c, src: dict, today: dt.date) -> dict:
             # Achado pelo buscador: o robô não leu o regulamento. Só fica de fora se o prazo
             # lido no resumo já venceu; o resto vai à curadoria marcado para conferência manual.
             vencido = bool(f["deadline"] and f["deadline"] < today)
+            # Termos da Brave: nada do resultado (título, resumo, valores) é gravado.
+            # Fica só o link oficial e o nome da fonte; a curadoria preenche o resto.
+            host = it.url_pagina.split("//")[-1].split("/")[0]
+            p.update({"titulo": f"Possível chamada de {src['nome']} ({host}): abrir o link para conferir",
+                      "resumoObjetivo": "Encontrado pelo buscador. Abra o link oficial e preencha os dados na curadoria.",
+                      "tetoProjeto": 0, "minimoProjeto": 0, "recursoGlobal": 0, "temas": [], "trl": "Não informado",
+                      "dataLimite": "", "diasRestantes": 0, "cronograma": [], "fluxoContinuo": False,
+                      "linkPdf": it.url_pagina, "nomeArquivoPdf": ""})
             p["viaBusca"] = True
             p["pontosAtencao"] = ["Encontrado pelo buscador: o site da fonte não permite robôs ou não respondeu. "
                                   "Abra o link e confira prazo, valores e regras antes de publicar."]
