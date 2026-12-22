@@ -1,6 +1,222 @@
 {
- "atualizadoEm": "2026-12-21T18:20:54+00:00",
+ "atualizadoEm": "2026-12-22T16:23:11+00:00",
  "execucoes": [
+  {
+   "inicio": "2026-12-22T16:03:06",
+   "fim": "2026-12-22T16:23:11",
+   "resumo": {
+    "petrobras": {
+     "achados": 11,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "vale-itv": {
+     "achados": 8,
+     "novos": 1,
+     "pendentes": 1,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "boticario": {
+     "achados": 5,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "natura": {
+     "achados": 3,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "itau": {
+     "achados": 0,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "neoenergia": {
+     "achados": 13,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "basf": {
+     "achados": 3,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "gerdau": {
+     "achados": 3,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "embraer-pd": {
+     "achados": 2,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "weg-ventures": {
+     "achados": 2,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "finep": {
+     "achados": 2,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "cnpq": {
+     "achados": 15,
+     "novos": 14,
+     "pendentes": 8,
+     "bloqueados": 6,
+     "erros": 0
+    },
+    "capes": {
+     "achados": 15,
+     "novos": 14,
+     "pendentes": 9,
+     "bloqueados": 5,
+     "erros": 0
+    },
+    "embrapii": {
+     "achados": 15,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "bndes": {
+     "achados": 8,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "sict-rs": {
+     "achados": 2,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "sde-sp": {
+     "achados": 15,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "sede-mg": {
+     "achados": 3,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "sedecti-rj": {
+     "achados": 15,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "sde-ba": {
+     "achados": 15,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "secti-pe": {
+     "achados": 1,
+     "novos": 1,
+     "pendentes": 1,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "sict-pr": {
+     "achados": 15,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "fapergs": {
+     "achados": 9,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "fapesp": {
+     "achados": 15,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "faperj": {
+     "achados": 15,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "fapemig": {
+     "achados": 13,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "fapesp-eventos": {
+     "achados": 1,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "fapesc": {
+     "achados": 7,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "confap": {
+     "achados": 9,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "sebrae": {
+     "achados": 5,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    }
+   }
+  },
   {
    "inicio": "2026-12-21T18:05:31",
    "fim": "2026-12-21T18:20:54",
@@ -1168,214 +1384,2075 @@
    "id": "basf",
    "nome": "BASF AgroStart & P&D",
    "ativo": true,
-   "ultima_sync": "2026-12-21T18:05:55",
+   "ultima_sync": "2026-12-22T16:03:30",
    "ultimo_erro": null
   },
   {
    "id": "bndes",
    "nome": "BNDES",
    "ativo": true,
-   "ultima_sync": "2026-12-21T18:07:50",
+   "ultima_sync": "2026-12-22T16:10:29",
    "ultimo_erro": null
   },
   {
    "id": "boticario",
    "nome": "Grupo Boticário / Fundação",
    "ativo": true,
-   "ultima_sync": "2026-12-21T18:05:48",
+   "ultima_sync": "2026-12-22T16:03:24",
    "ultimo_erro": null
   },
   {
    "id": "capes",
    "nome": "CAPES",
    "ativo": true,
-   "ultima_sync": "2026-12-21T18:06:59",
+   "ultima_sync": "2026-12-22T16:09:47",
    "ultimo_erro": null
   },
   {
    "id": "cnpq",
    "nome": "CNPq",
    "ativo": true,
-   "ultima_sync": "2026-12-21T18:06:26",
+   "ultima_sync": "2026-12-22T16:06:02",
    "ultimo_erro": null
   },
   {
    "id": "confap",
    "nome": "CONFAP (Chamadas Nacionais)",
    "ativo": true,
-   "ultima_sync": "2026-12-21T18:17:42",
+   "ultima_sync": "2026-12-22T16:22:50",
    "ultimo_erro": null
   },
   {
    "id": "embraer-pd",
    "nome": "Embraer Open Innovation / P&D",
    "ativo": true,
-   "ultima_sync": "2026-12-21T18:05:58",
+   "ultima_sync": "2026-12-22T16:03:33",
    "ultimo_erro": null
   },
   {
    "id": "embrapii",
    "nome": "Embrapii",
    "ativo": true,
-   "ultima_sync": "2026-12-21T18:07:28",
+   "ultima_sync": "2026-12-22T16:10:12",
    "ultimo_erro": null
   },
   {
    "id": "fapemig",
    "nome": "FAPEMIG",
    "ativo": true,
-   "ultima_sync": "2026-12-21T18:16:55",
+   "ultima_sync": "2026-12-22T16:22:08",
    "ultimo_erro": null
   },
   {
    "id": "fapergs",
    "nome": "FAPERGS",
    "ativo": true,
-   "ultima_sync": "2026-12-21T18:11:50",
-   "ultimo_erro": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://fapergs.rs.gov.br/abertos\", waiting until \"networkidle\"\n"
+   "ultima_sync": "2026-12-22T16:17:47",
+   "ultimo_erro": null
   },
   {
    "id": "faperj",
    "nome": "FAPERJ",
    "ativo": true,
-   "ultima_sync": "2026-12-21T18:15:40",
+   "ultima_sync": "2026-12-22T16:21:13",
    "ultimo_erro": null
   },
   {
    "id": "fapesc",
    "nome": "FAPESC",
    "ativo": true,
-   "ultima_sync": "2026-12-21T18:17:13",
+   "ultima_sync": "2026-12-22T16:22:25",
    "ultimo_erro": null
   },
   {
    "id": "fapesp",
    "nome": "FAPESP",
    "ativo": true,
-   "ultima_sync": "2026-12-21T18:15:31",
+   "ultima_sync": "2026-12-22T16:21:07",
    "ultimo_erro": null
   },
   {
    "id": "fapesp-eventos",
    "nome": "FAPESP",
    "ativo": true,
-   "ultima_sync": "2026-12-21T18:16:57",
+   "ultima_sync": "2026-12-22T16:22:09",
    "ultimo_erro": null
   },
   {
    "id": "finep",
    "nome": "FINEP",
    "ativo": true,
-   "ultima_sync": "2026-12-21T18:06:04",
+   "ultima_sync": "2026-12-22T16:03:39",
    "ultimo_erro": null
   },
   {
    "id": "gerdau",
    "nome": "Gerdau Next & Open Innovation",
    "ativo": true,
-   "ultima_sync": "2026-12-21T18:05:56",
+   "ultima_sync": "2026-12-22T16:03:31",
    "ultimo_erro": null
   },
   {
    "id": "itau",
    "nome": "Itaú Unibanco & Cubo P&D",
    "ativo": true,
-   "ultima_sync": "2026-12-21T18:05:51",
+   "ultima_sync": "2026-12-22T16:03:26",
    "ultimo_erro": null
   },
   {
    "id": "natura",
    "nome": "Natura Campus",
    "ativo": true,
-   "ultima_sync": "2026-12-21T18:05:50",
+   "ultima_sync": "2026-12-22T16:03:25",
    "ultimo_erro": null
   },
   {
    "id": "neoenergia",
    "nome": "Neoenergia / Iberdrola (P&D ANEEL)",
    "ativo": true,
-   "ultima_sync": "2026-12-21T18:05:53",
+   "ultima_sync": "2026-12-22T16:03:28",
    "ultimo_erro": null
   },
   {
    "id": "petrobras",
    "nome": "Petrobras Conexões para Inovação",
    "ativo": true,
-   "ultima_sync": "2026-12-21T18:05:45",
+   "ultima_sync": "2026-12-22T16:03:20",
    "ultimo_erro": null
   },
   {
    "id": "sde-ba",
    "nome": "SDE-BA",
    "ativo": true,
-   "ultima_sync": "2026-12-21T18:10:43",
+   "ultima_sync": "2026-12-22T16:12:53",
    "ultimo_erro": null
   },
   {
    "id": "sde-sp",
    "nome": "SDE-SP",
    "ativo": true,
-   "ultima_sync": "2026-12-21T18:09:41",
+   "ultima_sync": "2026-12-22T16:12:11",
    "ultimo_erro": null
   },
   {
    "id": "sebrae",
    "nome": "Sebrae / SENAI",
    "ativo": true,
-   "ultima_sync": "2026-12-21T18:20:54",
+   "ultima_sync": "2026-12-22T16:23:11",
    "ultimo_erro": null
   },
   {
    "id": "secti-pe",
    "nome": "SECTI-PE",
    "ativo": true,
-   "ultima_sync": "2026-12-21T18:10:45",
+   "ultima_sync": "2026-12-22T16:16:17",
    "ultimo_erro": null
   },
   {
    "id": "sede-mg",
    "nome": "SEDE-MG",
    "ativo": true,
-   "ultima_sync": "2026-12-21T18:09:57",
+   "ultima_sync": "2026-12-22T16:12:22",
    "ultimo_erro": null
   },
   {
    "id": "sedecti-rj",
    "nome": "SEDECTI-RJ",
    "ativo": true,
-   "ultima_sync": "2026-12-21T18:10:29",
+   "ultima_sync": "2026-12-22T16:12:49",
    "ultimo_erro": null
   },
   {
    "id": "sict-pr",
    "nome": "SICT-PR",
    "ativo": true,
-   "ultima_sync": "2026-12-21T18:11:03",
+   "ultima_sync": "2026-12-22T16:16:25",
    "ultimo_erro": null
   },
   {
    "id": "sict-rs",
    "nome": "SICT-RS",
    "ativo": true,
-   "ultima_sync": "2026-12-21T18:08:03",
+   "ultima_sync": "2026-12-22T16:10:39",
    "ultimo_erro": null
   },
   {
    "id": "vale-itv",
    "nome": "Vale Ventures & ITV",
    "ativo": true,
-   "ultima_sync": "2026-12-21T18:05:47",
+   "ultima_sync": "2026-12-22T16:03:22",
    "ultimo_erro": null
   },
   {
    "id": "weg-ventures",
    "nome": "Weg Ventures / P&D Industrial",
    "ativo": true,
-   "ultima_sync": "2026-12-21T18:06:00",
+   "ultima_sync": "2026-12-22T16:03:35",
    "ultimo_erro": null
   }
  ],
  "editais": [
+  {
+   "id": "secti-pe-50cbc932",
+   "source_id": "secti-pe",
+   "url_origem": "https://prouni.secti.pe.gov.br/Documents/PROUNI_EDITAL_2026.2.pdf",
+   "status": "pending",
+   "payload": {
+    "id": "secti-pe-50cbc932",
+    "titulo": "Possível chamada de SECTI-PE (prouni.secti.pe.gov.br): abrir o link para conferir",
+    "orgao": "SECTI-PE",
+    "connectorId": "secti-pe",
+    "uf": "PE",
+    "esfera": "Estadual - Secretarias de Desenvolvimento",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.secti.pe.gov.br/editais",
+     "abaNome": "Editais > Editais Abertos",
+     "check1AbaAbertos": "Confirmado na aba \"Editais > Editais Abertos\"",
+     "check2VigenciaPdf": "PDF ausente ou ilegível",
+     "dataCheck": "Hoje, 16:16",
+     "hashVerificacao": "SHA256:1d1816ee",
+     "motivoBloqueio": "PDF ausente ou ilegível"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Encontrado pelo buscador. Abra o link oficial e preencha os dados na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Encontrado pelo buscador: o site da fonte não permite robôs ou não respondeu. Abra o link e confira prazo, valores e regras antes de publicar."
+    ],
+    "linkPortal": "https://prouni.secti.pe.gov.br/Documents/PROUNI_EDITAL_2026.2.pdf",
+    "linkPdf": "https://prouni.secti.pe.gov.br/Documents/PROUNI_EDITAL_2026.2.pdf",
+    "nomeArquivoPdf": "",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial.",
+    "viaBusca": true
+   },
+   "quarentena": null,
+   "first_seen": "2026-12-22T16:16:17",
+   "last_seen": "2026-12-22T16:16:17",
+   "data_limite": ""
+  },
+  {
+   "id": "capes-54e6786d",
+   "source_id": "capes",
+   "url_origem": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/15052026_Edital_2821031_SEI_2819915_Edital_18_2026.pdf",
+   "status": "quarantined",
+   "payload": {
+    "id": "capes-54e6786d",
+    "titulo": "Possível chamada de CAPES (www.gov.br): abrir o link para conferir",
+    "orgao": "CAPES",
+    "connectorId": "capes",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+     "abaNome": "Editais e Chamadas > Editais Abertos",
+     "check1AbaAbertos": "Confirmado na aba \"Editais e Chamadas > Editais Abertos\"",
+     "check2VigenciaPdf": "Prazo vencido em 03/07/2026",
+     "dataCheck": "Hoje, 16:09",
+     "hashVerificacao": "SHA256:e9dd5221",
+     "motivoBloqueio": "Prazo vencido em 03/07/2026"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ME",
+     "EPP",
+     "Média Empresa",
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Encontrado pelo buscador. Abra o link oficial e preencha os dados na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Encontrado pelo buscador: o site da fonte não permite robôs ou não respondeu. Abra o link e confira prazo, valores e regras antes de publicar."
+    ],
+    "linkPortal": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/15052026_Edital_2821031_SEI_2819915_Edital_18_2026.pdf",
+    "linkPdf": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/15052026_Edital_2821031_SEI_2819915_Edital_18_2026.pdf",
+    "nomeArquivoPdf": "",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial.",
+    "viaBusca": true
+   },
+   "quarentena": {
+    "id": "q-capes-54e6786d",
+    "orgao": "CAPES",
+    "uf": "Nacional",
+    "titulo": "Possível chamada de CAPES (www.gov.br): abrir o link para conferir",
+    "abaVerificada": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+    "check1Status": "PASSOU",
+    "check2Status": "FALHOU",
+    "motivoBloqueio": "Prazo vencido em 03/07/2026",
+    "timestamp": "Hoje, 16:09",
+    "acaoTomada": "Bloqueado automaticamente"
+   },
+   "first_seen": "2026-12-22T16:09:47",
+   "last_seen": "2026-12-22T16:09:47",
+   "data_limite": ""
+  },
+  {
+   "id": "capes-401da17c",
+   "source_id": "capes",
+   "url_origem": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2886643_sei_2886062_edital_n___25_2026.pdf/@@display-file/file",
+   "status": "quarantined",
+   "payload": {
+    "id": "capes-401da17c",
+    "titulo": "Possível chamada de CAPES (www.gov.br): abrir o link para conferir",
+    "orgao": "CAPES",
+    "connectorId": "capes",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "Apoio a Eventos Científicos",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+     "abaNome": "Editais e Chamadas > Editais Abertos",
+     "check1AbaAbertos": "Confirmado na aba \"Editais e Chamadas > Editais Abertos\"",
+     "check2VigenciaPdf": "Prazo vencido em 20/10/2026",
+     "dataCheck": "Hoje, 16:08",
+     "hashVerificacao": "SHA256:51c9ecb8",
+     "motivoBloqueio": "Prazo vencido em 20/10/2026"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Encontrado pelo buscador. Abra o link oficial e preencha os dados na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Encontrado pelo buscador: o site da fonte não permite robôs ou não respondeu. Abra o link e confira prazo, valores e regras antes de publicar."
+    ],
+    "linkPortal": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2886643_sei_2886062_edital_n___25_2026.pdf/@@display-file/file",
+    "linkPdf": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2886643_sei_2886062_edital_n___25_2026.pdf/@@display-file/file",
+    "nomeArquivoPdf": "",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial.",
+    "viaBusca": true
+   },
+   "quarentena": {
+    "id": "q-capes-401da17c",
+    "orgao": "CAPES",
+    "uf": "Nacional",
+    "titulo": "Possível chamada de CAPES (www.gov.br): abrir o link para conferir",
+    "abaVerificada": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+    "check1Status": "PASSOU",
+    "check2Status": "FALHOU",
+    "motivoBloqueio": "Prazo vencido em 20/10/2026",
+    "timestamp": "Hoje, 16:08",
+    "acaoTomada": "Bloqueado automaticamente"
+   },
+   "first_seen": "2026-12-22T16:08:47",
+   "last_seen": "2026-12-22T16:08:47",
+   "data_limite": ""
+  },
+  {
+   "id": "capes-706efff4",
+   "source_id": "capes",
+   "url_origem": "https://www.gov.br/capes/pt-br/assuntos/noticias/publicado-edital-do-pe-de-meia-licenciaturas-2026",
+   "status": "pending",
+   "payload": {
+    "id": "capes-706efff4",
+    "titulo": "Possível chamada de CAPES (www.gov.br): abrir o link para conferir",
+    "orgao": "CAPES",
+    "connectorId": "capes",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+     "abaNome": "Editais e Chamadas > Editais Abertos",
+     "check1AbaAbertos": "Confirmado na aba \"Editais e Chamadas > Editais Abertos\"",
+     "check2VigenciaPdf": "Vigência não identificada no PDF (revisão manual)",
+     "dataCheck": "Hoje, 16:08",
+     "hashVerificacao": "SHA256:e9df26c6",
+     "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ME",
+     "EPP",
+     "Média Empresa",
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Encontrado pelo buscador. Abra o link oficial e preencha os dados na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Encontrado pelo buscador: o site da fonte não permite robôs ou não respondeu. Abra o link e confira prazo, valores e regras antes de publicar."
+    ],
+    "linkPortal": "https://www.gov.br/capes/pt-br/assuntos/noticias/publicado-edital-do-pe-de-meia-licenciaturas-2026",
+    "linkPdf": "https://www.gov.br/capes/pt-br/assuntos/noticias/publicado-edital-do-pe-de-meia-licenciaturas-2026",
+    "nomeArquivoPdf": "",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial.",
+    "viaBusca": true
+   },
+   "quarentena": null,
+   "first_seen": "2026-12-22T16:08:47",
+   "last_seen": "2026-12-22T16:08:47",
+   "data_limite": ""
+  },
+  {
+   "id": "capes-79c46a38",
+   "source_id": "capes",
+   "url_origem": "https://www.gov.br/capes/pt-br/assuntos/noticias-defeso-eleitoral/programa-abre-inscricoes-para-fortalecer-pesquisa-e-pos-graduacao-no-nordeste",
+   "status": "quarantined",
+   "payload": {
+    "id": "capes-79c46a38",
+    "titulo": "Possível chamada de CAPES (www.gov.br): abrir o link para conferir",
+    "orgao": "CAPES",
+    "connectorId": "capes",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+     "abaNome": "Editais e Chamadas > Editais Abertos",
+     "check1AbaAbertos": "Confirmado na aba \"Editais e Chamadas > Editais Abertos\"",
+     "check2VigenciaPdf": "Prazo vencido em 03/08/2026",
+     "dataCheck": "Hoje, 16:08",
+     "hashVerificacao": "SHA256:b93ad28e",
+     "motivoBloqueio": "Prazo vencido em 03/08/2026"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ME",
+     "EPP",
+     "Média Empresa",
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Encontrado pelo buscador. Abra o link oficial e preencha os dados na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Encontrado pelo buscador: o site da fonte não permite robôs ou não respondeu. Abra o link e confira prazo, valores e regras antes de publicar."
+    ],
+    "linkPortal": "https://www.gov.br/capes/pt-br/assuntos/noticias-defeso-eleitoral/programa-abre-inscricoes-para-fortalecer-pesquisa-e-pos-graduacao-no-nordeste",
+    "linkPdf": "https://www.gov.br/capes/pt-br/assuntos/noticias-defeso-eleitoral/programa-abre-inscricoes-para-fortalecer-pesquisa-e-pos-graduacao-no-nordeste",
+    "nomeArquivoPdf": "",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial.",
+    "viaBusca": true
+   },
+   "quarentena": {
+    "id": "q-capes-79c46a38",
+    "orgao": "CAPES",
+    "uf": "Nacional",
+    "titulo": "Possível chamada de CAPES (www.gov.br): abrir o link para conferir",
+    "abaVerificada": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+    "check1Status": "PASSOU",
+    "check2Status": "FALHOU",
+    "motivoBloqueio": "Prazo vencido em 03/08/2026",
+    "timestamp": "Hoje, 16:08",
+    "acaoTomada": "Bloqueado automaticamente"
+   },
+   "first_seen": "2026-12-22T16:08:47",
+   "last_seen": "2026-12-22T16:08:47",
+   "data_limite": ""
+  },
+  {
+   "id": "capes-ecd642e1",
+   "source_id": "capes",
+   "url_origem": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/21012026_SEI_2755273_Edital_3_2026.pdf",
+   "status": "pending",
+   "payload": {
+    "id": "capes-ecd642e1",
+    "titulo": "Possível chamada de CAPES (www.gov.br): abrir o link para conferir",
+    "orgao": "CAPES",
+    "connectorId": "capes",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+     "abaNome": "Editais e Chamadas > Editais Abertos",
+     "check1AbaAbertos": "Confirmado na aba \"Editais e Chamadas > Editais Abertos\"",
+     "check2VigenciaPdf": "PDF ausente ou ilegível",
+     "dataCheck": "Hoje, 16:08",
+     "hashVerificacao": "SHA256:20c419f1",
+     "motivoBloqueio": "PDF ausente ou ilegível"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ME",
+     "EPP",
+     "Média Empresa",
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Encontrado pelo buscador. Abra o link oficial e preencha os dados na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Encontrado pelo buscador: o site da fonte não permite robôs ou não respondeu. Abra o link e confira prazo, valores e regras antes de publicar."
+    ],
+    "linkPortal": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/21012026_SEI_2755273_Edital_3_2026.pdf",
+    "linkPdf": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/21012026_SEI_2755273_Edital_3_2026.pdf",
+    "nomeArquivoPdf": "",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial.",
+    "viaBusca": true
+   },
+   "quarentena": null,
+   "first_seen": "2026-12-22T16:08:47",
+   "last_seen": "2026-12-22T16:08:47",
+   "data_limite": ""
+  },
+  {
+   "id": "capes-3b5842be",
+   "source_id": "capes",
+   "url_origem": "https://www.gov.br/capes/pt-br/assuntos/noticias/abertas-inscricoes-para-parceria-com-a-franca-em-engenharia",
+   "status": "pending",
+   "payload": {
+    "id": "capes-3b5842be",
+    "titulo": "Possível chamada de CAPES (www.gov.br): abrir o link para conferir",
+    "orgao": "CAPES",
+    "connectorId": "capes",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+     "abaNome": "Editais e Chamadas > Editais Abertos",
+     "check1AbaAbertos": "Confirmado na aba \"Editais e Chamadas > Editais Abertos\"",
+     "check2VigenciaPdf": "Vigência não identificada no PDF (revisão manual)",
+     "dataCheck": "Hoje, 16:07",
+     "hashVerificacao": "SHA256:27852aa4",
+     "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ME",
+     "EPP",
+     "Média Empresa",
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Encontrado pelo buscador. Abra o link oficial e preencha os dados na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Encontrado pelo buscador: o site da fonte não permite robôs ou não respondeu. Abra o link e confira prazo, valores e regras antes de publicar."
+    ],
+    "linkPortal": "https://www.gov.br/capes/pt-br/assuntos/noticias/abertas-inscricoes-para-parceria-com-a-franca-em-engenharia",
+    "linkPdf": "https://www.gov.br/capes/pt-br/assuntos/noticias/abertas-inscricoes-para-parceria-com-a-franca-em-engenharia",
+    "nomeArquivoPdf": "",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial.",
+    "viaBusca": true
+   },
+   "quarentena": null,
+   "first_seen": "2026-12-22T16:07:46",
+   "last_seen": "2026-12-22T16:07:46",
+   "data_limite": ""
+  },
+  {
+   "id": "capes-5bca07fd",
+   "source_id": "capes",
+   "url_origem": "https://www.gov.br/capes/pt-br/assuntos/noticias/edital-seleciona-propostas-de-eventos-voltados-a-formacao-de-professores",
+   "status": "pending",
+   "payload": {
+    "id": "capes-5bca07fd",
+    "titulo": "Possível chamada de CAPES (www.gov.br): abrir o link para conferir",
+    "orgao": "CAPES",
+    "connectorId": "capes",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+     "abaNome": "Editais e Chamadas > Editais Abertos",
+     "check1AbaAbertos": "Confirmado na aba \"Editais e Chamadas > Editais Abertos\"",
+     "check2VigenciaPdf": "Vigência não identificada no PDF (revisão manual)",
+     "dataCheck": "Hoje, 16:07",
+     "hashVerificacao": "SHA256:d9226b66",
+     "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ME",
+     "EPP",
+     "Média Empresa",
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Encontrado pelo buscador. Abra o link oficial e preencha os dados na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Encontrado pelo buscador: o site da fonte não permite robôs ou não respondeu. Abra o link e confira prazo, valores e regras antes de publicar."
+    ],
+    "linkPortal": "https://www.gov.br/capes/pt-br/assuntos/noticias/edital-seleciona-propostas-de-eventos-voltados-a-formacao-de-professores",
+    "linkPdf": "https://www.gov.br/capes/pt-br/assuntos/noticias/edital-seleciona-propostas-de-eventos-voltados-a-formacao-de-professores",
+    "nomeArquivoPdf": "",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial.",
+    "viaBusca": true
+   },
+   "quarentena": null,
+   "first_seen": "2026-12-22T16:07:46",
+   "last_seen": "2026-12-22T16:07:46",
+   "data_limite": ""
+  },
+  {
+   "id": "capes-5f6949c3",
+   "source_id": "capes",
+   "url_origem": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/copy_of_13052026_Edital_2819298_SEI_2819065_Edital_17_2026.pdf/@@display-file/file",
+   "status": "pending",
+   "payload": {
+    "id": "capes-5f6949c3",
+    "titulo": "Possível chamada de CAPES (www.gov.br): abrir o link para conferir",
+    "orgao": "CAPES",
+    "connectorId": "capes",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": true,
+     "abaOficialUrl": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+     "abaNome": "Editais e Chamadas > Editais Abertos",
+     "check1AbaAbertos": "Confirmado na aba \"Editais e Chamadas > Editais Abertos\"",
+     "check2VigenciaPdf": "Vigência validada no PDF (submissão até 25/06/2027)",
+     "dataCheck": "Hoje, 16:07",
+     "hashVerificacao": "SHA256:5d1f87bc",
+     "motivoBloqueio": null
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ME",
+     "EPP",
+     "Média Empresa",
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Encontrado pelo buscador. Abra o link oficial e preencha os dados na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Encontrado pelo buscador: o site da fonte não permite robôs ou não respondeu. Abra o link e confira prazo, valores e regras antes de publicar."
+    ],
+    "linkPortal": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/copy_of_13052026_Edital_2819298_SEI_2819065_Edital_17_2026.pdf/@@display-file/file",
+    "linkPdf": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/copy_of_13052026_Edital_2819298_SEI_2819065_Edital_17_2026.pdf/@@display-file/file",
+    "nomeArquivoPdf": "",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial.",
+    "viaBusca": true
+   },
+   "quarentena": null,
+   "first_seen": "2026-12-22T16:07:46",
+   "last_seen": "2026-12-22T16:07:46",
+   "data_limite": ""
+  },
+  {
+   "id": "capes-768695a2",
+   "source_id": "capes",
+   "url_origem": "https://www.gov.br/capes/pt-br/assuntos/noticias-defeso-eleitoral/edital-aberto-para-programa-de-doutorado-sanduiche-nos-estados-unidos",
+   "status": "pending",
+   "payload": {
+    "id": "capes-768695a2",
+    "titulo": "Possível chamada de CAPES (www.gov.br): abrir o link para conferir",
+    "orgao": "CAPES",
+    "connectorId": "capes",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+     "abaNome": "Editais e Chamadas > Editais Abertos",
+     "check1AbaAbertos": "Confirmado na aba \"Editais e Chamadas > Editais Abertos\"",
+     "check2VigenciaPdf": "PDF ausente ou ilegível",
+     "dataCheck": "Hoje, 16:07",
+     "hashVerificacao": "SHA256:8f0258bf",
+     "motivoBloqueio": "PDF ausente ou ilegível"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ME",
+     "EPP",
+     "Média Empresa",
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Encontrado pelo buscador. Abra o link oficial e preencha os dados na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Encontrado pelo buscador: o site da fonte não permite robôs ou não respondeu. Abra o link e confira prazo, valores e regras antes de publicar."
+    ],
+    "linkPortal": "https://www.gov.br/capes/pt-br/assuntos/noticias-defeso-eleitoral/edital-aberto-para-programa-de-doutorado-sanduiche-nos-estados-unidos",
+    "linkPdf": "https://www.gov.br/capes/pt-br/assuntos/noticias-defeso-eleitoral/edital-aberto-para-programa-de-doutorado-sanduiche-nos-estados-unidos",
+    "nomeArquivoPdf": "",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial.",
+    "viaBusca": true
+   },
+   "quarentena": null,
+   "first_seen": "2026-12-22T16:07:46",
+   "last_seen": "2026-12-22T16:07:46",
+   "data_limite": ""
+  },
+  {
+   "id": "capes-770a1195",
+   "source_id": "capes",
+   "url_origem": "http://www.gov.br/capes/pt-br/assuntos/noticias-defeso-eleitoral/abertas-as-inscricoes-para-propostas-de-novos-cursos-de-mestrado-e-doutorado",
+   "status": "quarantined",
+   "payload": {
+    "id": "capes-770a1195",
+    "titulo": "Possível chamada de CAPES (www.gov.br): abrir o link para conferir",
+    "orgao": "CAPES",
+    "connectorId": "capes",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+     "abaNome": "Editais e Chamadas > Editais Abertos",
+     "check1AbaAbertos": "Confirmado na aba \"Editais e Chamadas > Editais Abertos\"",
+     "check2VigenciaPdf": "Prazo vencido em 18/12/2026",
+     "dataCheck": "Hoje, 16:07",
+     "hashVerificacao": "SHA256:1f19e511",
+     "motivoBloqueio": "Prazo vencido em 18/12/2026"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ME",
+     "EPP",
+     "Média Empresa",
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Encontrado pelo buscador. Abra o link oficial e preencha os dados na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Encontrado pelo buscador: o site da fonte não permite robôs ou não respondeu. Abra o link e confira prazo, valores e regras antes de publicar."
+    ],
+    "linkPortal": "http://www.gov.br/capes/pt-br/assuntos/noticias-defeso-eleitoral/abertas-as-inscricoes-para-propostas-de-novos-cursos-de-mestrado-e-doutorado",
+    "linkPdf": "http://www.gov.br/capes/pt-br/assuntos/noticias-defeso-eleitoral/abertas-as-inscricoes-para-propostas-de-novos-cursos-de-mestrado-e-doutorado",
+    "nomeArquivoPdf": "",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial.",
+    "viaBusca": true
+   },
+   "quarentena": {
+    "id": "q-capes-770a1195",
+    "orgao": "CAPES",
+    "uf": "Nacional",
+    "titulo": "Possível chamada de CAPES (www.gov.br): abrir o link para conferir",
+    "abaVerificada": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+    "check1Status": "PASSOU",
+    "check2Status": "FALHOU",
+    "motivoBloqueio": "Prazo vencido em 18/12/2026",
+    "timestamp": "Hoje, 16:07",
+    "acaoTomada": "Bloqueado automaticamente"
+   },
+   "first_seen": "2026-12-22T16:07:46",
+   "last_seen": "2026-12-22T16:07:46",
+   "data_limite": ""
+  },
+  {
+   "id": "capes-9e6778d4",
+   "source_id": "capes",
+   "url_origem": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/documentos/edital-fapergs.pdf/@@display-file/file",
+   "status": "pending",
+   "payload": {
+    "id": "capes-9e6778d4",
+    "titulo": "Possível chamada de CAPES (www.gov.br): abrir o link para conferir",
+    "orgao": "CAPES",
+    "connectorId": "capes",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+     "abaNome": "Editais e Chamadas > Editais Abertos",
+     "check1AbaAbertos": "Confirmado na aba \"Editais e Chamadas > Editais Abertos\"",
+     "check2VigenciaPdf": "Vigência não identificada no PDF (revisão manual)",
+     "dataCheck": "Hoje, 16:07",
+     "hashVerificacao": "SHA256:ee5befe7",
+     "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ME",
+     "EPP",
+     "Média Empresa",
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Encontrado pelo buscador. Abra o link oficial e preencha os dados na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Encontrado pelo buscador: o site da fonte não permite robôs ou não respondeu. Abra o link e confira prazo, valores e regras antes de publicar."
+    ],
+    "linkPortal": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/documentos/edital-fapergs.pdf/@@display-file/file",
+    "linkPdf": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/documentos/edital-fapergs.pdf/@@display-file/file",
+    "nomeArquivoPdf": "",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial.",
+    "viaBusca": true
+   },
+   "quarentena": null,
+   "first_seen": "2026-12-22T16:07:46",
+   "last_seen": "2026-12-22T16:07:46",
+   "data_limite": ""
+  },
+  {
+   "id": "capes-e253d449",
+   "source_id": "capes",
+   "url_origem": "https://www.gov.br/capes/pt-br/assuntos/noticias-defeso-eleitoral/abertas-as-inscricoes-para-apoio-a-eventos-cientificos-em-2027",
+   "status": "pending",
+   "payload": {
+    "id": "capes-e253d449",
+    "titulo": "Possível chamada de CAPES (www.gov.br): abrir o link para conferir",
+    "orgao": "CAPES",
+    "connectorId": "capes",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "Apoio a Eventos Científicos",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+     "abaNome": "Editais e Chamadas > Editais Abertos",
+     "check1AbaAbertos": "Confirmado na aba \"Editais e Chamadas > Editais Abertos\"",
+     "check2VigenciaPdf": "Vigência não identificada no PDF (revisão manual)",
+     "dataCheck": "Hoje, 16:07",
+     "hashVerificacao": "SHA256:df292410",
+     "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Encontrado pelo buscador. Abra o link oficial e preencha os dados na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Encontrado pelo buscador: o site da fonte não permite robôs ou não respondeu. Abra o link e confira prazo, valores e regras antes de publicar."
+    ],
+    "linkPortal": "https://www.gov.br/capes/pt-br/assuntos/noticias-defeso-eleitoral/abertas-as-inscricoes-para-apoio-a-eventos-cientificos-em-2027",
+    "linkPdf": "https://www.gov.br/capes/pt-br/assuntos/noticias-defeso-eleitoral/abertas-as-inscricoes-para-apoio-a-eventos-cientificos-em-2027",
+    "nomeArquivoPdf": "",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial.",
+    "viaBusca": true
+   },
+   "quarentena": null,
+   "first_seen": "2026-12-22T16:07:46",
+   "last_seen": "2026-12-22T16:07:46",
+   "data_limite": ""
+  },
+  {
+   "id": "capes-f79e3412",
+   "source_id": "capes",
+   "url_origem": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2904194_sei_2903303_edital_conjunto_26_2026.pdf/@@display-file/file",
+   "status": "pending",
+   "payload": {
+    "id": "capes-f79e3412",
+    "titulo": "Possível chamada de CAPES (www.gov.br): abrir o link para conferir",
+    "orgao": "CAPES",
+    "connectorId": "capes",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+     "abaNome": "Editais e Chamadas > Editais Abertos",
+     "check1AbaAbertos": "Confirmado na aba \"Editais e Chamadas > Editais Abertos\"",
+     "check2VigenciaPdf": "Vigência não identificada no PDF (revisão manual)",
+     "dataCheck": "Hoje, 16:07",
+     "hashVerificacao": "SHA256:e7d51c2c",
+     "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ME",
+     "EPP",
+     "Média Empresa",
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Encontrado pelo buscador. Abra o link oficial e preencha os dados na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Encontrado pelo buscador: o site da fonte não permite robôs ou não respondeu. Abra o link e confira prazo, valores e regras antes de publicar."
+    ],
+    "linkPortal": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2904194_sei_2903303_edital_conjunto_26_2026.pdf/@@display-file/file",
+    "linkPdf": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2904194_sei_2903303_edital_conjunto_26_2026.pdf/@@display-file/file",
+    "nomeArquivoPdf": "",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial.",
+    "viaBusca": true
+   },
+   "quarentena": null,
+   "first_seen": "2026-12-22T16:07:46",
+   "last_seen": "2026-12-22T16:07:46",
+   "data_limite": ""
+  },
+  {
+   "id": "capes-ffc849d4",
+   "source_id": "capes",
+   "url_origem": "https://www.gov.br/capes/pt-br/assuntos/noticias/brazil-conference-2027-selecionara-quatro-pesquisadores-brasileiros-para-apresentar-trabalhos-em-harvard-e-no-mit",
+   "status": "quarantined",
+   "payload": {
+    "id": "capes-ffc849d4",
+    "titulo": "Possível chamada de CAPES (www.gov.br): abrir o link para conferir",
+    "orgao": "CAPES",
+    "connectorId": "capes",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+     "abaNome": "Editais e Chamadas > Editais Abertos",
+     "check1AbaAbertos": "Confirmado na aba \"Editais e Chamadas > Editais Abertos\"",
+     "check2VigenciaPdf": "Prazo vencido em 12/11/2026",
+     "dataCheck": "Hoje, 16:07",
+     "hashVerificacao": "SHA256:d663610c",
+     "motivoBloqueio": "Prazo vencido em 12/11/2026"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Encontrado pelo buscador. Abra o link oficial e preencha os dados na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Encontrado pelo buscador: o site da fonte não permite robôs ou não respondeu. Abra o link e confira prazo, valores e regras antes de publicar."
+    ],
+    "linkPortal": "https://www.gov.br/capes/pt-br/assuntos/noticias/brazil-conference-2027-selecionara-quatro-pesquisadores-brasileiros-para-apresentar-trabalhos-em-harvard-e-no-mit",
+    "linkPdf": "https://www.gov.br/capes/pt-br/assuntos/noticias/brazil-conference-2027-selecionara-quatro-pesquisadores-brasileiros-para-apresentar-trabalhos-em-harvard-e-no-mit",
+    "nomeArquivoPdf": "",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial.",
+    "viaBusca": true
+   },
+   "quarentena": {
+    "id": "q-capes-ffc849d4",
+    "orgao": "CAPES",
+    "uf": "Nacional",
+    "titulo": "Possível chamada de CAPES (www.gov.br): abrir o link para conferir",
+    "abaVerificada": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+    "check1Status": "PASSOU",
+    "check2Status": "FALHOU",
+    "motivoBloqueio": "Prazo vencido em 12/11/2026",
+    "timestamp": "Hoje, 16:07",
+    "acaoTomada": "Bloqueado automaticamente"
+   },
+   "first_seen": "2026-12-22T16:07:46",
+   "last_seen": "2026-12-22T16:07:46",
+   "data_limite": ""
+  },
+  {
+   "id": "cnpq-22b5a10d",
+   "source_id": "cnpq",
+   "url_origem": "https://www.gov.br/cnpq/pt-br/assuntos/noticias/cnpq-em-acao/cnpq-abre-chamada-desinformacao-digital-regulacao-e-responsabilizacao-social-de-plataformas-digitais-e-mercado-publicitario-inscricoes-vao-ate-31-03",
+   "status": "pending",
+   "payload": {
+    "id": "cnpq-22b5a10d",
+    "titulo": "Possível chamada de CNPq (www.gov.br): abrir o link para conferir",
+    "orgao": "CNPq",
+    "connectorId": "cnpq",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+     "abaNome": "Chamadas Públicas > Abertas",
+     "check1AbaAbertos": "Confirmado na aba \"Chamadas Públicas > Abertas\"",
+     "check2VigenciaPdf": "Vigência não identificada no PDF (revisão manual)",
+     "dataCheck": "Hoje, 16:06",
+     "hashVerificacao": "SHA256:71cb2dc0",
+     "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ME",
+     "EPP",
+     "Média Empresa",
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Encontrado pelo buscador. Abra o link oficial e preencha os dados na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Encontrado pelo buscador: o site da fonte não permite robôs ou não respondeu. Abra o link e confira prazo, valores e regras antes de publicar."
+    ],
+    "linkPortal": "https://www.gov.br/cnpq/pt-br/assuntos/noticias/cnpq-em-acao/cnpq-abre-chamada-desinformacao-digital-regulacao-e-responsabilizacao-social-de-plataformas-digitais-e-mercado-publicitario-inscricoes-vao-ate-31-03",
+    "linkPdf": "https://www.gov.br/cnpq/pt-br/assuntos/noticias/cnpq-em-acao/cnpq-abre-chamada-desinformacao-digital-regulacao-e-responsabilizacao-social-de-plataformas-digitais-e-mercado-publicitario-inscricoes-vao-ate-31-03",
+    "nomeArquivoPdf": "",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial.",
+    "viaBusca": true
+   },
+   "quarentena": null,
+   "first_seen": "2026-12-22T16:06:02",
+   "last_seen": "2026-12-22T16:06:02",
+   "data_limite": ""
+  },
+  {
+   "id": "cnpq-24e2accd",
+   "source_id": "cnpq",
+   "url_origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/chamada-publica-cnpq-N-30-2026",
+   "status": "quarantined",
+   "payload": {
+    "id": "cnpq-24e2accd",
+    "titulo": "Possível chamada de CNPq (www.gov.br): abrir o link para conferir",
+    "orgao": "CNPq",
+    "connectorId": "cnpq",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+     "abaNome": "Chamadas Públicas > Abertas",
+     "check1AbaAbertos": "Confirmado na aba \"Chamadas Públicas > Abertas\"",
+     "check2VigenciaPdf": "Prazo vencido em 11/12/2026",
+     "dataCheck": "Hoje, 16:06",
+     "hashVerificacao": "SHA256:d271f0f0",
+     "motivoBloqueio": "Prazo vencido em 11/12/2026"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Encontrado pelo buscador. Abra o link oficial e preencha os dados na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Encontrado pelo buscador: o site da fonte não permite robôs ou não respondeu. Abra o link e confira prazo, valores e regras antes de publicar."
+    ],
+    "linkPortal": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/chamada-publica-cnpq-N-30-2026",
+    "linkPdf": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/chamada-publica-cnpq-N-30-2026",
+    "nomeArquivoPdf": "",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial.",
+    "viaBusca": true
+   },
+   "quarentena": {
+    "id": "q-cnpq-24e2accd",
+    "orgao": "CNPq",
+    "uf": "Nacional",
+    "titulo": "Possível chamada de CNPq (www.gov.br): abrir o link para conferir",
+    "abaVerificada": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+    "check1Status": "PASSOU",
+    "check2Status": "FALHOU",
+    "motivoBloqueio": "Prazo vencido em 11/12/2026",
+    "timestamp": "Hoje, 16:06",
+    "acaoTomada": "Bloqueado automaticamente"
+   },
+   "first_seen": "2026-12-22T16:06:02",
+   "last_seen": "2026-12-22T16:06:02",
+   "data_limite": ""
+  },
+  {
+   "id": "cnpq-318fc52a",
+   "source_id": "cnpq",
+   "url_origem": "https://www.gov.br/cnpq/pt-br/assuntos/noticias/defeso-eleitoral/cnpq-abre-inscricoes-para-chamada-bolsas-de-produtividade-propostas-podem-ser-enviadas-ate-7-01",
+   "status": "quarantined",
+   "payload": {
+    "id": "cnpq-318fc52a",
+    "titulo": "Possível chamada de CNPq (www.gov.br): abrir o link para conferir",
+    "orgao": "CNPq",
+    "connectorId": "cnpq",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+     "abaNome": "Chamadas Públicas > Abertas",
+     "check1AbaAbertos": "Confirmado na aba \"Chamadas Públicas > Abertas\"",
+     "check2VigenciaPdf": "Prazo vencido em 27/10/2026",
+     "dataCheck": "Hoje, 16:06",
+     "hashVerificacao": "SHA256:269679d6",
+     "motivoBloqueio": "Prazo vencido em 27/10/2026"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Encontrado pelo buscador. Abra o link oficial e preencha os dados na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Encontrado pelo buscador: o site da fonte não permite robôs ou não respondeu. Abra o link e confira prazo, valores e regras antes de publicar."
+    ],
+    "linkPortal": "https://www.gov.br/cnpq/pt-br/assuntos/noticias/defeso-eleitoral/cnpq-abre-inscricoes-para-chamada-bolsas-de-produtividade-propostas-podem-ser-enviadas-ate-7-01",
+    "linkPdf": "https://www.gov.br/cnpq/pt-br/assuntos/noticias/defeso-eleitoral/cnpq-abre-inscricoes-para-chamada-bolsas-de-produtividade-propostas-podem-ser-enviadas-ate-7-01",
+    "nomeArquivoPdf": "",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial.",
+    "viaBusca": true
+   },
+   "quarentena": {
+    "id": "q-cnpq-318fc52a",
+    "orgao": "CNPq",
+    "uf": "Nacional",
+    "titulo": "Possível chamada de CNPq (www.gov.br): abrir o link para conferir",
+    "abaVerificada": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+    "check1Status": "PASSOU",
+    "check2Status": "FALHOU",
+    "motivoBloqueio": "Prazo vencido em 27/10/2026",
+    "timestamp": "Hoje, 16:06",
+    "acaoTomada": "Bloqueado automaticamente"
+   },
+   "first_seen": "2026-12-22T16:06:02",
+   "last_seen": "2026-12-22T16:06:02",
+   "data_limite": ""
+  },
+  {
+   "id": "cnpq-363e01ec",
+   "source_id": "cnpq",
+   "url_origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-32-2026/chamada-publica-cnpq-N-32-2026",
+   "status": "pending",
+   "payload": {
+    "id": "cnpq-363e01ec",
+    "titulo": "Possível chamada de CNPq (www.gov.br): abrir o link para conferir",
+    "orgao": "CNPq",
+    "connectorId": "cnpq",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": true,
+     "abaOficialUrl": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+     "abaNome": "Chamadas Públicas > Abertas",
+     "check1AbaAbertos": "Confirmado na aba \"Chamadas Públicas > Abertas\"",
+     "check2VigenciaPdf": "Vigência validada no PDF (submissão até 31/03/2027)",
+     "dataCheck": "Hoje, 16:06",
+     "hashVerificacao": "SHA256:5c90164c",
+     "motivoBloqueio": null
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ME",
+     "EPP",
+     "Média Empresa",
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Encontrado pelo buscador. Abra o link oficial e preencha os dados na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Encontrado pelo buscador: o site da fonte não permite robôs ou não respondeu. Abra o link e confira prazo, valores e regras antes de publicar."
+    ],
+    "linkPortal": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-32-2026/chamada-publica-cnpq-N-32-2026",
+    "linkPdf": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-32-2026/chamada-publica-cnpq-N-32-2026",
+    "nomeArquivoPdf": "",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial.",
+    "viaBusca": true
+   },
+   "quarentena": null,
+   "first_seen": "2026-12-22T16:06:02",
+   "last_seen": "2026-12-22T16:06:02",
+   "data_limite": ""
+  },
+  {
+   "id": "cnpq-6a65f6ad",
+   "source_id": "cnpq",
+   "url_origem": "https://www.gov.br/cnpq/pt-br/assuntos/defeso-eleitoral/copy_of_veja-as-chamadas-com-inscricoes-abertas-no-cnpq",
+   "status": "pending",
+   "payload": {
+    "id": "cnpq-6a65f6ad",
+    "titulo": "Possível chamada de CNPq (www.gov.br): abrir o link para conferir",
+    "orgao": "CNPq",
+    "connectorId": "cnpq",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+     "abaNome": "Chamadas Públicas > Abertas",
+     "check1AbaAbertos": "Confirmado na aba \"Chamadas Públicas > Abertas\"",
+     "check2VigenciaPdf": "Vigência não identificada no PDF (revisão manual)",
+     "dataCheck": "Hoje, 16:06",
+     "hashVerificacao": "SHA256:ae8af61b",
+     "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ME",
+     "EPP",
+     "Média Empresa",
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Encontrado pelo buscador. Abra o link oficial e preencha os dados na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Encontrado pelo buscador: o site da fonte não permite robôs ou não respondeu. Abra o link e confira prazo, valores e regras antes de publicar."
+    ],
+    "linkPortal": "https://www.gov.br/cnpq/pt-br/assuntos/defeso-eleitoral/copy_of_veja-as-chamadas-com-inscricoes-abertas-no-cnpq",
+    "linkPdf": "https://www.gov.br/cnpq/pt-br/assuntos/defeso-eleitoral/copy_of_veja-as-chamadas-com-inscricoes-abertas-no-cnpq",
+    "nomeArquivoPdf": "",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial.",
+    "viaBusca": true
+   },
+   "quarentena": null,
+   "first_seen": "2026-12-22T16:06:02",
+   "last_seen": "2026-12-22T16:06:02",
+   "data_limite": ""
+  },
+  {
+   "id": "cnpq-6b986ca7",
+   "source_id": "cnpq",
+   "url_origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-21-2026/chamada-publica-cnpq-N-21-2026",
+   "status": "quarantined",
+   "payload": {
+    "id": "cnpq-6b986ca7",
+    "titulo": "Possível chamada de CNPq (www.gov.br): abrir o link para conferir",
+    "orgao": "CNPq",
+    "connectorId": "cnpq",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+     "abaNome": "Chamadas Públicas > Abertas",
+     "check1AbaAbertos": "Confirmado na aba \"Chamadas Públicas > Abertas\"",
+     "check2VigenciaPdf": "Prazo vencido em 01/10/2026",
+     "dataCheck": "Hoje, 16:06",
+     "hashVerificacao": "SHA256:c0a75811",
+     "motivoBloqueio": "Prazo vencido em 01/10/2026"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Encontrado pelo buscador. Abra o link oficial e preencha os dados na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Encontrado pelo buscador: o site da fonte não permite robôs ou não respondeu. Abra o link e confira prazo, valores e regras antes de publicar."
+    ],
+    "linkPortal": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-21-2026/chamada-publica-cnpq-N-21-2026",
+    "linkPdf": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-21-2026/chamada-publica-cnpq-N-21-2026",
+    "nomeArquivoPdf": "",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial.",
+    "viaBusca": true
+   },
+   "quarentena": {
+    "id": "q-cnpq-6b986ca7",
+    "orgao": "CNPq",
+    "uf": "Nacional",
+    "titulo": "Possível chamada de CNPq (www.gov.br): abrir o link para conferir",
+    "abaVerificada": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+    "check1Status": "PASSOU",
+    "check2Status": "FALHOU",
+    "motivoBloqueio": "Prazo vencido em 01/10/2026",
+    "timestamp": "Hoje, 16:06",
+    "acaoTomada": "Bloqueado automaticamente"
+   },
+   "first_seen": "2026-12-22T16:06:02",
+   "last_seen": "2026-12-22T16:06:02",
+   "data_limite": ""
+  },
+  {
+   "id": "cnpq-71d16c6c",
+   "source_id": "cnpq",
+   "url_origem": "https://www.gov.br/cnpq/pt-br/assuntos/noticias/cnpq-em-acao/chamada-vai-apoiar-realizacao-de-cursos-de-curta-duracao-na-area-de-biodiversidade-de-ate-r-200-mil-na-regiao-amazonica-inscricoes-vao-ate-12-02",
+   "status": "quarantined",
+   "payload": {
+    "id": "cnpq-71d16c6c",
+    "titulo": "Possível chamada de CNPq (www.gov.br): abrir o link para conferir",
+    "orgao": "CNPq",
+    "connectorId": "cnpq",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+     "abaNome": "Chamadas Públicas > Abertas",
+     "check1AbaAbertos": "Confirmado na aba \"Chamadas Públicas > Abertas\"",
+     "check2VigenciaPdf": "Prazo vencido em 05/11/2026",
+     "dataCheck": "Hoje, 16:06",
+     "hashVerificacao": "SHA256:371ca172",
+     "motivoBloqueio": "Prazo vencido em 05/11/2026"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ME",
+     "EPP",
+     "Média Empresa",
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Encontrado pelo buscador. Abra o link oficial e preencha os dados na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Encontrado pelo buscador: o site da fonte não permite robôs ou não respondeu. Abra o link e confira prazo, valores e regras antes de publicar."
+    ],
+    "linkPortal": "https://www.gov.br/cnpq/pt-br/assuntos/noticias/cnpq-em-acao/chamada-vai-apoiar-realizacao-de-cursos-de-curta-duracao-na-area-de-biodiversidade-de-ate-r-200-mil-na-regiao-amazonica-inscricoes-vao-ate-12-02",
+    "linkPdf": "https://www.gov.br/cnpq/pt-br/assuntos/noticias/cnpq-em-acao/chamada-vai-apoiar-realizacao-de-cursos-de-curta-duracao-na-area-de-biodiversidade-de-ate-r-200-mil-na-regiao-amazonica-inscricoes-vao-ate-12-02",
+    "nomeArquivoPdf": "",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial.",
+    "viaBusca": true
+   },
+   "quarentena": {
+    "id": "q-cnpq-71d16c6c",
+    "orgao": "CNPq",
+    "uf": "Nacional",
+    "titulo": "Possível chamada de CNPq (www.gov.br): abrir o link para conferir",
+    "abaVerificada": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+    "check1Status": "PASSOU",
+    "check2Status": "FALHOU",
+    "motivoBloqueio": "Prazo vencido em 05/11/2026",
+    "timestamp": "Hoje, 16:06",
+    "acaoTomada": "Bloqueado automaticamente"
+   },
+   "first_seen": "2026-12-22T16:06:02",
+   "last_seen": "2026-12-22T16:06:02",
+   "data_limite": ""
+  },
+  {
+   "id": "cnpq-726b2e48",
+   "source_id": "cnpq",
+   "url_origem": "https://www.gov.br/cnpq/pt-br/assuntos/noticias/cnpq-em-acao/semana-nacional-de-ciencia-e-tecnologia-chamada-para-apoio-a-eventos-tem-inscricoes-abertas-ate-03-07",
+   "status": "pending",
+   "payload": {
+    "id": "cnpq-726b2e48",
+    "titulo": "Possível chamada de CNPq (www.gov.br): abrir o link para conferir",
+    "orgao": "CNPq",
+    "connectorId": "cnpq",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "Apoio a Eventos Científicos",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+     "abaNome": "Chamadas Públicas > Abertas",
+     "check1AbaAbertos": "Confirmado na aba \"Chamadas Públicas > Abertas\"",
+     "check2VigenciaPdf": "Vigência não identificada no PDF (revisão manual)",
+     "dataCheck": "Hoje, 16:06",
+     "hashVerificacao": "SHA256:350e9add",
+     "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Encontrado pelo buscador. Abra o link oficial e preencha os dados na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Encontrado pelo buscador: o site da fonte não permite robôs ou não respondeu. Abra o link e confira prazo, valores e regras antes de publicar."
+    ],
+    "linkPortal": "https://www.gov.br/cnpq/pt-br/assuntos/noticias/cnpq-em-acao/semana-nacional-de-ciencia-e-tecnologia-chamada-para-apoio-a-eventos-tem-inscricoes-abertas-ate-03-07",
+    "linkPdf": "https://www.gov.br/cnpq/pt-br/assuntos/noticias/cnpq-em-acao/semana-nacional-de-ciencia-e-tecnologia-chamada-para-apoio-a-eventos-tem-inscricoes-abertas-ate-03-07",
+    "nomeArquivoPdf": "",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial.",
+    "viaBusca": true
+   },
+   "quarentena": null,
+   "first_seen": "2026-12-22T16:06:02",
+   "last_seen": "2026-12-22T16:06:02",
+   "data_limite": ""
+  },
+  {
+   "id": "cnpq-73b044dd",
+   "source_id": "cnpq",
+   "url_origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/chamada-publica-cnpq-N-33-2026",
+   "status": "pending",
+   "payload": {
+    "id": "cnpq-73b044dd",
+    "titulo": "Possível chamada de CNPq (www.gov.br): abrir o link para conferir",
+    "orgao": "CNPq",
+    "connectorId": "cnpq",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": true,
+     "abaOficialUrl": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+     "abaNome": "Chamadas Públicas > Abertas",
+     "check1AbaAbertos": "Confirmado na aba \"Chamadas Públicas > Abertas\"",
+     "check2VigenciaPdf": "Vigência validada no PDF (submissão até 07/01/2027)",
+     "dataCheck": "Hoje, 16:06",
+     "hashVerificacao": "SHA256:e21089d7",
+     "motivoBloqueio": null
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ME",
+     "EPP",
+     "Média Empresa",
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Encontrado pelo buscador. Abra o link oficial e preencha os dados na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Encontrado pelo buscador: o site da fonte não permite robôs ou não respondeu. Abra o link e confira prazo, valores e regras antes de publicar."
+    ],
+    "linkPortal": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/chamada-publica-cnpq-N-33-2026",
+    "linkPdf": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/chamada-publica-cnpq-N-33-2026",
+    "nomeArquivoPdf": "",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial.",
+    "viaBusca": true
+   },
+   "quarentena": null,
+   "first_seen": "2026-12-22T16:06:02",
+   "last_seen": "2026-12-22T16:06:02",
+   "data_limite": ""
+  },
+  {
+   "id": "cnpq-896c2647",
+   "source_id": "cnpq",
+   "url_origem": "https://www.gov.br/cnpq/pt-br/assuntos/noticias/cnpq-em-acao/chamada-programa-de-mestrado-e-doutorado-academico-para-inovacao-mai-dai-cnpq-embrapii-tera-recursos-de-r-8-87-milhoes-inscricoes-vao-ate-12-02",
+   "status": "pending",
+   "payload": {
+    "id": "cnpq-896c2647",
+    "titulo": "Possível chamada de CNPq (www.gov.br): abrir o link para conferir",
+    "orgao": "CNPq",
+    "connectorId": "cnpq",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+     "abaNome": "Chamadas Públicas > Abertas",
+     "check1AbaAbertos": "Confirmado na aba \"Chamadas Públicas > Abertas\"",
+     "check2VigenciaPdf": "Vigência não identificada no PDF (revisão manual)",
+     "dataCheck": "Hoje, 16:06",
+     "hashVerificacao": "SHA256:c52a4f7a",
+     "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ME",
+     "EPP",
+     "Média Empresa",
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Encontrado pelo buscador. Abra o link oficial e preencha os dados na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Encontrado pelo buscador: o site da fonte não permite robôs ou não respondeu. Abra o link e confira prazo, valores e regras antes de publicar."
+    ],
+    "linkPortal": "https://www.gov.br/cnpq/pt-br/assuntos/noticias/cnpq-em-acao/chamada-programa-de-mestrado-e-doutorado-academico-para-inovacao-mai-dai-cnpq-embrapii-tera-recursos-de-r-8-87-milhoes-inscricoes-vao-ate-12-02",
+    "linkPdf": "https://www.gov.br/cnpq/pt-br/assuntos/noticias/cnpq-em-acao/chamada-programa-de-mestrado-e-doutorado-academico-para-inovacao-mai-dai-cnpq-embrapii-tera-recursos-de-r-8-87-milhoes-inscricoes-vao-ate-12-02",
+    "nomeArquivoPdf": "",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial.",
+    "viaBusca": true
+   },
+   "quarentena": null,
+   "first_seen": "2026-12-22T16:06:02",
+   "last_seen": "2026-12-22T16:06:02",
+   "data_limite": ""
+  },
+  {
+   "id": "cnpq-a3f5a858",
+   "source_id": "cnpq",
+   "url_origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/chamada-publica-cnpq-N-39-2026",
+   "status": "pending",
+   "payload": {
+    "id": "cnpq-a3f5a858",
+    "titulo": "Possível chamada de CNPq (www.gov.br): abrir o link para conferir",
+    "orgao": "CNPq",
+    "connectorId": "cnpq",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": true,
+     "abaOficialUrl": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+     "abaNome": "Chamadas Públicas > Abertas",
+     "check1AbaAbertos": "Confirmado na aba \"Chamadas Públicas > Abertas\"",
+     "check2VigenciaPdf": "Vigência validada no PDF (submissão até 12/02/2027)",
+     "dataCheck": "Hoje, 16:06",
+     "hashVerificacao": "SHA256:7f5b1008",
+     "motivoBloqueio": null
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ME",
+     "EPP",
+     "Média Empresa",
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Encontrado pelo buscador. Abra o link oficial e preencha os dados na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Encontrado pelo buscador: o site da fonte não permite robôs ou não respondeu. Abra o link e confira prazo, valores e regras antes de publicar."
+    ],
+    "linkPortal": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/chamada-publica-cnpq-N-39-2026",
+    "linkPdf": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/chamada-publica-cnpq-N-39-2026",
+    "nomeArquivoPdf": "",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial.",
+    "viaBusca": true
+   },
+   "quarentena": null,
+   "first_seen": "2026-12-22T16:06:02",
+   "last_seen": "2026-12-22T16:06:02",
+   "data_limite": ""
+  },
+  {
+   "id": "cnpq-dd056d88",
+   "source_id": "cnpq",
+   "url_origem": "https://www.gov.br/cnpq/pt-br/assuntos/defeso-eleitoral/cnpq-abre-inscricoes-para-chamada-bolsas-de-produtividade-propostas-podem-ser-enviadas-ate-7-01",
+   "status": "quarantined",
+   "payload": {
+    "id": "cnpq-dd056d88",
+    "titulo": "Possível chamada de CNPq (www.gov.br): abrir o link para conferir",
+    "orgao": "CNPq",
+    "connectorId": "cnpq",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+     "abaNome": "Chamadas Públicas > Abertas",
+     "check1AbaAbertos": "Confirmado na aba \"Chamadas Públicas > Abertas\"",
+     "check2VigenciaPdf": "Prazo vencido em 09/10/2026",
+     "dataCheck": "Hoje, 16:06",
+     "hashVerificacao": "SHA256:13f70856",
+     "motivoBloqueio": "Prazo vencido em 09/10/2026"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Encontrado pelo buscador. Abra o link oficial e preencha os dados na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Encontrado pelo buscador: o site da fonte não permite robôs ou não respondeu. Abra o link e confira prazo, valores e regras antes de publicar."
+    ],
+    "linkPortal": "https://www.gov.br/cnpq/pt-br/assuntos/defeso-eleitoral/cnpq-abre-inscricoes-para-chamada-bolsas-de-produtividade-propostas-podem-ser-enviadas-ate-7-01",
+    "linkPdf": "https://www.gov.br/cnpq/pt-br/assuntos/defeso-eleitoral/cnpq-abre-inscricoes-para-chamada-bolsas-de-produtividade-propostas-podem-ser-enviadas-ate-7-01",
+    "nomeArquivoPdf": "",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial.",
+    "viaBusca": true
+   },
+   "quarentena": {
+    "id": "q-cnpq-dd056d88",
+    "orgao": "CNPq",
+    "uf": "Nacional",
+    "titulo": "Possível chamada de CNPq (www.gov.br): abrir o link para conferir",
+    "abaVerificada": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+    "check1Status": "PASSOU",
+    "check2Status": "FALHOU",
+    "motivoBloqueio": "Prazo vencido em 09/10/2026",
+    "timestamp": "Hoje, 16:06",
+    "acaoTomada": "Bloqueado automaticamente"
+   },
+   "first_seen": "2026-12-22T16:06:02",
+   "last_seen": "2026-12-22T16:06:02",
+   "data_limite": ""
+  },
+  {
+   "id": "cnpq-e1bb7826",
+   "source_id": "cnpq",
+   "url_origem": "https://www.gov.br/cnpq/pt-br/assuntos/noticias/defeso-eleitoral/copy_of_veja-as-chamadas-com-inscricoes-abertas-no-cnpq",
+   "status": "pending",
+   "payload": {
+    "id": "cnpq-e1bb7826",
+    "titulo": "Possível chamada de CNPq (www.gov.br): abrir o link para conferir",
+    "orgao": "CNPq",
+    "connectorId": "cnpq",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+     "abaNome": "Chamadas Públicas > Abertas",
+     "check1AbaAbertos": "Confirmado na aba \"Chamadas Públicas > Abertas\"",
+     "check2VigenciaPdf": "Vigência não identificada no PDF (revisão manual)",
+     "dataCheck": "Hoje, 16:06",
+     "hashVerificacao": "SHA256:f3e771d6",
+     "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ME",
+     "EPP",
+     "Média Empresa",
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Encontrado pelo buscador. Abra o link oficial e preencha os dados na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Encontrado pelo buscador: o site da fonte não permite robôs ou não respondeu. Abra o link e confira prazo, valores e regras antes de publicar."
+    ],
+    "linkPortal": "https://www.gov.br/cnpq/pt-br/assuntos/noticias/defeso-eleitoral/copy_of_veja-as-chamadas-com-inscricoes-abertas-no-cnpq",
+    "linkPdf": "https://www.gov.br/cnpq/pt-br/assuntos/noticias/defeso-eleitoral/copy_of_veja-as-chamadas-com-inscricoes-abertas-no-cnpq",
+    "nomeArquivoPdf": "",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial.",
+    "viaBusca": true
+   },
+   "quarentena": null,
+   "first_seen": "2026-12-22T16:06:02",
+   "last_seen": "2026-12-22T16:06:02",
+   "data_limite": ""
+  },
+  {
+   "id": "cnpq-e70547b7",
+   "source_id": "cnpq",
+   "url_origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-34-2026/chamada-publica-cnpq-N-34-2026",
+   "status": "quarantined",
+   "payload": {
+    "id": "cnpq-e70547b7",
+    "titulo": "Possível chamada de CNPq (www.gov.br): abrir o link para conferir",
+    "orgao": "CNPq",
+    "connectorId": "cnpq",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "Apoio a Eventos Científicos",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+     "abaNome": "Chamadas Públicas > Abertas",
+     "check1AbaAbertos": "Confirmado na aba \"Chamadas Públicas > Abertas\"",
+     "check2VigenciaPdf": "Prazo vencido em 04/12/2026",
+     "dataCheck": "Hoje, 16:06",
+     "hashVerificacao": "SHA256:c503b304",
+     "motivoBloqueio": "Prazo vencido em 04/12/2026"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Encontrado pelo buscador. Abra o link oficial e preencha os dados na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Encontrado pelo buscador: o site da fonte não permite robôs ou não respondeu. Abra o link e confira prazo, valores e regras antes de publicar."
+    ],
+    "linkPortal": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-34-2026/chamada-publica-cnpq-N-34-2026",
+    "linkPdf": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-34-2026/chamada-publica-cnpq-N-34-2026",
+    "nomeArquivoPdf": "",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial.",
+    "viaBusca": true
+   },
+   "quarentena": {
+    "id": "q-cnpq-e70547b7",
+    "orgao": "CNPq",
+    "uf": "Nacional",
+    "titulo": "Possível chamada de CNPq (www.gov.br): abrir o link para conferir",
+    "abaVerificada": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+    "check1Status": "PASSOU",
+    "check2Status": "FALHOU",
+    "motivoBloqueio": "Prazo vencido em 04/12/2026",
+    "timestamp": "Hoje, 16:06",
+    "acaoTomada": "Bloqueado automaticamente"
+   },
+   "first_seen": "2026-12-22T16:06:02",
+   "last_seen": "2026-12-22T16:06:02",
+   "data_limite": ""
+  },
+  {
+   "id": "vale-itv-f287807e",
+   "source_id": "vale-itv",
+   "url_origem": "https://vale.com/vale-now/-/categories/11119992?p_r_p_categoryId=11119992",
+   "status": "pending",
+   "payload": {
+    "id": "vale-itv-f287807e",
+    "titulo": "Possível chamada de Vale Ventures & ITV (vale.com): abrir o link para conferir",
+    "orgao": "Vale Ventures & ITV",
+    "connectorId": "vale-itv",
+    "uf": "Nacional",
+    "esfera": "Privado - Empresas & Institutos de P&D",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://vale.com/pt/vale-ventures",
+     "abaNome": "Inovação Aberta & P&D > Editais Abertos",
+     "check1AbaAbertos": "Confirmado na aba \"Inovação Aberta & P&D > Editais Abertos\"",
+     "check2VigenciaPdf": "Vigência não identificada no PDF (revisão manual)",
+     "dataCheck": "Hoje, 16:03",
+     "hashVerificacao": "SHA256:4139d86a",
+     "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ME",
+     "EPP",
+     "Média Empresa",
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Encontrado pelo buscador. Abra o link oficial e preencha os dados na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Encontrado pelo buscador: o site da fonte não permite robôs ou não respondeu. Abra o link e confira prazo, valores e regras antes de publicar."
+    ],
+    "linkPortal": "https://vale.com/vale-now/-/categories/11119992?p_r_p_categoryId=11119992",
+    "linkPdf": "https://vale.com/vale-now/-/categories/11119992?p_r_p_categoryId=11119992",
+    "nomeArquivoPdf": "",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial.",
+    "viaBusca": true
+   },
+   "quarentena": null,
+   "first_seen": "2026-12-22T16:03:22",
+   "last_seen": "2026-12-22T16:03:22",
+   "data_limite": ""
+  },
   {
    "id": "bndes-4a551f14",
    "source_id": "bndes",
@@ -1712,7 +3789,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-21T18:05:50",
-   "last_seen": "2026-12-21T18:05:50",
+   "last_seen": "2026-12-22T16:03:25",
    "data_limite": ""
   },
   {
@@ -1771,7 +3848,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-21T18:05:47",
-   "last_seen": "2026-12-21T18:05:47",
+   "last_seen": "2026-12-22T16:03:22",
    "data_limite": ""
   },
   {
@@ -1830,7 +3907,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-21T18:05:47",
-   "last_seen": "2026-12-21T18:05:47",
+   "last_seen": "2026-12-22T16:03:22",
    "data_limite": ""
   },
   {
@@ -1900,7 +3977,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-21T18:05:45",
-   "last_seen": "2026-12-21T18:05:45",
+   "last_seen": "2026-12-22T16:03:20",
    "data_limite": ""
   },
   {
@@ -1969,7 +4046,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-21T18:05:45",
-   "last_seen": "2026-12-21T18:05:45",
+   "last_seen": "2026-12-22T16:03:20",
    "data_limite": ""
   },
   {
@@ -2028,7 +4105,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-20T14:43:53",
-   "last_seen": "2026-12-20T14:43:53",
+   "last_seen": "2026-12-22T16:03:28",
    "data_limite": ""
   },
   {
@@ -2087,7 +4164,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-20T14:43:53",
-   "last_seen": "2026-12-21T18:05:53",
+   "last_seen": "2026-12-22T16:03:28",
    "data_limite": ""
   },
   {
@@ -2203,7 +4280,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-20T14:43:53",
-   "last_seen": "2026-12-20T14:43:53",
+   "last_seen": "2026-12-22T16:03:28",
    "data_limite": ""
   },
   {
@@ -2262,7 +4339,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-20T14:43:46",
-   "last_seen": "2026-12-21T18:05:47",
+   "last_seen": "2026-12-22T16:03:22",
    "data_limite": ""
   },
   {
@@ -2331,7 +4408,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-19T14:32:40",
-   "last_seen": "2026-12-21T18:10:29",
+   "last_seen": "2026-12-22T16:12:49",
    "data_limite": ""
   },
   {
@@ -2390,7 +4467,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-19T14:27:57",
-   "last_seen": "2026-12-21T18:06:00",
+   "last_seen": "2026-12-22T16:03:35",
    "data_limite": ""
   },
   {
@@ -2449,7 +4526,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-19T14:27:51",
-   "last_seen": "2026-12-19T14:27:51",
+   "last_seen": "2026-12-22T16:03:30",
    "data_limite": ""
   },
   {
@@ -2636,7 +4713,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:23",
-   "last_seen": "2026-12-21T18:06:00",
+   "last_seen": "2026-12-22T16:03:35",
    "data_limite": ""
   },
   {
@@ -2695,7 +4772,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:22",
-   "last_seen": "2026-12-21T18:05:58",
+   "last_seen": "2026-12-22T16:03:33",
    "data_limite": ""
   },
   {
@@ -2753,7 +4830,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:22",
-   "last_seen": "2026-12-21T18:05:58",
+   "last_seen": "2026-12-22T16:03:33",
    "data_limite": ""
   },
   {
@@ -2823,7 +4900,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T17:01:21",
-   "last_seen": "2026-12-21T18:05:56",
+   "last_seen": "2026-12-22T16:03:31",
    "data_limite": ""
   },
   {
@@ -2880,7 +4957,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:21",
-   "last_seen": "2026-12-21T18:05:56",
+   "last_seen": "2026-12-22T16:03:31",
    "data_limite": ""
   },
   {
@@ -2948,7 +5025,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T17:01:21",
-   "last_seen": "2026-12-19T14:27:53",
+   "last_seen": "2026-12-22T16:03:31",
    "data_limite": ""
   },
   {
@@ -3006,7 +5083,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:19",
-   "last_seen": "2026-12-21T18:05:55",
+   "last_seen": "2026-12-22T16:03:30",
    "data_limite": ""
   },
   {
@@ -3064,7 +5141,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:19",
-   "last_seen": "2026-12-21T18:05:55",
+   "last_seen": "2026-12-22T16:03:30",
    "data_limite": ""
   },
   {
@@ -3123,7 +5200,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:18",
-   "last_seen": "2026-12-21T18:05:53",
+   "last_seen": "2026-12-22T16:03:28",
    "data_limite": ""
   },
   {
@@ -3182,7 +5259,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:18",
-   "last_seen": "2026-12-21T18:05:53",
+   "last_seen": "2026-12-22T16:03:28",
    "data_limite": ""
   },
   {
@@ -3300,7 +5377,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:18",
-   "last_seen": "2026-12-21T18:05:53",
+   "last_seen": "2026-12-22T16:03:28",
    "data_limite": ""
   },
   {
@@ -3359,7 +5436,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:18",
-   "last_seen": "2026-12-21T18:05:53",
+   "last_seen": "2026-12-22T16:03:28",
    "data_limite": ""
   },
   {
@@ -3418,7 +5495,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:18",
-   "last_seen": "2026-12-21T18:05:53",
+   "last_seen": "2026-12-22T16:03:28",
    "data_limite": ""
   },
   {
@@ -3477,7 +5554,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:18",
-   "last_seen": "2026-12-21T18:05:53",
+   "last_seen": "2026-12-22T16:03:28",
    "data_limite": ""
   },
   {
@@ -3536,7 +5613,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:18",
-   "last_seen": "2026-12-21T18:05:53",
+   "last_seen": "2026-12-22T16:03:28",
    "data_limite": ""
   },
   {
@@ -3595,7 +5672,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:18",
-   "last_seen": "2026-12-21T18:05:53",
+   "last_seen": "2026-12-22T16:03:28",
    "data_limite": ""
   },
   {
@@ -3654,7 +5731,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:18",
-   "last_seen": "2026-12-21T18:05:53",
+   "last_seen": "2026-12-22T16:03:28",
    "data_limite": ""
   },
   {
@@ -3713,7 +5790,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:18",
-   "last_seen": "2026-12-18T17:01:18",
+   "last_seen": "2026-12-22T16:03:28",
    "data_limite": ""
   },
   {
@@ -3828,7 +5905,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:17",
-   "last_seen": "2026-12-21T18:05:50",
+   "last_seen": "2026-12-22T16:03:25",
    "data_limite": ""
   },
   {
@@ -3887,7 +5964,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:17",
-   "last_seen": "2026-12-21T18:05:50",
+   "last_seen": "2026-12-22T16:03:25",
    "data_limite": ""
   },
   {
@@ -3946,7 +6023,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:15",
-   "last_seen": "2026-12-21T18:05:48",
+   "last_seen": "2026-12-22T16:03:24",
    "data_limite": ""
   },
   {
@@ -4005,7 +6082,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:15",
-   "last_seen": "2026-12-21T18:05:48",
+   "last_seen": "2026-12-22T16:03:24",
    "data_limite": ""
   },
   {
@@ -4134,7 +6211,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T17:01:15",
-   "last_seen": "2026-12-21T18:05:48",
+   "last_seen": "2026-12-22T16:03:24",
    "data_limite": ""
   },
   {
@@ -4193,7 +6270,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:15",
-   "last_seen": "2026-12-21T18:05:48",
+   "last_seen": "2026-12-22T16:03:24",
    "data_limite": ""
   },
   {
@@ -4252,7 +6329,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:15",
-   "last_seen": "2026-12-21T18:05:48",
+   "last_seen": "2026-12-22T16:03:24",
    "data_limite": ""
   },
   {
@@ -4311,7 +6388,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:14",
-   "last_seen": "2026-12-21T18:05:47",
+   "last_seen": "2026-12-22T16:03:22",
    "data_limite": ""
   },
   {
@@ -4370,7 +6447,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:14",
-   "last_seen": "2026-12-21T18:05:47",
+   "last_seen": "2026-12-22T16:03:22",
    "data_limite": ""
   },
   {
@@ -4488,7 +6565,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:14",
-   "last_seen": "2026-12-21T18:05:47",
+   "last_seen": "2026-12-22T16:03:22",
    "data_limite": ""
   },
   {
@@ -4547,7 +6624,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:14",
-   "last_seen": "2026-12-21T18:05:47",
+   "last_seen": "2026-12-22T16:03:22",
    "data_limite": ""
   },
   {
@@ -4792,7 +6869,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T17:01:13",
-   "last_seen": "2026-12-21T18:05:45",
+   "last_seen": "2026-12-22T16:03:20",
    "data_limite": ""
   },
   {
@@ -4860,7 +6937,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T17:01:13",
-   "last_seen": "2026-12-21T18:05:45",
+   "last_seen": "2026-12-22T16:03:20",
    "data_limite": ""
   },
   {
@@ -4919,7 +6996,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:13",
-   "last_seen": "2026-12-21T18:05:45",
+   "last_seen": "2026-12-22T16:03:20",
    "data_limite": ""
   },
   {
@@ -4977,7 +7054,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:13",
-   "last_seen": "2026-12-21T18:05:45",
+   "last_seen": "2026-12-22T16:03:20",
    "data_limite": ""
   },
   {
@@ -5036,7 +7113,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:13",
-   "last_seen": "2026-12-21T18:05:45",
+   "last_seen": "2026-12-22T16:03:20",
    "data_limite": ""
   },
   {
@@ -5095,7 +7172,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:13",
-   "last_seen": "2026-12-21T18:05:45",
+   "last_seen": "2026-12-22T16:03:20",
    "data_limite": ""
   },
   {
@@ -5211,7 +7288,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:13",
-   "last_seen": "2026-12-21T18:05:45",
+   "last_seen": "2026-12-22T16:03:20",
    "data_limite": ""
   },
   {
@@ -5325,7 +7402,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:11",
-   "last_seen": "2026-12-21T18:05:45",
+   "last_seen": "2026-12-22T16:03:20",
    "data_limite": ""
   },
   {
@@ -5382,7 +7459,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:11",
-   "last_seen": "2026-12-21T18:05:45",
+   "last_seen": "2026-12-22T16:03:20",
    "data_limite": ""
   },
   {
@@ -6064,7 +8141,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T16:42:04",
-   "last_seen": "2026-12-21T18:06:59",
+   "last_seen": "2026-12-22T16:08:47",
    "data_limite": ""
   },
   {
@@ -6474,7 +8551,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T16:41:22",
-   "last_seen": "2026-12-21T18:06:26",
+   "last_seen": "2026-12-22T16:06:02",
    "data_limite": "2026-12-08"
   },
   {
@@ -7493,7 +9570,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:27:19",
-   "last_seen": "2026-12-21T18:20:54",
+   "last_seen": "2026-12-22T16:23:11",
    "data_limite": ""
   },
   {
@@ -7557,7 +9634,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T14:27:18",
-   "last_seen": "2026-12-21T18:20:54",
+   "last_seen": "2026-12-22T16:23:11",
    "data_limite": ""
   },
   {
@@ -7621,7 +9698,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T14:27:16",
-   "last_seen": "2026-12-21T18:20:54",
+   "last_seen": "2026-12-22T16:23:11",
    "data_limite": ""
   },
   {
@@ -7685,7 +9762,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T14:27:14",
-   "last_seen": "2026-12-21T18:20:54",
+   "last_seen": "2026-12-22T16:23:11",
    "data_limite": ""
   },
   {
@@ -7749,7 +9826,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T14:27:12",
-   "last_seen": "2026-12-21T18:20:54",
+   "last_seen": "2026-12-22T16:23:11",
    "data_limite": ""
   },
   {
@@ -7818,7 +9895,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:26:50",
-   "last_seen": "2026-12-21T18:17:42",
+   "last_seen": "2026-12-22T16:22:50",
    "data_limite": ""
   },
   {
@@ -7887,7 +9964,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:26:50",
-   "last_seen": "2026-12-21T18:17:42",
+   "last_seen": "2026-12-22T16:22:50",
    "data_limite": ""
   },
   {
@@ -7956,7 +10033,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:26:50",
-   "last_seen": "2026-12-21T18:17:42",
+   "last_seen": "2026-12-22T16:22:50",
    "data_limite": ""
   },
   {
@@ -8025,7 +10102,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:26:50",
-   "last_seen": "2026-12-21T18:17:42",
+   "last_seen": "2026-12-22T16:22:50",
    "data_limite": ""
   },
   {
@@ -8094,7 +10171,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:26:50",
-   "last_seen": "2026-12-21T18:17:42",
+   "last_seen": "2026-12-22T16:22:50",
    "data_limite": ""
   },
   {
@@ -8163,7 +10240,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:26:50",
-   "last_seen": "2026-12-21T18:17:42",
+   "last_seen": "2026-12-22T16:22:50",
    "data_limite": ""
   },
   {
@@ -8232,7 +10309,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:26:50",
-   "last_seen": "2026-12-21T18:17:42",
+   "last_seen": "2026-12-22T16:22:50",
    "data_limite": ""
   },
   {
@@ -8292,7 +10369,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T14:26:50",
-   "last_seen": "2026-12-21T18:17:42",
+   "last_seen": "2026-12-22T16:22:50",
    "data_limite": "2027-04-13"
   },
   {
@@ -8361,7 +10438,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:26:50",
-   "last_seen": "2026-12-21T18:17:42",
+   "last_seen": "2026-12-22T16:22:50",
    "data_limite": ""
   },
   {
@@ -8434,7 +10511,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:26:19",
-   "last_seen": "2026-12-21T18:17:13",
+   "last_seen": "2026-12-22T16:22:25",
    "data_limite": "2024-09-25"
   },
   {
@@ -8502,7 +10579,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T14:26:17",
-   "last_seen": "2026-12-21T18:17:13",
+   "last_seen": "2026-12-22T16:22:25",
    "data_limite": "2028-06-30"
   },
   {
@@ -8564,7 +10641,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T14:26:14",
-   "last_seen": "2026-12-21T18:17:13",
+   "last_seen": "2026-12-22T16:22:25",
    "data_limite": ""
   },
   {
@@ -8633,7 +10710,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:26:11",
-   "last_seen": "2026-12-21T18:17:13",
+   "last_seen": "2026-12-22T16:22:25",
    "data_limite": ""
   },
   {
@@ -8702,7 +10779,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:26:11",
-   "last_seen": "2026-12-21T18:17:13",
+   "last_seen": "2026-12-22T16:22:25",
    "data_limite": ""
   },
   {
@@ -8771,7 +10848,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:26:11",
-   "last_seen": "2026-12-21T18:17:13",
+   "last_seen": "2026-12-22T16:22:25",
    "data_limite": ""
   },
   {
@@ -8840,7 +10917,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:26:11",
-   "last_seen": "2026-12-21T18:17:13",
+   "last_seen": "2026-12-22T16:22:25",
    "data_limite": ""
   },
   {
@@ -8897,7 +10974,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T14:25:55",
-   "last_seen": "2026-12-21T18:16:57",
+   "last_seen": "2026-12-22T16:22:09",
    "data_limite": ""
   },
   {
@@ -8978,7 +11055,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:25:54",
-   "last_seen": "2026-12-21T18:16:55",
+   "last_seen": "2026-12-22T16:22:08",
    "data_limite": "2026-07-30"
   },
   {
@@ -9056,7 +11133,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:25:50",
-   "last_seen": "2026-12-21T18:16:55",
+   "last_seen": "2026-12-22T16:22:08",
    "data_limite": "2026-08-24"
   },
   {
@@ -9130,7 +11207,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:25:47",
-   "last_seen": "2026-12-21T18:16:55",
+   "last_seen": "2026-12-22T16:22:08",
    "data_limite": "2026-04-13"
   },
   {
@@ -9199,7 +11276,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:25:45",
-   "last_seen": "2026-12-21T18:16:55",
+   "last_seen": "2026-12-22T16:22:08",
    "data_limite": ""
   },
   {
@@ -9267,7 +11344,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:25:42",
-   "last_seen": "2026-12-21T18:16:55",
+   "last_seen": "2026-12-22T16:22:08",
    "data_limite": ""
   },
   {
@@ -9336,7 +11413,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T14:25:39",
-   "last_seen": "2026-12-21T18:16:55",
+   "last_seen": "2026-12-22T16:22:08",
    "data_limite": "2027-01-18"
   },
   {
@@ -9407,7 +11484,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:25:36",
-   "last_seen": "2026-12-21T18:16:55",
+   "last_seen": "2026-12-22T16:22:08",
    "data_limite": ""
   },
   {
@@ -9486,7 +11563,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:25:32",
-   "last_seen": "2026-12-21T18:16:55",
+   "last_seen": "2026-12-22T16:22:08",
    "data_limite": "2026-12-09"
   },
   {
@@ -9555,7 +11632,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:25:28",
-   "last_seen": "2026-12-21T18:16:55",
+   "last_seen": "2026-12-22T16:22:08",
    "data_limite": ""
   },
   {
@@ -9624,7 +11701,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:25:18",
-   "last_seen": "2026-12-21T18:16:55",
+   "last_seen": "2026-12-22T16:22:08",
    "data_limite": ""
   },
   {
@@ -9701,7 +11778,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:25:16",
-   "last_seen": "2026-12-21T18:16:55",
+   "last_seen": "2026-12-22T16:22:08",
    "data_limite": "2026-08-24"
   },
   {
@@ -9771,7 +11848,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T14:25:13",
-   "last_seen": "2026-12-21T18:16:55",
+   "last_seen": "2026-12-22T16:22:08",
    "data_limite": "2027-02-12"
   },
   {
@@ -9840,7 +11917,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:25:08",
-   "last_seen": "2026-12-21T18:16:55",
+   "last_seen": "2026-12-22T16:22:08",
    "data_limite": ""
   },
   {
@@ -9906,7 +11983,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:23:40",
-   "last_seen": "2026-12-21T18:15:40",
+   "last_seen": "2026-12-22T16:21:13",
    "data_limite": ""
   },
   {
@@ -9977,7 +12054,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:23:39",
-   "last_seen": "2026-12-21T18:15:40",
+   "last_seen": "2026-12-22T16:21:13",
    "data_limite": "2026-06-30"
   },
   {
@@ -10051,7 +12128,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:23:36",
-   "last_seen": "2026-12-21T18:15:40",
+   "last_seen": "2026-12-22T16:21:13",
    "data_limite": "2026-06-12"
   },
   {
@@ -10123,7 +12200,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:23:35",
-   "last_seen": "2026-12-21T18:15:40",
+   "last_seen": "2026-12-22T16:21:13",
    "data_limite": "2026-04-17"
   },
   {
@@ -10202,7 +12279,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:23:32",
-   "last_seen": "2026-12-21T18:15:40",
+   "last_seen": "2026-12-22T16:21:13",
    "data_limite": "2026-05-01"
   },
   {
@@ -10273,7 +12350,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:23:30",
-   "last_seen": "2026-12-21T18:15:40",
+   "last_seen": "2026-12-22T16:21:13",
    "data_limite": "2026-03-27"
   },
   {
@@ -10344,7 +12421,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:23:27",
-   "last_seen": "2026-12-21T18:15:40",
+   "last_seen": "2026-12-22T16:21:13",
    "data_limite": "2026-03-27"
   },
   {
@@ -10415,7 +12492,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:23:25",
-   "last_seen": "2026-12-21T18:15:40",
+   "last_seen": "2026-12-22T16:21:13",
    "data_limite": "2026-07-10"
   },
   {
@@ -10489,7 +12566,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:23:22",
-   "last_seen": "2026-12-21T18:15:40",
+   "last_seen": "2026-12-22T16:21:13",
    "data_limite": "2026-03-27"
   },
   {
@@ -10563,7 +12640,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:23:19",
-   "last_seen": "2026-12-21T18:15:40",
+   "last_seen": "2026-12-22T16:21:13",
    "data_limite": "2026-04-02"
   },
   {
@@ -10632,7 +12709,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:23:16",
-   "last_seen": "2026-12-21T18:15:40",
+   "last_seen": "2026-12-22T16:21:13",
    "data_limite": ""
   },
   {
@@ -10699,7 +12776,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:23:15",
-   "last_seen": "2026-12-21T18:15:40",
+   "last_seen": "2026-12-22T16:21:13",
    "data_limite": ""
   },
   {
@@ -10765,7 +12842,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:23:13",
-   "last_seen": "2026-12-21T18:15:40",
+   "last_seen": "2026-12-22T16:21:13",
    "data_limite": ""
   },
   {
@@ -10834,7 +12911,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:23:10",
-   "last_seen": "2026-12-21T18:15:40",
+   "last_seen": "2026-12-22T16:21:13",
    "data_limite": ""
   },
   {
@@ -10901,7 +12978,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:23:06",
-   "last_seen": "2026-12-21T18:15:40",
+   "last_seen": "2026-12-22T16:21:13",
    "data_limite": ""
   },
   {
@@ -10970,7 +13047,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:22:56",
-   "last_seen": "2026-12-21T18:15:31",
+   "last_seen": "2026-12-22T16:21:07",
    "data_limite": ""
   },
   {
@@ -11039,7 +13116,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:22:53",
-   "last_seen": "2026-12-21T18:15:31",
+   "last_seen": "2026-12-22T16:21:07",
    "data_limite": ""
   },
   {
@@ -11108,7 +13185,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:22:50",
-   "last_seen": "2026-12-21T18:15:31",
+   "last_seen": "2026-12-22T16:21:07",
    "data_limite": ""
   },
   {
@@ -11177,7 +13254,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:22:50",
-   "last_seen": "2026-12-21T18:15:31",
+   "last_seen": "2026-12-22T16:21:07",
    "data_limite": ""
   },
   {
@@ -11246,7 +13323,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:22:50",
-   "last_seen": "2026-12-21T18:15:31",
+   "last_seen": "2026-12-22T16:21:07",
    "data_limite": ""
   },
   {
@@ -11315,7 +13392,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:22:50",
-   "last_seen": "2026-12-21T18:15:31",
+   "last_seen": "2026-12-22T16:21:07",
    "data_limite": ""
   },
   {
@@ -11384,7 +13461,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:22:50",
-   "last_seen": "2026-12-21T18:15:31",
+   "last_seen": "2026-12-22T16:21:07",
    "data_limite": ""
   },
   {
@@ -11453,7 +13530,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:22:50",
-   "last_seen": "2026-12-21T18:15:31",
+   "last_seen": "2026-12-22T16:21:07",
    "data_limite": ""
   },
   {
@@ -11522,7 +13599,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:22:50",
-   "last_seen": "2026-12-21T18:15:31",
+   "last_seen": "2026-12-22T16:21:07",
    "data_limite": ""
   },
   {
@@ -11591,7 +13668,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:22:50",
-   "last_seen": "2026-12-21T18:15:31",
+   "last_seen": "2026-12-22T16:21:07",
    "data_limite": ""
   },
   {
@@ -11660,7 +13737,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:22:50",
-   "last_seen": "2026-12-21T18:15:31",
+   "last_seen": "2026-12-22T16:21:07",
    "data_limite": ""
   },
   {
@@ -11729,7 +13806,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:22:50",
-   "last_seen": "2026-12-21T18:15:31",
+   "last_seen": "2026-12-22T16:21:07",
    "data_limite": ""
   },
   {
@@ -11797,7 +13874,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:22:50",
-   "last_seen": "2026-12-21T18:15:31",
+   "last_seen": "2026-12-22T16:21:07",
    "data_limite": ""
   },
   {
@@ -11866,7 +13943,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:22:50",
-   "last_seen": "2026-12-21T18:15:31",
+   "last_seen": "2026-12-22T16:21:07",
    "data_limite": ""
   },
   {
@@ -11935,7 +14012,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:22:50",
-   "last_seen": "2026-12-21T18:15:31",
+   "last_seen": "2026-12-22T16:21:07",
    "data_limite": ""
   },
   {
@@ -12003,7 +14080,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:19:22",
-   "last_seen": "2026-12-18T14:19:22",
+   "last_seen": "2026-12-22T16:17:47",
    "data_limite": ""
   },
   {
@@ -12069,7 +14146,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:19:21",
-   "last_seen": "2026-12-18T14:19:21",
+   "last_seen": "2026-12-22T16:17:47",
    "data_limite": ""
   },
   {
@@ -12138,7 +14215,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:19:21",
-   "last_seen": "2026-12-18T14:19:21",
+   "last_seen": "2026-12-22T16:17:47",
    "data_limite": ""
   },
   {
@@ -12200,7 +14277,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T14:19:19",
-   "last_seen": "2026-12-18T14:19:19",
+   "last_seen": "2026-12-22T16:17:47",
    "data_limite": "2027-06-29"
   },
   {
@@ -12268,7 +14345,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:19:18",
-   "last_seen": "2026-12-18T14:19:18",
+   "last_seen": "2026-12-22T16:17:47",
    "data_limite": ""
   },
   {
@@ -12330,7 +14407,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T14:19:16",
-   "last_seen": "2026-12-18T14:19:16",
+   "last_seen": "2026-12-22T16:17:47",
    "data_limite": "2026-12-30"
   },
   {
@@ -12396,7 +14473,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:19:15",
-   "last_seen": "2026-12-18T14:19:15",
+   "last_seen": "2026-12-22T16:17:47",
    "data_limite": ""
   },
   {
@@ -12465,7 +14542,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:19:13",
-   "last_seen": "2026-12-18T14:19:13",
+   "last_seen": "2026-12-22T16:17:47",
    "data_limite": ""
   },
   {
@@ -12535,7 +14612,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:19:13",
-   "last_seen": "2026-12-18T14:19:13",
+   "last_seen": "2026-12-22T16:17:47",
    "data_limite": ""
   },
   {
@@ -12602,7 +14679,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T14:17:13",
-   "last_seen": "2026-12-21T18:11:03",
+   "last_seen": "2026-12-22T16:16:25",
    "data_limite": "2026-12-31"
   },
   {
@@ -12666,7 +14743,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T14:17:11",
-   "last_seen": "2026-12-21T18:11:03",
+   "last_seen": "2026-12-22T16:16:25",
    "data_limite": "2026-12-31"
   },
   {
@@ -12737,7 +14814,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:17:09",
-   "last_seen": "2026-12-21T18:11:03",
+   "last_seen": "2026-12-22T16:16:25",
    "data_limite": ""
   },
   {
@@ -12799,7 +14876,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T14:17:08",
-   "last_seen": "2026-12-21T18:11:03",
+   "last_seen": "2026-12-22T16:16:25",
    "data_limite": "2026-12-31"
   },
   {
@@ -12865,7 +14942,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:17:07",
-   "last_seen": "2026-12-21T18:11:03",
+   "last_seen": "2026-12-22T16:16:25",
    "data_limite": ""
   },
   {
@@ -12927,7 +15004,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T14:17:06",
-   "last_seen": "2026-12-21T18:11:03",
+   "last_seen": "2026-12-22T16:16:25",
    "data_limite": "2026-12-31"
   },
   {
@@ -12995,7 +15072,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:17:03",
-   "last_seen": "2026-12-21T18:11:03",
+   "last_seen": "2026-12-22T16:16:25",
    "data_limite": ""
   },
   {
@@ -13071,7 +15148,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:17:01",
-   "last_seen": "2026-12-21T18:11:03",
+   "last_seen": "2026-12-22T16:16:25",
    "data_limite": "2025-11-21"
   },
   {
@@ -13141,7 +15218,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:17:00",
-   "last_seen": "2026-12-21T18:11:03",
+   "last_seen": "2026-12-22T16:16:25",
    "data_limite": ""
   },
   {
@@ -13221,7 +15298,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:16:56",
-   "last_seen": "2026-12-21T18:11:03",
+   "last_seen": "2026-12-22T16:16:25",
    "data_limite": "2026-04-24"
   },
   {
@@ -13289,7 +15366,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:16:54",
-   "last_seen": "2026-12-21T18:11:03",
+   "last_seen": "2026-12-22T16:16:25",
    "data_limite": ""
   },
   {
@@ -13367,7 +15444,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:16:52",
-   "last_seen": "2026-12-21T18:11:03",
+   "last_seen": "2026-12-22T16:16:25",
    "data_limite": "2026-10-30"
   },
   {
@@ -13441,7 +15518,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:16:49",
-   "last_seen": "2026-12-21T18:11:03",
+   "last_seen": "2026-12-22T16:16:25",
    "data_limite": ""
   },
   {
@@ -13510,7 +15587,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:16:46",
-   "last_seen": "2026-12-21T18:11:03",
+   "last_seen": "2026-12-22T16:16:25",
    "data_limite": ""
   },
   {
@@ -13578,7 +15655,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:16:44",
-   "last_seen": "2026-12-21T18:11:03",
+   "last_seen": "2026-12-22T16:16:25",
    "data_limite": ""
   },
   {
@@ -13647,7 +15724,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:35",
-   "last_seen": "2026-12-21T18:10:43",
+   "last_seen": "2026-12-22T16:12:53",
    "data_limite": ""
   },
   {
@@ -13716,7 +15793,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:33",
-   "last_seen": "2026-12-21T18:10:43",
+   "last_seen": "2026-12-22T16:12:53",
    "data_limite": ""
   },
   {
@@ -13785,7 +15862,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:31",
-   "last_seen": "2026-12-21T18:10:43",
+   "last_seen": "2026-12-22T16:12:53",
    "data_limite": ""
   },
   {
@@ -13855,7 +15932,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:30",
-   "last_seen": "2026-12-21T18:10:43",
+   "last_seen": "2026-12-22T16:12:53",
    "data_limite": ""
   },
   {
@@ -13924,7 +16001,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:28",
-   "last_seen": "2026-12-21T18:10:43",
+   "last_seen": "2026-12-22T16:12:53",
    "data_limite": ""
   },
   {
@@ -13993,7 +16070,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:27",
-   "last_seen": "2026-12-21T18:10:43",
+   "last_seen": "2026-12-22T16:12:53",
    "data_limite": ""
   },
   {
@@ -14062,7 +16139,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:26",
-   "last_seen": "2026-12-21T18:10:43",
+   "last_seen": "2026-12-22T16:12:53",
    "data_limite": ""
   },
   {
@@ -14131,7 +16208,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:25",
-   "last_seen": "2026-12-21T18:10:43",
+   "last_seen": "2026-12-22T16:12:53",
    "data_limite": ""
   },
   {
@@ -14200,7 +16277,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:22",
-   "last_seen": "2026-12-21T18:10:43",
+   "last_seen": "2026-12-22T16:12:53",
    "data_limite": ""
   },
   {
@@ -14269,7 +16346,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:21",
-   "last_seen": "2026-12-21T18:10:43",
+   "last_seen": "2026-12-22T16:12:53",
    "data_limite": ""
   },
   {
@@ -14338,7 +16415,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:20",
-   "last_seen": "2026-12-21T18:10:43",
+   "last_seen": "2026-12-22T16:12:53",
    "data_limite": ""
   },
   {
@@ -14407,7 +16484,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:19",
-   "last_seen": "2026-12-21T18:10:43",
+   "last_seen": "2026-12-22T16:12:53",
    "data_limite": ""
   },
   {
@@ -14476,7 +16553,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:18",
-   "last_seen": "2026-12-21T18:10:43",
+   "last_seen": "2026-12-22T16:12:53",
    "data_limite": ""
   },
   {
@@ -14545,7 +16622,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:17",
-   "last_seen": "2026-12-21T18:10:43",
+   "last_seen": "2026-12-22T16:12:53",
    "data_limite": ""
   },
   {
@@ -14614,7 +16691,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:15",
-   "last_seen": "2026-12-21T18:10:43",
+   "last_seen": "2026-12-22T16:12:53",
    "data_limite": ""
   },
   {
@@ -14683,7 +16760,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:05",
-   "last_seen": "2026-12-21T18:10:29",
+   "last_seen": "2026-12-22T16:12:49",
    "data_limite": ""
   },
   {
@@ -14752,7 +16829,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:05",
-   "last_seen": "2026-12-21T18:10:29",
+   "last_seen": "2026-12-22T16:12:49",
    "data_limite": ""
   },
   {
@@ -14821,7 +16898,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:05",
-   "last_seen": "2026-12-21T18:10:29",
+   "last_seen": "2026-12-22T16:12:49",
    "data_limite": ""
   },
   {
@@ -14890,7 +16967,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:05",
-   "last_seen": "2026-12-21T18:10:29",
+   "last_seen": "2026-12-22T16:12:49",
    "data_limite": ""
   },
   {
@@ -14959,7 +17036,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:05",
-   "last_seen": "2026-12-21T18:10:29",
+   "last_seen": "2026-12-22T16:12:49",
    "data_limite": ""
   },
   {
@@ -15028,7 +17105,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:05",
-   "last_seen": "2026-12-21T18:10:29",
+   "last_seen": "2026-12-22T16:12:49",
    "data_limite": ""
   },
   {
@@ -15097,7 +17174,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:05",
-   "last_seen": "2026-12-21T18:10:29",
+   "last_seen": "2026-12-22T16:12:49",
    "data_limite": ""
   },
   {
@@ -15166,7 +17243,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:05",
-   "last_seen": "2026-12-21T18:10:29",
+   "last_seen": "2026-12-22T16:12:49",
    "data_limite": ""
   },
   {
@@ -15235,7 +17312,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:05",
-   "last_seen": "2026-12-21T18:10:29",
+   "last_seen": "2026-12-22T16:12:49",
    "data_limite": ""
   },
   {
@@ -15304,7 +17381,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:05",
-   "last_seen": "2026-12-21T18:10:29",
+   "last_seen": "2026-12-22T16:12:49",
    "data_limite": ""
   },
   {
@@ -15373,7 +17450,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:05",
-   "last_seen": "2026-12-21T18:10:29",
+   "last_seen": "2026-12-22T16:12:49",
    "data_limite": ""
   },
   {
@@ -15442,7 +17519,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:05",
-   "last_seen": "2026-12-21T18:10:29",
+   "last_seen": "2026-12-22T16:12:49",
    "data_limite": ""
   },
   {
@@ -15511,7 +17588,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:05",
-   "last_seen": "2026-12-21T18:10:29",
+   "last_seen": "2026-12-22T16:12:49",
    "data_limite": ""
   },
   {
@@ -15580,7 +17657,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:05",
-   "last_seen": "2026-12-21T18:10:29",
+   "last_seen": "2026-12-22T16:12:49",
    "data_limite": ""
   },
   {
@@ -15647,7 +17724,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:11:32",
-   "last_seen": "2026-12-21T18:09:57",
+   "last_seen": "2026-12-22T16:12:22",
    "data_limite": ""
   },
   {
@@ -15716,7 +17793,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:11:28",
-   "last_seen": "2026-12-21T18:09:57",
+   "last_seen": "2026-12-22T16:12:22",
    "data_limite": ""
   },
   {
@@ -15785,7 +17862,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:11:28",
-   "last_seen": "2026-12-21T18:09:57",
+   "last_seen": "2026-12-22T16:12:22",
    "data_limite": ""
   },
   {
@@ -15854,7 +17931,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:11:10",
-   "last_seen": "2026-12-21T18:09:41",
+   "last_seen": "2026-12-22T16:12:11",
    "data_limite": ""
   },
   {
@@ -15923,7 +18000,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:11:10",
-   "last_seen": "2026-12-21T18:09:41",
+   "last_seen": "2026-12-22T16:12:11",
    "data_limite": ""
   },
   {
@@ -15992,7 +18069,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:11:10",
-   "last_seen": "2026-12-21T18:09:41",
+   "last_seen": "2026-12-22T16:12:11",
    "data_limite": ""
   },
   {
@@ -16061,7 +18138,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:11:10",
-   "last_seen": "2026-12-21T18:09:41",
+   "last_seen": "2026-12-22T16:12:11",
    "data_limite": ""
   },
   {
@@ -16130,7 +18207,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:11:10",
-   "last_seen": "2026-12-21T18:09:41",
+   "last_seen": "2026-12-22T16:12:11",
    "data_limite": ""
   },
   {
@@ -16199,7 +18276,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:11:10",
-   "last_seen": "2026-12-21T18:09:41",
+   "last_seen": "2026-12-22T16:12:11",
    "data_limite": ""
   },
   {
@@ -16268,7 +18345,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:11:10",
-   "last_seen": "2026-12-21T18:09:41",
+   "last_seen": "2026-12-22T16:12:11",
    "data_limite": ""
   },
   {
@@ -16337,7 +18414,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:11:10",
-   "last_seen": "2026-12-21T18:09:41",
+   "last_seen": "2026-12-22T16:12:11",
    "data_limite": ""
   },
   {
@@ -16406,7 +18483,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:11:10",
-   "last_seen": "2026-12-21T18:09:41",
+   "last_seen": "2026-12-22T16:12:11",
    "data_limite": ""
   },
   {
@@ -16475,7 +18552,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:11:10",
-   "last_seen": "2026-12-21T18:09:41",
+   "last_seen": "2026-12-22T16:12:11",
    "data_limite": ""
   },
   {
@@ -16544,7 +18621,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:10:10",
-   "last_seen": "2026-12-21T18:09:41",
+   "last_seen": "2026-12-22T16:12:11",
    "data_limite": ""
   },
   {
@@ -16613,7 +18690,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:10:10",
-   "last_seen": "2026-12-21T18:09:41",
+   "last_seen": "2026-12-22T16:12:11",
    "data_limite": ""
   },
   {
@@ -16682,7 +18759,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:10:10",
-   "last_seen": "2026-12-21T18:09:41",
+   "last_seen": "2026-12-22T16:12:11",
    "data_limite": ""
   },
   {
@@ -16751,7 +18828,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:10:10",
-   "last_seen": "2026-12-21T18:09:41",
+   "last_seen": "2026-12-22T16:12:11",
    "data_limite": ""
   },
   {
@@ -16820,7 +18897,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:10:10",
-   "last_seen": "2026-12-21T18:09:41",
+   "last_seen": "2026-12-22T16:12:11",
    "data_limite": ""
   },
   {
@@ -16889,7 +18966,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:08:38",
-   "last_seen": "2026-12-21T18:08:03",
+   "last_seen": "2026-12-22T16:10:39",
    "data_limite": ""
   },
   {
@@ -16958,7 +19035,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:08:38",
-   "last_seen": "2026-12-21T18:08:03",
+   "last_seen": "2026-12-22T16:10:39",
    "data_limite": ""
   },
   {
@@ -17029,7 +19106,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:08:28",
-   "last_seen": "2026-12-19T14:30:18",
+   "last_seen": "2026-12-22T16:10:29",
    "data_limite": ""
   },
   {
@@ -17098,7 +19175,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:08:28",
-   "last_seen": "2026-12-21T18:07:50",
+   "last_seen": "2026-12-22T16:10:29",
    "data_limite": ""
   },
   {
@@ -17167,7 +19244,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:08:28",
-   "last_seen": "2026-12-21T18:07:50",
+   "last_seen": "2026-12-22T16:10:29",
    "data_limite": ""
   },
   {
@@ -17236,7 +19313,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:08:28",
-   "last_seen": "2026-12-21T18:07:50",
+   "last_seen": "2026-12-22T16:10:29",
    "data_limite": ""
   },
   {
@@ -17307,7 +19384,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:08:27",
-   "last_seen": "2026-12-19T14:30:18",
+   "last_seen": "2026-12-22T16:10:29",
    "data_limite": ""
   },
   {
@@ -17378,7 +19455,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:08:25",
-   "last_seen": "2026-12-19T14:30:18",
+   "last_seen": "2026-12-22T16:10:29",
    "data_limite": ""
   },
   {
@@ -17449,7 +19526,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:08:23",
-   "last_seen": "2026-12-19T14:30:18",
+   "last_seen": "2026-12-22T16:10:29",
    "data_limite": ""
   },
   {
@@ -17520,7 +19597,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:08:22",
-   "last_seen": "2026-12-19T14:30:18",
+   "last_seen": "2026-12-22T16:10:29",
    "data_limite": ""
   },
   {
@@ -17591,7 +19668,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:08:05",
-   "last_seen": "2026-12-21T18:07:28",
+   "last_seen": "2026-12-22T16:10:12",
    "data_limite": "2026-04-17"
   },
   {
@@ -17668,7 +19745,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:08:04",
-   "last_seen": "2026-12-21T18:07:28",
+   "last_seen": "2026-12-22T16:10:12",
    "data_limite": "2026-04-03"
   },
   {
@@ -17744,7 +19821,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:08:02",
-   "last_seen": "2026-12-21T18:07:28",
+   "last_seen": "2026-12-22T16:10:12",
    "data_limite": "2026-01-30"
   },
   {
@@ -17815,7 +19892,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:08:00",
-   "last_seen": "2026-12-21T18:07:28",
+   "last_seen": "2026-12-22T16:10:12",
    "data_limite": "2025-11-14"
   },
   {
@@ -17885,7 +19962,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:07:58",
-   "last_seen": "2026-12-21T18:07:28",
+   "last_seen": "2026-12-22T16:10:12",
    "data_limite": ""
   },
   {
@@ -17958,7 +20035,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:07:56",
-   "last_seen": "2026-12-21T18:07:28",
+   "last_seen": "2026-12-22T16:10:12",
    "data_limite": "2025-10-17"
   },
   {
@@ -18027,7 +20104,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:07:55",
-   "last_seen": "2026-12-21T18:07:28",
+   "last_seen": "2026-12-22T16:10:12",
    "data_limite": ""
   },
   {
@@ -18101,7 +20178,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:07:55",
-   "last_seen": "2026-12-21T18:07:28",
+   "last_seen": "2026-12-22T16:10:12",
    "data_limite": "2023-01-27"
   },
   {
@@ -18170,7 +20247,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:07:55",
-   "last_seen": "2026-12-21T18:07:28",
+   "last_seen": "2026-12-22T16:10:12",
    "data_limite": ""
   },
   {
@@ -18239,7 +20316,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:07:53",
-   "last_seen": "2026-12-21T18:07:28",
+   "last_seen": "2026-12-22T16:10:12",
    "data_limite": ""
   },
   {
@@ -18315,7 +20392,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:07:51",
-   "last_seen": "2026-12-21T18:07:28",
+   "last_seen": "2026-12-22T16:10:12",
    "data_limite": "2023-01-20"
   },
   {
@@ -18383,7 +20460,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:07:49",
-   "last_seen": "2026-12-21T18:07:28",
+   "last_seen": "2026-12-22T16:10:12",
    "data_limite": ""
   },
   {
@@ -18457,7 +20534,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:07:47",
-   "last_seen": "2026-12-21T18:07:28",
+   "last_seen": "2026-12-22T16:10:12",
    "data_limite": "2023-10-16"
   },
   {
@@ -18526,7 +20603,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:07:47",
-   "last_seen": "2026-12-21T18:07:28",
+   "last_seen": "2026-12-22T16:10:12",
    "data_limite": ""
   },
   {
@@ -18595,7 +20672,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:07:45",
-   "last_seen": "2026-12-21T18:07:28",
+   "last_seen": "2026-12-22T16:10:12",
    "data_limite": ""
   },
   {
@@ -18664,7 +20741,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:01:39",
-   "last_seen": "2026-12-21T18:06:04",
+   "last_seen": "2026-12-22T16:03:39",
    "data_limite": ""
   },
   {
@@ -18733,7 +20810,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:01:39",
-   "last_seen": "2026-12-21T18:06:04",
+   "last_seen": "2026-12-22T16:03:39",
    "data_limite": ""
   }
  ]
