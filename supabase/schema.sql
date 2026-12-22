@@ -210,3 +210,47 @@ grant execute on function public.alertas_token_ok(text) to service_role;
 -- (status rascunho | aprovada | sem_criterios). Funções: regua-edital (lê o PDF e extrai a régua; só admin)
 -- e pre-analise (habilitação formal + nota de mérito pela régua aprovada; gasta 1 crédito).
 -- Ambas precisam do segredo ANTHROPIC_API_KEY nas Edge Functions.
+
+-- ============ PESQUISA CIENTÍFICA (2ª ferramenta paga; migração "pesquisa_cientifica") ============
+-- Função pesquisa-cientifica: busca artigos no OpenAlex a partir da proposta (ou de um tema) e devolve
+-- panorama da literatura, trabalhos mais próximos, lacunas, grau de novidade e rascunho da seção de
+-- estado da arte, citando só artigos encontrados. Gasta 1 crédito (administrador não gasta).
+-- Segredos: ANTHROPIC_API_KEY (obrigatório) e OPENALEX_MAILTO (opcional, e-mail de contato para o OpenAlex).
+create table if not exists public.pesquisas_cientificas (
+  id uuid primary key default gen_random_uuid(),
+  user_id uuid not null references auth.users(id) on delete cascade,
+  proposta_id uuid references public.propostas(id) on delete set null,
+  tema text not null check (char_length(tema) between 1 and 4000),
+  total_artigos int not null default 0,
+  novidade text check (novidade in ('alto','médio','baixo','indefinido')),
+  resultado jsonb not null check (pg_column_size(resultado) < 400000),
+  criado_em timestamptz not null default now()
+);
+create index if not exists pesquisas_cientificas_user on public.pesquisas_cientificas(user_id, criado_em desc);
+alter table public.pesquisas_cientificas enable row level security;
+revoke all on public.pesquisas_cientificas from public, anon, authenticated;
+grant select, delete on public.pesquisas_cientificas to authenticated;  -- só a função grava (service_role)
+drop policy if exists ver on public.pesquisas_cientificas;
+create policy ver on public.pesquisas_cientificas for select to authenticated using (user_id = (select auth.uid()) or (select public.eh_admin()));
+drop policy if exists apagar on public.pesquisas_cientificas;
+create policy apagar on public.pesquisas_cientificas for delete to authenticated using (user_id = (select auth.uid()));
+
+-- Créditos: o extrato passa a dizer em qual ferramenta o crédito foi usado (padrão continua "pré-análise").
+drop function if exists public.gastar_credito(uuid, text);
+drop function if exists public.devolver_credito(uuid, text);
+create or replace function public.gastar_credito(p_user uuid, p_ref text, p_motivo text default 'pré-análise') returns boolean
+language plpgsql security definer set search_path = '' as $$
+begin
+  update public.creditos set saldo = saldo - 1, atualizado_em = now() where user_id = p_user and saldo > 0;
+  if not found then return false; end if;
+  insert into public.creditos_movimentos(user_id, quantidade, motivo, referencia) values (p_user, -1, p_motivo, p_ref);
+  return true;
+end $$;
+create or replace function public.devolver_credito(p_user uuid, p_ref text, p_motivo text default 'pré-análise') returns void
+language plpgsql security definer set search_path = '' as $$
+begin
+  insert into public.creditos(user_id, saldo) values (p_user, 1) on conflict (user_id) do update set saldo = public.creditos.saldo + 1, atualizado_em = now();
+  insert into public.creditos_movimentos(user_id, quantidade, motivo, referencia) values (p_user, 1, 'devolução: falha na ' || p_motivo, p_ref);
+end $$;
+revoke all on function public.gastar_credito(uuid, text, text), public.devolver_credito(uuid, text, text) from public, anon, authenticated;
+grant execute on function public.gastar_credito(uuid, text, text), public.devolver_credito(uuid, text, text) to service_role;
