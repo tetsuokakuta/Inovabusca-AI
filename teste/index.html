@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>InovaBusca AI — teste das ferramentas pagas</title>
+<style>
+  :root { --fundo:#f8fafc; --cartao:#fff; --texto:#0f172a; --suave:#475569; --borda:#e2e8f0; --marca:#4f46e5; --marca-suave:#eef2ff;
+          --ok:#047857; --ok-suave:#ecfdf5; --alerta:#b45309; --alerta-suave:#fffbeb; --erro:#b91c1c; --erro-suave:#fef2f2; }
+  @media (prefers-color-scheme: dark) { :root { --fundo:#0b1120; --cartao:#111827; --texto:#e5e7eb; --suave:#9ca3af; --borda:#1f2937; --marca:#818cf8; --marca-suave:#1e1b4b;
+          --ok:#34d399; --ok-suave:#052e1f; --alerta:#fbbf24; --alerta-suave:#2a1f05; --erro:#f87171; --erro-suave:#2a0b0b; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--fundo); color:var(--texto); font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:20px 16px 60px; }
+  h1 { font-size:22px; margin:0 0 4px; } h2 { font-size:17px; margin:0 0 10px; } h3 { font-size:15px; margin:18px 0 8px; }
+  .faixa { background:var(--alerta-suave); color:var(--alerta); border:1px solid var(--borda); border-radius:10px; padding:10px 12px; margin:12px 0 18px; font-size:14px; }
+  .cartao { background:var(--cartao); border:1px solid var(--borda); border-radius:12px; padding:16px; margin-bottom:16px; }
+  label { display:block; font-weight:600; font-size:13px; margin:10px 0 4px; }
+  input, textarea, select { width:100%; padding:9px 10px; border:1px solid var(--borda); border-radius:8px; background:var(--fundo); color:var(--texto); font:inherit; }
+  textarea { min-height:80px; resize:vertical; }
+  .grade { display:grid; grid-template-columns:1fr 1fr; gap:0 14px; } @media (max-width:640px) { .grade { grid-template-columns:1fr; } }
+  .dica { color:var(--suave); font-size:13px; margin-top:4px; }
+  button { font:inherit; border-radius:8px; padding:9px 14px; border:1px solid var(--borda); background:var(--cartao); color:var(--texto); cursor:pointer; }
+  button.principal { background:var(--marca); border-color:var(--marca); color:#fff; font-weight:600; }
+  button:disabled { opacity:.55; cursor:wait; }
+  .abas { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:14px; }
+  .abas button[aria-selected="true"] { background:var(--marca-suave); border-color:var(--marca); color:var(--marca); font-weight:600; }
+  .linha { display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin-top:14px; }
+  .modo { display:flex; gap:16px; flex-wrap:wrap; } .modo label { display:flex; gap:6px; align-items:center; font-weight:500; margin:6px 0; } .modo input { width:auto; }
+  #status { font-size:14px; color:var(--suave); } #status.erro { color:var(--erro); }
+  .etiqueta { display:inline-block; font-size:12px; font-weight:600; border-radius:999px; padding:2px 9px; margin-right:6px; background:var(--marca-suave); color:var(--marca); }
+  .etiqueta.alta, .etiqueta.alto { background:var(--ok-suave); color:var(--ok); } .etiqueta.média, .etiqueta.médio { background:var(--alerta-suave); color:var(--alerta); }
+  .etiqueta.baixa, .etiqueta.baixo { background:var(--erro-suave); color:var(--erro); }
+  .item { border-top:1px solid var(--borda); padding:10px 0; } .item:first-child { border-top:0; }
+  .item .titulo { font-weight:600; } .suave { color:var(--suave); font-size:13px; }
+  ul { margin:6px 0; padding-left:20px; } a { color:var(--marca); overflow-wrap:anywhere; }
+  .texto { white-space:pre-wrap; }
+  details { margin-top:10px; } summary { cursor:pointer; color:var(--suave); }
+  pre { overflow:auto; max-height:420px; background:var(--fundo); border:1px solid var(--borda); border-radius:8px; padding:10px; font-size:12px; }
+  [hidden] { display:none !important; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Laboratório das ferramentas pagas</h1>
+  <div class="suave">InovaBusca AI · página de teste</div>
+  <div class="faixa"><strong>Página de teste, fora do site oficial.</strong> Roda no navegador o mesmo código das ferramentas pagas, sem login, sem créditos e sem salvar nada. A IA usa a chave da API Anthropic colada abaixo, que fica só nesta aba e some ao recarregar.</div>
+
+  <section class="cartao">
+    <h2>1. Chave da API Anthropic</h2>
+    <input id="chave" type="password" autocomplete="off" placeholder="sk-ant-..." aria-label="Chave da API Anthropic">
+    <div class="dica">Use uma chave com limite de gastos. Ela vai direto do seu navegador para api.anthropic.com. Cada teste faz 2 chamadas à IA (modelo <span id="modelo"></span>).</div>
+  </section>
+
+  <section class="cartao">
+    <h2>2. Projeto</h2>
+    <div class="modo" role="radiogroup" aria-label="Como descrever o projeto">
+      <label><input type="radio" name="modo" value="tema" checked> Tema livre</label>
+      <label><input type="radio" name="modo" value="proposta"> Proposta (formato do template)</label>
+    </div>
+    <div id="caixaTema">
+      <label for="tema">Descrição do projeto</label>
+      <textarea id="tema" placeholder="Ex.: Desenvolver um biossensor eletroquímico de baixo custo para detectar mastite subclínica no leite, direto na fazenda..."></textarea>
+      <div class="dica">De 30 a 4.000 caracteres.</div>
+    </div>
+    <div id="caixaProposta" hidden>
+      <div class="grade">
+        <div><label for="pTitulo">Título</label><input id="pTitulo"></div>
+        <div><label for="pPalavras">Palavras-chave (separadas por vírgula)</label><input id="pPalavras"></div>
+      </div>
+      <label for="pResumo">2. Resumo executivo</label><textarea id="pResumo"></textarea>
+      <label for="pProblema">3. Problema e estado da arte</label><textarea id="pProblema"></textarea>
+      <label for="pSolucao">4. Solução, grau de inovação e TRL</label><textarea id="pSolucao"></textarea>
+      <label for="pMetodologia">6. Metodologia e plano de trabalho</label><textarea id="pMetodologia"></textarea>
+      <label for="pEquipe">8. Equipe e parcerias</label><textarea id="pEquipe"></textarea>
+    </div>
+    <div class="grade">
+      <div><label for="uf">Estado da proponente</label>
+        <select id="uf"><option value="">Não informar</option></select></div>
+      <div><label for="desde">Publicações a partir de</label><input id="desde" type="number" min="1990" step="1"></div>
+    </div>
+    <div class="linha"><button id="exemplo" type="button">Preencher com um exemplo</button></div>
+  </section>
+
+  <section class="cartao">
+    <h2>3. Ferramenta</h2>
+    <div class="abas" role="tablist">
+      <button role="tab" aria-selected="true" data-ferramenta="pesquisa">Pesquisa científica</button>
+      <button role="tab" aria-selected="false" data-ferramenta="parceiros">Parceiros estratégicos</button>
+    </div>
+    <div id="opPesquisa" class="dica">Busca artigos no OpenAlex e escreve o panorama da literatura, os trabalhos mais próximos, lacunas, grau de novidade e um rascunho da seção de estado da arte, citando só artigos encontrados.</div>
+    <div id="opParceiros" hidden>
+      <div class="dica">Encontra universidades, ICTs, empresas e pesquisadores que publicam sobre o que o projeto precisa, com os trabalhos como prova, e indica tipos de fornecedor a procurar.</div>
+      <label for="abrangencia">Abrangência</label>
+      <select id="abrangencia"><option value="brasil">Só instituições do Brasil</option><option value="mundo">Brasil e exterior</option></select>
+    </div>
+    <div class="linha"><button id="rodar" class="principal" type="button">Rodar teste</button><span id="status" role="status" aria-live="polite"></span></div>
+  </section>
+
+  <section id="saida" class="cartao" hidden></section>
+</main>
+
+<script type="module">
+import { MODELO, iaComChave, pesquisar, baseCientifica, buscarParceiros, baseParceiros } from "./ferramentas.js";
+
+const $ = (id) => document.getElementById(id);
+const UFS = ["AC","AL","AP","AM","BA","CE","DF","ES","GO","MA","MT","MS","MG","PA","PB","PR","PE","PI","RJ","RN","RS","RO","RR","SC","SP","SE","TO"];
+UFS.forEach((u) => $("uf").append(new Option(u, u)));
+$("modelo").textContent = MODELO;
+const ano = new Date().getFullYear();
+let ferramenta = "pesquisa";
+const atualizarDesde = () => { $("desde").value = ferramenta === "pesquisa" ? ano - 10 : ano - 8; };
+atualizarDesde();
+
+document.querySelectorAll("[name=modo]").forEach((r) => r.addEventListener("change", () => {
+  const proposta = document.querySelector("[name=modo]:checked").value === "proposta";
+  $("caixaTema").hidden = proposta; $("caixaProposta").hidden = !proposta;
+}));
+document.querySelectorAll("[data-ferramenta]").forEach((b) => b.addEventListener("click", () => {
+  ferramenta = b.dataset.ferramenta;
+  document.querySelectorAll("[data-ferramenta]").forEach((x) => x.setAttribute("aria-selected", String(x === b)));
+  $("opPesquisa").hidden = ferramenta !== "pesquisa"; $("opParceiros").hidden = ferramenta !== "parceiros";
+  atualizarDesde();
+}));
+$("exemplo").addEventListener("click", () => {
+  $("tema").value = "Desenvolver um biossensor eletroquímico de baixo custo, com eletrodos serigrafados e leitura por celular, para detectar mastite subclínica no leite de vacas direto na fazenda, substituindo a contagem de células somáticas feita em laboratório. Público: pequenos e médios produtores de leite de Minas Gerais.";
+  $("pTitulo").value = "Biossensor de baixo custo para mastite subclínica";
+  $("pPalavras").value = "biossensor, mastite, leite, eletroquímica, agricultura de precisão";
+  $("pProblema").value = "A mastite subclínica causa grandes perdas na produção de leite e só é detectada por análise de laboratório, cara e demorada.";
+  $("pSolucao").value = "Biossensor eletroquímico com eletrodos serigrafados e leitor conectado ao celular, com resultado em minutos na própria fazenda. TRL inicial 3.";
+  $("uf").value = "MG";
+});
+
+// Saída: tudo entra como texto (nunca HTML) e só links https viram link.
+function el(tag, props = {}, ...filhos) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(props)) if (k === "class") e.className = v; else e.setAttribute(k, v);
+  for (const f of filhos.flat()) if (f != null && f !== "") e.append(f instanceof Node ? f : String(f));
+  return e;
+}
+const link = (url, texto) => (typeof url === "string" && url.startsWith("https://")) ? el("a", { href: url, target: "_blank", rel: "noopener noreferrer" }, texto || url) : (texto || "");
+const lista = (itens) => itens?.length ? el("ul", {}, itens.map((t) => el("li", {}, t))) : el("p", { class: "suave" }, "Nada indicado.");
+const evidencias = (evs) => el("ul", {}, (evs || []).map((e) => el("li", { class: "suave" }, link(e.link, e.titulo), ` (${e.ano ?? "s.d."})`)));
+
+function mostrarPesquisa(r) {
+  const s = r.sintese, out = [];
+  if (r.vazio) return [el("p", {}, "Nenhum artigo encontrado. Na versão paga o crédito seria devolvido.")];
+  out.push(el("p", {}, el("span", { class: `etiqueta ${s.novidade.grau}` }, `Novidade: ${s.novidade.grau}`), s.novidade.justificativa));
+  out.push(el("h3", {}, "Panorama da literatura"), el("p", { class: "texto" }, s.panorama));
+  if (s.tendencias?.length) out.push(el("h3", {}, "Tendências"), lista(s.tendencias));
+  out.push(el("h3", {}, "Trabalhos mais próximos"));
+  out.push(el("div", {}, s.trabalhos_mais_proximos.length ? s.trabalhos_mais_proximos.map((t) => el("div", { class: "item" },
+    el("div", { class: "titulo" }, `[${t.n}] `, link(t.link, t.titulo)), el("div", {}, "Semelhança: ", t.semelhanca), el("div", {}, "Diferença do projeto: ", t.diferenca))) : el("p", { class: "suave" }, "Nenhum.")));
+  out.push(el("h3", {}, "Lacunas"), lista(s.lacunas), el("h3", {}, "Como fortalecer a proposta"), lista(s.sugestoes));
+  out.push(el("h3", {}, "Rascunho para a seção “Problema e estado da arte”"), el("p", { class: "texto" }, s.rascunho_secao));
+  out.push(el("h3", {}, `Referências (${r.artigos.length} artigos encontrados)`));
+  out.push(el("div", {}, r.artigos.map((a) => el("div", { class: "item" },
+    el("div", {}, a.relevante ? el("span", { class: "etiqueta alta" }, "relevante") : null, `[${a.n}] `, a.referencia_abnt),
+    el("div", { class: "suave" }, `${a.citacoes} citações · `, a.acesso_aberto ? "acesso aberto · " : "", link(a.link, "abrir"))))));
+  out.push(el("p", { class: "suave" }, `Consultas usadas: ${r.consultas.join(" · ")}`));
+  return out;
+}
+
+function mostrarParceiros(r) {
+  const out = [];
+  if (r.vazio) return [el("p", {}, "Nenhum grupo de pesquisa encontrado. Na versão paga o crédito seria devolvido.")];
+  out.push(el("h3", {}, "O que o projeto precisa buscar fora"), lista(r.competencias.map((c) => `${c.nome}: ${c.por_que}`)));
+  const bloco = (titulo, itens, desc) => { out.push(el("h3", {}, `${titulo} (${itens.length})`)); out.push(itens.length ? el("div", {}, itens.map(desc)) : el("p", { class: "suave" }, "Nenhum com aderência.")); };
+  const inst = (i) => el("div", { class: "item" },
+    el("div", { class: "titulo" }, el("span", { class: `etiqueta ${i.aderencia}` }, i.aderencia), i.mesmo_estado ? el("span", { class: "etiqueta" }, "mesmo estado") : null, link(i.site, i.nome)),
+    el("div", { class: "suave" }, `${i.tipo_rotulo} · ${[i.cidade, i.estado, i.pais].filter(Boolean).join(", ")} · ${i.artigos} trabalho(s) no tema`),
+    el("div", {}, el("strong", {}, i.papel), ` — ${i.competencia}`), el("div", {}, i.por_que), evidencias(i.evidencias));
+  bloco("Universidades e ICTs", r.instituicoes, inst);
+  bloco("Empresas que publicam no tema", r.empresas, inst);
+  bloco("Pesquisadores", r.pesquisadores, (p) => el("div", { class: "item" },
+    el("div", { class: "titulo" }, el("span", { class: `etiqueta ${p.aderencia}` }, p.aderencia), p.mesmo_estado ? el("span", { class: "etiqueta" }, "mesmo estado") : null, p.nome, p.orcid ? [" · ", link(p.orcid, "ORCID")] : null),
+    el("div", { class: "suave" }, `${p.instituicao || "instituição não informada"} · ${p.artigos} trabalho(s) no tema`),
+    el("div", {}, el("strong", {}, p.papel), ` — ${p.competencia}`), el("div", {}, p.por_que), evidencias(p.evidencias)));
+  out.push(el("h3", {}, "Tipos de fornecedor a procurar"));
+  out.push(r.fornecedores.length ? el("div", {}, r.fornecedores.map((f) => el("div", { class: "item" }, el("div", { class: "titulo" }, f.categoria), el("div", {}, "Para quê: ", f.para_que), el("div", {}, "Onde procurar: ", f.como_encontrar)))) : el("p", { class: "suave" }, "Nenhum."));
+  out.push(el("h3", {}, "Competências sem candidato"), lista(r.competencias_sem_candidato), el("h3", {}, "Próximos passos"), lista(r.proximos_passos));
+  out.push(el("p", { class: "suave" }, `${r.total_trabalhos} trabalhos analisados · consultas: ${r.consultas.join(" · ")}`));
+  return out;
+}
+
+$("rodar").addEventListener("click", async () => {
+  const chave = $("chave").value.trim(), status = $("status");
+  status.className = "";
+  const proposta = document.querySelector("[name=modo]:checked").value === "proposta";
+  const tema = $("tema").value.trim();
+  if (!chave) { status.className = "erro"; status.textContent = "Cole a chave da API."; return; }
+  if (!proposta && (tema.length < 30 || tema.length > 4000)) { status.className = "erro"; status.textContent = "Descreva o projeto em 30 a 4.000 caracteres."; return; }
+  if (proposta && !$("pTitulo").value.trim()) { status.className = "erro"; status.textContent = "Dê um título à proposta."; return; }
+  const uf = $("uf").value || null;
+  const p = proposta ? { titulo: $("pTitulo").value.trim(), dados: { uf, palavras_chave: $("pPalavras").value.trim() },
+    secoes: { resumo: $("pResumo").value, problema: $("pProblema").value, solucao: $("pSolucao").value, metodologia: $("pMetodologia").value, equipe: $("pEquipe").value } } : null;
+  const desde = Math.min(ano, Math.max(1990, Number($("desde").value) || ano - 10));
+  const usos = [], inicio = performance.now();
+  const ia = iaComChave(chave, (u) => { usos.push(u); status.textContent = usos.length === 1 ? "Buscando na base OpenAlex e analisando…" : "Finalizando…"; });
+  $("rodar").disabled = true; status.textContent = "Lendo o projeto…"; $("saida").hidden = true;
+  try {
+    const r = ferramenta === "pesquisa"
+      ? await pesquisar(baseCientifica(p, tema, null), { desde, ia })
+      : await buscarParceiros(baseParceiros(p, tema, null), { desde, brasil: $("abrangencia").value === "brasil", uf, ia });
+    const tokens = usos.reduce((t, u) => ({ ent: t.ent + (u.input_tokens || 0), sai: t.sai + (u.output_tokens || 0) }), { ent: 0, sai: 0 });
+    const s = $("saida"); s.replaceChildren();
+    s.append(el("h2", {}, ferramenta === "pesquisa" ? "Resultado: pesquisa científica" : "Resultado: parceiros estratégicos"));
+    s.append(el("p", { class: "suave" }, `Levou ${Math.round((performance.now() - inicio) / 1000)} s · ${tokens.ent.toLocaleString("pt-BR")} tokens de entrada e ${tokens.sai.toLocaleString("pt-BR")} de saída · na versão paga custaria 1 crédito`));
+    s.append(...(ferramenta === "pesquisa" ? mostrarPesquisa(r) : mostrarParceiros(r)));
+    const bruto = JSON.stringify(r, null, 2);
+    const baixar = el("button", { type: "button" }, "Baixar resultado (JSON)");
+    baixar.addEventListener("click", () => { const a = el("a", { href: URL.createObjectURL(new Blob([bruto], { type: "application/json" })), download: `teste-${ferramenta}.json` }); a.click(); });
+    s.append(el("div", { class: "linha" }, baixar), el("details", {}, el("summary", {}, "Ver resposta completa"), el("pre", {}, bruto)));
+    s.hidden = false; status.textContent = "Pronto."; s.scrollIntoView({ behavior: "smooth" });
+  } catch (e) {
+    status.className = "erro";
+    const msg = String(e?.message || e);
+    status.textContent = msg.includes("401") ? "Chave da API recusada. Confira a chave." : msg.includes("OpenAlex") ? "A base de artigos (OpenAlex) não respondeu. Tente de novo em instantes." : `Falhou: ${msg.slice(0, 240)}`;
+  } finally { $("rodar").disabled = false; }
+});
+</script>
+</body>
+</html>

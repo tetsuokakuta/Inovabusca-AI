@@ -44,7 +44,7 @@ export async function buscarOpenAlex(consulta: string, opts: { desde?: number; p
   u.searchParams.set("filter", filtros.join(","));
   u.searchParams.set("per-page", String(opts.porConsulta ?? 15));
   u.searchParams.set("select", CAMPOS);
-  const mail = Deno.env.get("OPENALEX_MAILTO");
+  let mail = ""; try { mail = Deno.env.get("OPENALEX_MAILTO") || ""; } catch { /* fora do Deno (página de teste) */ }
   if (mail) u.searchParams.set("mailto", mail);
   const r = await f(u.toString(), { headers: { "User-Agent": "InovaBuscaBot/1.0 (+https://inovabusca.com.br)" } });
   if (!r.ok) throw new Error(`OpenAlex ${r.status}`);
