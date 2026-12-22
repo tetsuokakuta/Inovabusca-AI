@@ -188,6 +188,36 @@ sources:
   rede: brasil
   busca: site:gov.br/capes edital inscrições abertas
   exige: capes
+- id: mcti-pap
+  nome: MCTI — Plataforma de Apoio ao Pesquisador (PAP)
+  esfera: Federal
+  uf: Nacional
+  aba_monitorada: PAP > Oportunidades e chamadas
+  url_aba: https://pap.mcti.gov.br/
+  ativo: true
+  render: js
+  link_selector: a
+  include: null
+  exclude: null
+  max_itens: 25
+  rede: brasil
+  busca: site:pap.mcti.gov.br (chamada OR edital OR oportunidade)
+  exige: mcti|pap\.mcti
+- id: cgee-ofi
+  nome: CGEE — OFI
+  esfera: Federal
+  uf: Nacional
+  aba_monitorada: OFI > Oportunidades de fomento
+  url_aba: https://ofi.cgee.org.br/
+  ativo: true
+  render: js
+  link_selector: a
+  include: null
+  exclude: null
+  max_itens: 25
+  rede: brasil
+  busca: site:ofi.cgee.org.br (chamada OR edital OR oportunidade)
+  exige: cgee
 - id: embrapii
   nome: Embrapii
   esfera: Federal
