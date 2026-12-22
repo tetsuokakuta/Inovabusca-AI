@@ -218,6 +218,21 @@ sources:
   rede: brasil
   busca: site:ofi.cgee.org.br (chamada OR edital OR oportunidade)
   exige: cgee
+- id: fgv-rede-pesquisa
+  nome: FGV — Rede de Pesquisa (Oportunidades de financiamento)
+  esfera: Privado - Empresas & Institutos de P&D
+  uf: Nacional
+  aba_monitorada: Rede de Pesquisa > Oportunidade de financiamento
+  url_aba: https://rededepesquisa.fgv.br/oportunidade-de-financiamento
+  ativo: true
+  render: js
+  link_selector: a
+  include: null
+  exclude: null
+  max_itens: 25
+  rede: brasil
+  busca: site:rededepesquisa.fgv.br oportunidade de financiamento (chamada OR edital)
+  exige: fgv
 - id: embrapii
   nome: Embrapii
   esfera: Federal
