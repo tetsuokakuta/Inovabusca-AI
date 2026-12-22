@@ -22,6 +22,16 @@
     }
     .titulo { font-family: 'Plus Jakarta Sans', 'Inter', sans-serif; }
     :focus-visible { outline: 3px solid #22d3ee; outline-offset: 2px; }
+    /* Lume, a mascote: brilho e entrada dos capítulos da história */
+    .lume-brilho { filter: drop-shadow(0 0 28px rgba(61, 245, 176, .28)); }
+    .lume-cap { opacity: 1; transform: none; transition: opacity .7s ease, transform .7s ease; }
+    .lume-cap.lume-oculto { opacity: 0; transform: translateY(28px); }
+    @keyframes lume-flutua { from { transform: translateY(0); } to { transform: translateY(-10px); } }
+    .lume-flutua { animation: lume-flutua 3.2s ease-in-out infinite alternate; }
+    @media (prefers-reduced-motion: reduce) {
+      .lume-cap, .lume-cap.lume-oculto { opacity: 1; transform: none; transition: none; }
+      .lume-flutua { animation: none; }
+    }
     /* Barra de rolagem refinada */
     ::-webkit-scrollbar {
       width: 6px;
@@ -3811,6 +3821,111 @@
       );
     }
 
+    // ============ LUME, A MASCOTE (vaga-lume cientista) ============
+    const LUME = {
+      acenando: 'Lume acenando, com um frasco luminoso na mão',
+      apontando: 'Lume apontando para o lado',
+      descoberta: 'Lume surpresa, olhando para o frasco luminoso',
+      comemorando: 'Lume comemorando com os braços erguidos',
+      preocupada: 'Lume preocupada, com a luz fraca',
+      acolhendo: 'Lume sorrindo de olhos fechados',
+    };
+    function Lume({ pose = 'acenando', className = '', decorativa = false }) {
+      return (
+        <img src={`midia/lume/lume-${pose}.webp`} alt={decorativa ? '' : LUME[pose]} aria-hidden={decorativa ? 'true' : undefined}
+          className={`select-none object-contain ${className}`} loading="lazy" decoding="async" draggable="false" />
+      );
+    }
+    // Balão de fala da Lume (usado no Match a TAP e na busca)
+    function LumeDiz({ pose, titulo, children, tom = 'claro' }) {
+      const escuro = tom === 'escuro';
+      return (
+        <div className={`flex items-center gap-4 rounded-2xl border p-4 ${escuro ? 'bg-slate-900 border-slate-700 text-white' : 'bg-white border-slate-200 text-slate-800'}`} role="note">
+          <Lume pose={pose} decorativa className="w-16 h-20 sm:w-20 sm:h-24 shrink-0" />
+          <div className="text-sm leading-relaxed">
+            <p className={`font-bold ${escuro ? 'text-emerald-300' : 'text-slate-900'}`}>{titulo}</p>
+            <div className={escuro ? 'text-slate-300' : 'text-slate-600'}>{children}</div>
+          </div>
+        </div>
+      );
+    }
+    function LumeNoMatch({ matches }) {
+      const top = matches[0];
+      if (!top) return (
+        <LumeDiz pose="preocupada" titulo="Lume: ainda não achei um edital para este projeto">
+          Tente outras palavras-chave ou mude o estado e o porte. Edital novo entra toda semana, e com cadastro você é avisado.
+        </LumeDiz>
+      );
+      const falta = (top.lacunas || [])[0];
+      if (top.score >= 75) return (
+        <LumeDiz pose="comemorando" titulo={`Lume: achei um edital que combina com o seu projeto (${top.score}%)`}>
+          {top.edital.titulo}. {falta ? `Ainda falta: ${String(falta).replace(/\.$/, '')}. Vamos ver?` : 'Confira as regras no edital oficial antes de enviar.'}
+        </LumeDiz>
+      );
+      return (
+        <LumeDiz pose="apontando" titulo={`Lume: o mais próximo chega a ${top.score}%`}>
+          {top.edital.titulo}. {falta ? `O que mais pesa: ${String(falta).replace(/\.$/, '')}.` : 'Veja abaixo o que cada edital pede.'} Ajustar o projeto pode subir a nota.
+        </LumeDiz>
+      );
+    }
+
+    // História da Lume na página inicial: quatro capítulos que entram ao rolar a página
+    function HistoriaLume({ total, fontes, novoProjeto }) {
+      const ref = useRef(null);
+      useEffect(() => {
+        const caps = ref.current ? [...ref.current.querySelectorAll('.lume-cap')] : [];
+        if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        caps.forEach((c) => c.classList.add('lume-oculto'));
+        const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.remove('lume-oculto'); io.unobserve(e.target); } }), { threshold: 0.2 });
+        caps.forEach((c) => io.observe(c));
+        return () => io.disconnect();
+      }, []);
+      const capitulos = [
+        ['preocupada', 'Capítulo 1', 'Boas ideias se perdem no escuro',
+          'Os editais de inovação ficam espalhados em dezenas de portais de agências, fundações estaduais e empresas. Cada um com regras, prazos e retificações próprias. Muita gente só fica sabendo quando o prazo já passou.'],
+        ['descoberta', 'Capítulo 2', 'Uma vaga-lume que virou cientista',
+          `Vaga-lumes se encontram pela luz. A Lume usa a dela para achar editais: as antenas varrem ${fontes} fontes oficiais, e cada prazo é conferido na página da própria chamada antes de entrar no site. Hoje são ${total} oportunidades abertas.`],
+        ['apontando', 'Capítulo 3', 'Ela ilumina o caminho até o seu projeto',
+          'Você conta o seu projeto uma vez: tema, porte, estado, maturidade e orçamento. A Lume compara com cada edital e mostra a aderência de 0 a 100%, o que já está atendido e o que ainda falta, como parceria com ICT ou contrapartida.'],
+        ['comemorando', 'Capítulo 4', 'Quando a luz acende, você não perde o prazo',
+          'Salve a pesquisa, acompanhe cada proposta e receba aviso quando entrar um edital novo compatível. A Lume não promete aprovação: a regra final é sempre a do edital oficial. Ela garante que você veja a chance a tempo.'],
+      ];
+      return (
+        <section ref={ref} aria-labelledby="historia-lume" className="text-white" style={{ background: '#071426' }}>
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+            <div className="max-w-3xl">
+              <p className="font-bold text-sm tracking-wide" style={{ color: '#3DF5B0' }}>A história da Lume</p>
+              <h2 id="historia-lume" className="titulo mt-2 text-3xl md:text-5xl font-extrabold leading-tight" style={{ textWrap: 'balance' }}>
+                Uma vaga-lume cientista para iluminar os editais certos
+              </h2>
+            </div>
+            <ol className="mt-12 md:mt-16 space-y-16 md:space-y-24">
+              {capitulos.map(([pose, rot, tit, txt], i) => (
+                <li key={pose} className={`lume-cap grid md:grid-cols-12 gap-6 md:gap-12 items-center`}>
+                  <div className={`md:col-span-5 flex justify-center ${i % 2 ? 'md:order-2' : ''}`}>
+                    <Lume pose={pose} className="lume-brilho w-48 h-60 md:w-72 md:h-96" />
+                  </div>
+                  <div className="md:col-span-7">
+                    <p className="text-sm font-bold" style={{ color: '#FFC233' }}>{rot}</p>
+                    <h3 className="titulo mt-2 text-2xl md:text-3xl font-bold leading-tight">{tit}</h3>
+                    <p className="mt-4 text-slate-300 text-lg leading-relaxed max-w-xl">{txt}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+            <div className="lume-cap mt-16 md:mt-24 flex flex-col sm:flex-row items-center gap-6 rounded-3xl p-6 md:p-8" style={{ background: '#0E2A44' }}>
+              <Lume pose="acolhendo" decorativa className="w-28 h-36 shrink-0" />
+              <div className="flex-1 text-center sm:text-left">
+                <h3 className="titulo text-2xl font-bold">E o próximo capítulo é o seu projeto</h3>
+                <p className="mt-2 text-slate-300">Leva poucos minutos e não precisa de cadastro para ver o resultado.</p>
+              </div>
+              <button onClick={novoProjeto} className="px-6 py-3.5 rounded-lg font-bold text-sm cursor-pointer text-slate-950 hover:brightness-110" style={{ background: '#3DF5B0' }}>Mostrar meu projeto para a Lume</button>
+            </div>
+          </div>
+        </section>
+      );
+    }
+
     function Inicio({ editais, connectors, irPara, novoProjeto, abrirEdital, curador, logado, abrirConta }) {
       const reais = editais.filter((e) => !ehExemplo(e));
       const conferido = reais.map((e) => (e.conferidoEm || '').split('/').reverse().join('-')).sort().pop();
@@ -3820,6 +3935,8 @@
         <div>
           <div className="bg-slate-900 text-white">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-12 md:pt-20">
+              <div className="grid lg:grid-cols-12 gap-8 items-center">
+              <div className="lg:col-span-8">
               <h1 className="titulo font-extrabold text-4xl md:text-6xl leading-[1.06] tracking-tight max-w-4xl" style={{ textWrap: 'balance' }}>
                 Descubra quais editais podem financiar o seu projeto
               </h1>
@@ -3829,6 +3946,12 @@
               <div className="mt-8 flex flex-wrap gap-3">
                 <button onClick={novoProjeto} className={`${claro} bg-emerald-400 hover:bg-emerald-300 text-slate-950`}>Comparar meu projeto</button>
                 <button onClick={() => irPara('buscador')} className={`${claro} border border-slate-500 hover:border-white text-white`}>Ver os {reais.length} editais</button>
+              </div>
+              </div>
+              <a href="#historia-lume" className="lg:col-span-4 flex lg:flex-col items-center gap-4 lg:gap-2 group" aria-label="Conhecer a Lume, a vaga-lume cientista do InovaBusca">
+                <Lume pose="acenando" decorativa className="lume-brilho lume-flutua w-24 h-32 sm:w-28 sm:h-36 lg:w-64 lg:h-80" />
+                <span className="text-sm text-slate-300 group-hover:text-white lg:text-center"><b style={{ color: '#3DF5B0' }}>Oi, eu sou a Lume.</b> A vaga-lume cientista que ilumina editais abertos antes que o prazo passe.</span>
+              </a>
               </div>
               <ReguaPrazos editais={reais} abrirEdital={abrirEdital} verTodos={() => irPara('buscador')} />
             </div>
@@ -3846,6 +3969,8 @@
               </video>
             </div>
           </section>
+
+          <HistoriaLume total={reais.length} fontes={connectors.filter((c) => c.ativo).length} novoProjeto={novoProjeto} />
 
           <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 grid lg:grid-cols-12 gap-10">
             <h2 className="titulo lg:col-span-4 text-3xl font-bold text-slate-900 leading-tight">Da ideia ao edital em três passos</h2>
@@ -5256,7 +5381,7 @@
 
                   {filteredEditais.length === 0 ? (
                     <div className="bg-white rounded-2xl border border-slate-200/80 p-12 text-center space-y-3">
-                      <Icon name="search" className="w-10 h-10 text-slate-300 mx-auto" />
+                      <Lume pose="preocupada" decorativa className="w-24 h-28 mx-auto" />
                       <h3 className="font-bold text-slate-900 text-base">
                         Nenhum edital aberto corresponde aos filtros
                       </h3>
@@ -5699,6 +5824,8 @@
                         Ordenado por Score de Aderência IA
                       </span>
                     </div>
+
+                    <LumeNoMatch matches={tapMatches} />
 
                     {tapMatches.map(({ edital, score, motivos, lacunas }) => (
                       <div
