@@ -254,3 +254,26 @@ begin
 end $$;
 revoke all on function public.gastar_credito(uuid, text, text), public.devolver_credito(uuid, text, text) from public, anon, authenticated;
 grant execute on function public.gastar_credito(uuid, text, text), public.devolver_credito(uuid, text, text) to service_role;
+
+-- ============ PARCEIROS ESTRATÉGICOS (3ª ferramenta paga; migração "parceiros_estrategicos") ============
+-- Função parceiros: identifica universidades, ICTs, empresas e pesquisadores que publicam sobre o que o
+-- projeto precisa (OpenAlex, com os trabalhos como evidência), avalia papel e aderência por IA sem inventar
+-- nomes e indica tipos de fornecedor a procurar. Gasta 1 crédito. Depende da migração "pesquisa_cientifica"
+-- (motivo no extrato de créditos). Segredos: ANTHROPIC_API_KEY e, opcional, OPENALEX_MAILTO.
+create table if not exists public.parceiros_buscas (
+  id uuid primary key default gen_random_uuid(),
+  user_id uuid not null references auth.users(id) on delete cascade,
+  proposta_id uuid references public.propostas(id) on delete set null,
+  tema text not null check (char_length(tema) between 1 and 4000),
+  total_candidatos int not null default 0,
+  resultado jsonb not null check (pg_column_size(resultado) < 400000),
+  criado_em timestamptz not null default now()
+);
+create index if not exists parceiros_buscas_user on public.parceiros_buscas(user_id, criado_em desc);
+alter table public.parceiros_buscas enable row level security;
+revoke all on public.parceiros_buscas from public, anon, authenticated;
+grant select, delete on public.parceiros_buscas to authenticated;  -- só a função grava (service_role)
+drop policy if exists ver on public.parceiros_buscas;
+create policy ver on public.parceiros_buscas for select to authenticated using (user_id = (select auth.uid()) or (select public.eh_admin()));
+drop policy if exists apagar on public.parceiros_buscas;
+create policy apagar on public.parceiros_buscas for delete to authenticated using (user_id = (select auth.uid()));
