@@ -5160,16 +5160,18 @@
                     >Rodar robô</a>
                   )}
                   </>)}
+                  {/* Botão "Administrador" retirado: o administrador entra por "Entrar / Cadastrar" e o site reconhece a conta. */}
+                  {((DB_ON && uid) || (!DB_ON && role === 'admin')) && (
                   <button
                     onClick={() => {
-                      if (DB_ON) { if (uid) sairDaConta(); else setContaModo('admin'); return; }
-                      if (role === 'admin') { setRole('usuario'); setActiveMainTab('buscador'); }
-                      else { setAdminPass(''); setIsAdminLoginOpen(true); }
+                      if (DB_ON) { sairDaConta(); return; }
+                      setRole('usuario'); setActiveMainTab('buscador');
                     }}
                     className="px-2 py-2 text-slate-300 hover:text-white hover:underline font-semibold text-xs cursor-pointer"
                   >
-                    {DB_ON && uid ? 'Sair' : role === 'admin' ? 'Sair do Admin' : 'Administrador'}
+                    {DB_ON ? 'Sair' : 'Sair do Admin'}
                   </button>
+                  )}
                 </div>
               </div>
 
