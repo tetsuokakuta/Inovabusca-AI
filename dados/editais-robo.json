@@ -1,6 +1,243 @@
 {
- "atualizadoEm": "2026-12-29T16:56:45+00:00",
+ "atualizadoEm": "2026-12-30T17:50:01+00:00",
  "execucoes": [
+  {
+   "inicio": "2026-12-30T17:33:30",
+   "fim": "2026-12-30T17:50:01",
+   "resumo": {
+    "petrobras": {
+     "achados": 10,
+     "novos": 1,
+     "pendentes": 1,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "vale-itv": {
+     "achados": 5,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "boticario": {
+     "achados": 5,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "natura": {
+     "achados": 3,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "itau": {
+     "achados": 0,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "neoenergia": {
+     "achados": 14,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "basf": {
+     "achados": 3,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "gerdau": {
+     "achados": 3,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "embraer-pd": {
+     "achados": 2,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "weg-ventures": {
+     "achados": 2,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "finep": {
+     "achados": 2,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "cnpq": {
+     "achados": 15,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "capes": {
+     "achados": 15,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "mcti-pap": {
+     "achados": 7,
+     "novos": 1,
+     "pendentes": 0,
+     "bloqueados": 1,
+     "erros": 0
+    },
+    "cgee-ofi": {
+     "achados": 0,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 1
+    },
+    "fgv-rede-pesquisa": {
+     "achados": 6,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "embrapii": {
+     "achados": 15,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "bndes": {
+     "achados": 8,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "sict-rs": {
+     "achados": 2,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "sde-sp": {
+     "achados": 15,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "sede-mg": {
+     "achados": 3,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "sedecti-rj": {
+     "achados": 15,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "sde-ba": {
+     "achados": 15,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "secti-pe": {
+     "achados": 0,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "sict-pr": {
+     "achados": 15,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "fapergs": {
+     "achados": 4,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "fapesp": {
+     "achados": 15,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "faperj": {
+     "achados": 15,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "fapemig": {
+     "achados": 13,
+     "novos": 1,
+     "pendentes": 1,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "fapesp-eventos": {
+     "achados": 1,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "fapesc": {
+     "achados": 7,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "confap": {
+     "achados": 9,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    },
+    "sebrae": {
+     "achados": 5,
+     "novos": 0,
+     "pendentes": 0,
+     "bloqueados": 0,
+     "erros": 0
+    }
+   }
+  },
   {
    "inicio": "2026-12-29T16:42:28",
    "fim": "2026-12-29T16:56:45",
@@ -3043,235 +3280,430 @@
    "id": "basf",
    "nome": "BASF AgroStart & P&D",
    "ativo": true,
-   "ultima_sync": "2026-12-29T16:42:52",
+   "ultima_sync": "2026-12-30T17:33:54",
    "ultimo_erro": null
   },
   {
    "id": "bndes",
    "nome": "BNDES",
    "ativo": true,
-   "ultima_sync": "2026-12-29T16:47:20",
+   "ultima_sync": "2026-12-30T17:40:36",
    "ultimo_erro": null
   },
   {
    "id": "boticario",
    "nome": "Grupo Boticário / Fundação",
    "ativo": true,
-   "ultima_sync": "2026-12-29T16:42:46",
+   "ultima_sync": "2026-12-30T17:33:48",
    "ultimo_erro": null
   },
   {
    "id": "capes",
    "nome": "CAPES",
    "ativo": true,
-   "ultima_sync": "2026-12-29T16:44:01",
+   "ultima_sync": "2026-12-30T17:35:05",
    "ultimo_erro": null
   },
   {
    "id": "cgee-ofi",
    "nome": "CGEE — OFI",
    "ativo": true,
-   "ultima_sync": "2026-12-29T16:45:59",
-   "ultimo_erro": "robots.txt bloqueia https://ofi.cgee.org.br/"
+   "ultima_sync": "2026-12-30T17:39:20",
+   "ultimo_erro": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://ofi.cgee.org.br/\", waiting until \"networkidle\"\n"
   },
   {
    "id": "cnpq",
    "nome": "CNPq",
    "ativo": true,
-   "ultima_sync": "2026-12-29T16:43:23",
+   "ultima_sync": "2026-12-30T17:34:27",
    "ultimo_erro": null
   },
   {
    "id": "confap",
    "nome": "CONFAP (Chamadas Nacionais)",
    "ativo": true,
-   "ultima_sync": "2026-12-29T16:56:27",
+   "ultima_sync": "2026-12-30T17:49:36",
    "ultimo_erro": null
   },
   {
    "id": "embraer-pd",
    "nome": "Embraer Open Innovation / P&D",
    "ativo": true,
-   "ultima_sync": "2026-12-29T16:42:56",
+   "ultima_sync": "2026-12-30T17:33:58",
    "ultimo_erro": null
   },
   {
    "id": "embrapii",
    "nome": "Embrapii",
    "ativo": true,
-   "ultima_sync": "2026-12-29T16:47:02",
+   "ultima_sync": "2026-12-30T17:40:18",
    "ultimo_erro": null
   },
   {
    "id": "fapemig",
    "nome": "FAPEMIG",
    "ativo": true,
-   "ultima_sync": "2026-12-29T16:55:38",
+   "ultima_sync": "2026-12-30T17:48:51",
    "ultimo_erro": null
   },
   {
    "id": "fapergs",
    "nome": "FAPERGS",
    "ativo": true,
-   "ultima_sync": "2026-12-29T16:50:16",
+   "ultima_sync": "2026-12-30T17:44:04",
    "ultimo_erro": null
   },
   {
    "id": "faperj",
    "nome": "FAPERJ",
    "ativo": true,
-   "ultima_sync": "2026-12-29T16:53:57",
+   "ultima_sync": "2026-12-30T17:47:40",
    "ultimo_erro": null
   },
   {
    "id": "fapesc",
    "nome": "FAPESC",
    "ativo": true,
-   "ultima_sync": "2026-12-29T16:55:55",
+   "ultima_sync": "2026-12-30T17:49:08",
    "ultimo_erro": null
   },
   {
    "id": "fapesp",
    "nome": "FAPESP",
    "ativo": true,
-   "ultima_sync": "2026-12-29T16:53:49",
+   "ultima_sync": "2026-12-30T17:47:32",
    "ultimo_erro": null
   },
   {
    "id": "fapesp-eventos",
    "nome": "FAPESP",
    "ativo": true,
-   "ultima_sync": "2026-12-29T16:55:39",
+   "ultima_sync": "2026-12-30T17:48:53",
    "ultimo_erro": null
   },
   {
    "id": "fgv-rede-pesquisa",
    "nome": "FGV — Rede de Pesquisa (Oportunidades de financiamento)",
    "ativo": true,
-   "ultima_sync": "2026-12-29T16:46:35",
+   "ultima_sync": "2026-12-30T17:39:52",
    "ultimo_erro": null
   },
   {
    "id": "finep",
    "nome": "FINEP",
    "ativo": true,
-   "ultima_sync": "2026-12-29T16:43:02",
+   "ultima_sync": "2026-12-30T17:34:04",
    "ultimo_erro": null
   },
   {
    "id": "gerdau",
    "nome": "Gerdau Next & Open Innovation",
    "ativo": true,
-   "ultima_sync": "2026-12-29T16:42:54",
+   "ultima_sync": "2026-12-30T17:33:56",
    "ultimo_erro": null
   },
   {
    "id": "itau",
    "nome": "Itaú Unibanco & Cubo P&D",
    "ativo": true,
-   "ultima_sync": "2026-12-29T16:42:49",
+   "ultima_sync": "2026-12-30T17:33:50",
    "ultimo_erro": null
   },
   {
    "id": "mcti-pap",
    "nome": "MCTI — Plataforma de Apoio ao Pesquisador (PAP)",
    "ativo": true,
-   "ultima_sync": "2026-12-29T16:45:51",
+   "ultima_sync": "2026-12-30T17:37:52",
    "ultimo_erro": null
   },
   {
    "id": "natura",
    "nome": "Natura Campus",
    "ativo": true,
-   "ultima_sync": "2026-12-29T16:42:48",
+   "ultima_sync": "2026-12-30T17:33:50",
    "ultimo_erro": null
   },
   {
    "id": "neoenergia",
    "nome": "Neoenergia / Iberdrola (P&D ANEEL)",
    "ativo": true,
-   "ultima_sync": "2026-12-29T16:42:51",
+   "ultima_sync": "2026-12-30T17:33:52",
    "ultimo_erro": null
   },
   {
    "id": "petrobras",
    "nome": "Petrobras Conexões para Inovação",
    "ativo": true,
-   "ultima_sync": "2026-12-29T16:42:43",
+   "ultima_sync": "2026-12-30T17:33:45",
    "ultimo_erro": null
   },
   {
    "id": "sde-ba",
    "nome": "SDE-BA",
    "ativo": true,
-   "ultima_sync": "2026-12-29T16:49:09",
+   "ultima_sync": "2026-12-30T17:42:57",
    "ultimo_erro": null
   },
   {
    "id": "sde-sp",
    "nome": "SDE-SP",
    "ativo": true,
-   "ultima_sync": "2026-12-29T16:48:12",
+   "ultima_sync": "2026-12-30T17:41:58",
    "ultimo_erro": null
   },
   {
    "id": "sebrae",
    "nome": "Sebrae / SENAI",
    "ativo": true,
-   "ultima_sync": "2026-12-29T16:56:45",
+   "ultima_sync": "2026-12-30T17:50:01",
    "ultimo_erro": null
   },
   {
    "id": "secti-pe",
    "nome": "SECTI-PE",
    "ativo": true,
-   "ultima_sync": "2026-12-29T16:49:11",
+   "ultima_sync": "2026-12-30T17:43:00",
    "ultimo_erro": null
   },
   {
    "id": "sede-mg",
    "nome": "SEDE-MG",
    "ativo": true,
-   "ultima_sync": "2026-12-29T16:48:28",
+   "ultima_sync": "2026-12-30T17:42:14",
    "ultimo_erro": null
   },
   {
    "id": "sedecti-rj",
    "nome": "SEDECTI-RJ",
    "ativo": true,
-   "ultima_sync": "2026-12-29T16:49:02",
+   "ultima_sync": "2026-12-30T17:42:41",
    "ultimo_erro": null
   },
   {
    "id": "sict-pr",
    "nome": "SICT-PR",
    "ativo": true,
-   "ultima_sync": "2026-12-29T16:49:20",
+   "ultima_sync": "2026-12-30T17:43:12",
    "ultimo_erro": null
   },
   {
    "id": "sict-rs",
    "nome": "SICT-RS",
    "ativo": true,
-   "ultima_sync": "2026-12-29T16:47:33",
+   "ultima_sync": "2026-12-30T17:40:50",
    "ultimo_erro": null
   },
   {
    "id": "vale-itv",
    "nome": "Vale Ventures & ITV",
    "ativo": true,
-   "ultima_sync": "2026-12-29T16:42:45",
+   "ultima_sync": "2026-12-30T17:33:46",
    "ultimo_erro": null
   },
   {
    "id": "weg-ventures",
    "nome": "Weg Ventures / P&D Industrial",
    "ativo": true,
-   "ultima_sync": "2026-12-29T16:42:58",
+   "ultima_sync": "2026-12-30T17:34:00",
    "ultimo_erro": null
   }
  ],
  "editais": [
+  {
+   "id": "fapemig-0e3a0d49",
+   "source_id": "fapemig",
+   "url_origem": "https://fapemig.br/oportunidades/chamadas-e-editais/chamada-fapemig-n-20-2026-fomento-a-bolsas-de-pos-doutorado-para-atuacao-de-doutores-em-projetos-de-pesquisa-cientifica-tecnologica-e-de-inovacao-no-estado-de-minas-gerais",
+   "status": "pending",
+   "payload": {
+    "id": "fapemig-0e3a0d49",
+    "titulo": "CHAMADA FAPEMIG 20/2026 - FOMENTO A BOLSAS DE PÓS-DOUTORADO PARA ATUAÇÃO DE DOUTORES EM PROJETOS DE PESQUISA CIENTÍFICA, TECNOLÓGICA E DE INOVAÇÃO NO ESTADO DE MINAS GERAIS",
+    "orgao": "FAPEMIG",
+    "connectorId": "fapemig",
+    "uf": "MG",
+    "esfera": "Estadual - FAPs",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": true,
+     "abaOficialUrl": "https://fapemig.br/oportunidades/chamadas-e-editais",
+     "abaNome": "Chamadas Abertas e Oportunidades",
+     "check1AbaAbertos": "Confirmado na aba \"Chamadas Abertas e Oportunidades\"",
+     "check2VigenciaPdf": "Vigência validada no PDF (submissão até 26/02/2027)",
+     "dataCheck": "Hoje, 17:48",
+     "hashVerificacao": "SHA256:2a742948",
+     "motivoBloqueio": null
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 58,
+    "dataLimite": "2027-02-26",
+    "cronograma": [
+     {
+      "etapa": "Data Limite de Submissão de Propostas",
+      "data": "26/02/2027"
+     }
+    ],
+    "tetoProjeto": 28800.0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 3000000.0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "MEI",
+     "ME",
+     "ICT / Pesquisador"
+    ],
+    "temas": [
+     "Hidrogênio Verde",
+     "Bioeconomia",
+     "Cibersegurança",
+     "Saúde",
+     "Agtech",
+     "Mineração"
+    ],
+    "resumoObjetivo": "GERAL 2. CALENDÁRIO 3. RECURSOS FINANCEIROS E VALORES POR PROPOSTA 4",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Campos extraídos automaticamente: conferir valores, porte e contrapartida no PDF."
+    ],
+    "linkPortal": "https://fapemig.br/oportunidades/chamadas-e-editais/chamada-fapemig-n-20-2026-fomento-a-bolsas-de-pos-doutorado-para-atuacao-de-doutores-em-projetos-de-pesquisa-cientifica-tecnologica-e-de-inovacao-no-estado-de-minas-gerais",
+    "linkPdf": "https://api.site.fapemig.br/wp-content/uploads/Chamada-20-2026-Bolsas-de-Pos-Doutorado.pdf",
+    "nomeArquivoPdf": "Chamada-20-2026-Bolsas-de-Pos-Doutorado.pdf",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial."
+   },
+   "quarentena": null,
+   "first_seen": "2026-12-30T17:48:51",
+   "last_seen": "2026-12-30T17:48:51",
+   "data_limite": "2027-02-26"
+  },
+  {
+   "id": "mcti-pap-02a255da",
+   "source_id": "mcti-pap",
+   "url_origem": "https://fapitec.se.gov.br/editais-abertos/edital-fapitec-se-funtec-no-18-2026-programa-de-apoio-e-desenvolvimento-de-politicas-publicas-para-o-estado-de-sergipe/",
+   "status": "quarantined",
+   "payload": {
+    "id": "mcti-pap-02a255da",
+    "titulo": "Edital oficial",
+    "orgao": "MCTI — Plataforma de Apoio ao Pesquisador (PAP)",
+    "connectorId": "mcti-pap",
+    "uf": "Nacional",
+    "esfera": "Federal",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://pap.mcti.gov.br/",
+     "abaNome": "PAP > Oportunidades e chamadas",
+     "check1AbaAbertos": "Confirmado na aba \"PAP > Oportunidades e chamadas\"",
+     "check2VigenciaPdf": "PDF ausente ou ilegível",
+     "dataCheck": "Hoje, 17:37",
+     "hashVerificacao": "SHA256:b29bfd76",
+     "motivoBloqueio": "PDF ausente ou ilegível"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ME",
+     "EPP",
+     "Média Empresa",
+     "ICT / Pesquisador"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Resumo não identificado automaticamente — preencher na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Campos extraídos automaticamente: conferir valores, porte e contrapartida no PDF."
+    ],
+    "linkPortal": "https://fapitec.se.gov.br/editais-abertos/edital-fapitec-se-funtec-no-18-2026-programa-de-apoio-e-desenvolvimento-de-politicas-publicas-para-o-estado-de-sergipe/",
+    "linkPdf": "https://fapitec.se.gov.br/editais-abertos/edital-fapitec-se-funtec-no-18-2026-programa-de-apoio-e-desenvolvimento-de-politicas-publicas-para-o-estado-de-sergipe/",
+    "nomeArquivoPdf": "edital.pdf",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial."
+   },
+   "quarentena": {
+    "id": "q-mcti-pap-02a255da",
+    "orgao": "MCTI — Plataforma de Apoio ao Pesquisador (PAP)",
+    "uf": "Nacional",
+    "titulo": "Edital oficial",
+    "abaVerificada": "https://pap.mcti.gov.br/",
+    "check1Status": "PASSOU",
+    "check2Status": "FALHOU",
+    "motivoBloqueio": "PDF ausente ou ilegível",
+    "timestamp": "Hoje, 17:37",
+    "acaoTomada": "Bloqueado automaticamente"
+   },
+   "first_seen": "2026-12-30T17:37:52",
+   "last_seen": "2026-12-30T17:37:52",
+   "data_limite": ""
+  },
+  {
+   "id": "petrobras-b46def1c",
+   "source_id": "petrobras",
+   "url_origem": "https://reconectanews.com.br/editais-de-inovacao-empresas-podem-acessar-oportunidades-de-financiamento-no-brasil-e-no-exterior/",
+   "status": "pending",
+   "payload": {
+    "id": "petrobras-b46def1c",
+    "titulo": "Possível chamada de Petrobras Conexões para Inovação (reconectanews.com.br): abrir o link para conferir",
+    "orgao": "Petrobras Conexões para Inovação",
+    "connectorId": "petrobras",
+    "uf": "Nacional",
+    "esfera": "Privado - Empresas & Institutos de P&D",
+    "modalidade": "A classificar (curadoria)",
+    "status": "Aberto",
+    "duploCheck": {
+     "aprovado": false,
+     "abaOficialUrl": "https://conexoes-inovacao.petrobras.com.br/conexoesinovacao/s/?language=pt_BR",
+     "abaNome": "Conexões para Inovação > Editais Abertos",
+     "check1AbaAbertos": "Confirmado na aba \"Conexões para Inovação > Editais Abertos\"",
+     "check2VigenciaPdf": "Vigência não identificada no PDF (revisão manual)",
+     "dataCheck": "Hoje, 17:33",
+     "hashVerificacao": "SHA256:9ba05ace",
+     "motivoBloqueio": "Vigência não identificada no PDF (revisão manual)"
+    },
+    "fluxoContinuo": false,
+    "diasRestantes": 0,
+    "dataLimite": "",
+    "cronograma": [],
+    "tetoProjeto": 0,
+    "minimoProjeto": 0,
+    "recursoGlobal": 0,
+    "exigeContrapartidaFinanceira": false,
+    "resumoContrapartida": "Sem contrapartida identificada",
+    "detalhesContrapartida": "Extraído automaticamente do PDF — conferir no regulamento.",
+    "parceriaIct": "Opcional",
+    "trl": "Não informado",
+    "portes": [
+     "ME",
+     "EPP"
+    ],
+    "temas": [],
+    "resumoObjetivo": "Encontrado pelo buscador. Abra o link oficial e preencha os dados na curadoria.",
+    "despesasFinanciaveis": [],
+    "pontosAtencao": [
+     "Encontrado pelo buscador: o site da fonte não permite robôs ou não respondeu. Abra o link e confira prazo, valores e regras antes de publicar."
+    ],
+    "linkPortal": "https://reconectanews.com.br/editais-de-inovacao-empresas-podem-acessar-oportunidades-de-financiamento-no-brasil-e-no-exterior/",
+    "linkPdf": "https://reconectanews.com.br/editais-de-inovacao-empresas-podem-acessar-oportunidades-de-financiamento-no-brasil-e-no-exterior/",
+    "nomeArquivoPdf": "",
+    "parecerCuradorSugerido": "Elegibilidade, cronograma e rubricas conferidos no regulamento oficial.",
+    "viaBusca": true
+   },
+   "quarentena": null,
+   "first_seen": "2026-12-30T17:33:45",
+   "last_seen": "2026-12-30T17:33:45",
+   "data_limite": ""
+  },
   {
    "id": "sedecti-rj-bce97603",
    "source_id": "sedecti-rj",
@@ -3338,7 +3770,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-29T16:49:02",
-   "last_seen": "2026-12-29T16:49:02",
+   "last_seen": "2026-12-30T17:42:41",
    "data_limite": ""
   },
   {
@@ -3407,7 +3839,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-29T16:49:02",
-   "last_seen": "2026-12-29T16:49:02",
+   "last_seen": "2026-12-30T17:42:41",
    "data_limite": ""
   },
   {
@@ -3746,7 +4178,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-29T16:42:51",
-   "last_seen": "2026-12-29T16:42:51",
+   "last_seen": "2026-12-30T17:33:52",
    "data_limite": ""
   },
   {
@@ -3805,7 +4237,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-28T19:19:41",
-   "last_seen": "2026-12-29T16:42:51",
+   "last_seen": "2026-12-30T17:33:52",
    "data_limite": ""
   },
   {
@@ -3932,7 +4364,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-25T15:57:44",
-   "last_seen": "2026-12-29T16:45:51",
+   "last_seen": "2026-12-30T17:37:52",
    "data_limite": ""
   },
   {
@@ -3996,7 +4428,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-25T15:57:39",
-   "last_seen": "2026-12-29T16:45:51",
+   "last_seen": "2026-12-30T17:37:52",
    "data_limite": "2027-04-05"
   },
   {
@@ -4055,7 +4487,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-25T15:54:52",
-   "last_seen": "2026-12-29T16:42:56",
+   "last_seen": "2026-12-30T17:33:58",
    "data_limite": ""
   },
   {
@@ -4112,7 +4544,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-25T15:54:48",
-   "last_seen": "2026-12-29T16:42:52",
+   "last_seen": "2026-12-30T17:33:54",
    "data_limite": ""
   },
   {
@@ -4443,7 +4875,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-23T16:00:19",
-   "last_seen": "2026-12-29T16:46:35",
+   "last_seen": "2026-12-30T17:39:52",
    "data_limite": ""
   },
   {
@@ -4512,7 +4944,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-23T16:00:18",
-   "last_seen": "2026-12-29T16:46:35",
+   "last_seen": "2026-12-30T17:39:52",
    "data_limite": ""
   },
   {
@@ -4581,7 +5013,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-23T16:00:17",
-   "last_seen": "2026-12-29T16:46:35",
+   "last_seen": "2026-12-30T17:39:52",
    "data_limite": ""
   },
   {
@@ -4650,7 +5082,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-23T16:00:16",
-   "last_seen": "2026-12-29T16:46:35",
+   "last_seen": "2026-12-30T17:39:52",
    "data_limite": ""
   },
   {
@@ -4719,7 +5151,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-23T16:00:15",
-   "last_seen": "2026-12-29T16:46:35",
+   "last_seen": "2026-12-30T17:39:52",
    "data_limite": ""
   },
   {
@@ -4790,7 +5222,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-23T16:00:15",
-   "last_seen": "2026-12-29T16:46:35",
+   "last_seen": "2026-12-30T17:39:52",
    "data_limite": ""
   },
   {
@@ -4859,7 +5291,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-23T15:59:39",
-   "last_seen": "2026-12-29T16:45:51",
+   "last_seen": "2026-12-30T17:37:52",
    "data_limite": ""
   },
   {
@@ -4921,7 +5353,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-23T15:59:39",
-   "last_seen": "2026-12-29T16:45:51",
+   "last_seen": "2026-12-30T17:37:52",
    "data_limite": "2027-06-10"
   },
   {
@@ -5052,7 +5484,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-23T15:59:37",
-   "last_seen": "2026-12-29T16:45:51",
+   "last_seen": "2026-12-30T17:37:52",
    "data_limite": ""
   },
   {
@@ -5251,7 +5683,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-23T15:59:31",
-   "last_seen": "2026-12-29T16:45:51",
+   "last_seen": "2026-12-30T17:37:52",
    "data_limite": "2027-01-03"
   },
   {
@@ -7451,7 +7883,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-21T18:05:50",
-   "last_seen": "2026-12-29T16:42:48",
+   "last_seen": "2026-12-30T17:33:50",
    "data_limite": ""
   },
   {
@@ -7639,7 +8071,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-21T18:05:45",
-   "last_seen": "2026-12-29T16:42:43",
+   "last_seen": "2026-12-30T17:33:45",
    "data_limite": ""
   },
   {
@@ -7708,7 +8140,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-21T18:05:45",
-   "last_seen": "2026-12-29T16:42:43",
+   "last_seen": "2026-12-30T17:33:45",
    "data_limite": ""
   },
   {
@@ -7826,7 +8258,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-20T14:43:53",
-   "last_seen": "2026-12-29T16:42:51",
+   "last_seen": "2026-12-30T17:33:52",
    "data_limite": ""
   },
   {
@@ -8001,7 +8433,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-20T14:43:46",
-   "last_seen": "2026-12-22T16:03:22",
+   "last_seen": "2026-12-30T17:33:46",
    "data_limite": ""
   },
   {
@@ -8070,7 +8502,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-19T14:32:40",
-   "last_seen": "2026-12-29T16:49:02",
+   "last_seen": "2026-12-30T17:42:41",
    "data_limite": ""
   },
   {
@@ -8129,7 +8561,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-19T14:27:57",
-   "last_seen": "2026-12-29T16:42:58",
+   "last_seen": "2026-12-30T17:34:00",
    "data_limite": ""
   },
   {
@@ -8375,7 +8807,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:23",
-   "last_seen": "2026-12-29T16:42:58",
+   "last_seen": "2026-12-30T17:34:00",
    "data_limite": ""
   },
   {
@@ -8492,7 +8924,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:22",
-   "last_seen": "2026-12-29T16:42:56",
+   "last_seen": "2026-12-30T17:33:58",
    "data_limite": ""
   },
   {
@@ -8562,7 +8994,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T17:01:21",
-   "last_seen": "2026-12-29T16:42:54",
+   "last_seen": "2026-12-30T17:33:56",
    "data_limite": ""
   },
   {
@@ -8619,7 +9051,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:21",
-   "last_seen": "2026-12-29T16:42:54",
+   "last_seen": "2026-12-30T17:33:56",
    "data_limite": ""
   },
   {
@@ -8687,7 +9119,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T17:01:21",
-   "last_seen": "2026-12-29T16:42:54",
+   "last_seen": "2026-12-30T17:33:56",
    "data_limite": ""
   },
   {
@@ -8745,7 +9177,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:19",
-   "last_seen": "2026-12-29T16:42:52",
+   "last_seen": "2026-12-30T17:33:54",
    "data_limite": ""
   },
   {
@@ -8803,7 +9235,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:19",
-   "last_seen": "2026-12-29T16:42:52",
+   "last_seen": "2026-12-30T17:33:54",
    "data_limite": ""
   },
   {
@@ -8862,7 +9294,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:18",
-   "last_seen": "2026-12-29T16:42:51",
+   "last_seen": "2026-12-30T17:33:52",
    "data_limite": ""
   },
   {
@@ -8921,7 +9353,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:18",
-   "last_seen": "2026-12-29T16:42:51",
+   "last_seen": "2026-12-30T17:33:52",
    "data_limite": ""
   },
   {
@@ -8980,7 +9412,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:18",
-   "last_seen": "2026-12-29T16:42:51",
+   "last_seen": "2026-12-30T17:33:52",
    "data_limite": ""
   },
   {
@@ -9039,7 +9471,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:18",
-   "last_seen": "2026-12-29T16:42:51",
+   "last_seen": "2026-12-30T17:33:52",
    "data_limite": ""
   },
   {
@@ -9098,7 +9530,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:18",
-   "last_seen": "2026-12-28T19:19:41",
+   "last_seen": "2026-12-30T17:33:52",
    "data_limite": ""
   },
   {
@@ -9157,7 +9589,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:18",
-   "last_seen": "2026-12-29T16:42:51",
+   "last_seen": "2026-12-30T17:33:52",
    "data_limite": ""
   },
   {
@@ -9216,7 +9648,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:18",
-   "last_seen": "2026-12-29T16:42:51",
+   "last_seen": "2026-12-30T17:33:52",
    "data_limite": ""
   },
   {
@@ -9275,7 +9707,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:18",
-   "last_seen": "2026-12-29T16:42:51",
+   "last_seen": "2026-12-30T17:33:52",
    "data_limite": ""
   },
   {
@@ -9334,7 +9766,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:18",
-   "last_seen": "2026-12-29T16:42:51",
+   "last_seen": "2026-12-30T17:33:52",
    "data_limite": ""
   },
   {
@@ -9393,7 +9825,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:18",
-   "last_seen": "2026-12-29T16:42:51",
+   "last_seen": "2026-12-30T17:33:52",
    "data_limite": ""
   },
   {
@@ -9452,7 +9884,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:18",
-   "last_seen": "2026-12-29T16:42:51",
+   "last_seen": "2026-12-30T17:33:52",
    "data_limite": ""
   },
   {
@@ -9567,7 +9999,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:17",
-   "last_seen": "2026-12-29T16:42:48",
+   "last_seen": "2026-12-30T17:33:50",
    "data_limite": ""
   },
   {
@@ -9626,7 +10058,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:17",
-   "last_seen": "2026-12-29T16:42:48",
+   "last_seen": "2026-12-30T17:33:50",
    "data_limite": ""
   },
   {
@@ -9685,7 +10117,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:15",
-   "last_seen": "2026-12-29T16:42:46",
+   "last_seen": "2026-12-30T17:33:48",
    "data_limite": ""
   },
   {
@@ -9744,7 +10176,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:15",
-   "last_seen": "2026-12-29T16:42:46",
+   "last_seen": "2026-12-30T17:33:48",
    "data_limite": ""
   },
   {
@@ -9873,7 +10305,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T17:01:15",
-   "last_seen": "2026-12-29T16:42:46",
+   "last_seen": "2026-12-30T17:33:48",
    "data_limite": ""
   },
   {
@@ -9932,7 +10364,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:15",
-   "last_seen": "2026-12-29T16:42:46",
+   "last_seen": "2026-12-30T17:33:48",
    "data_limite": ""
   },
   {
@@ -9991,7 +10423,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:15",
-   "last_seen": "2026-12-29T16:42:46",
+   "last_seen": "2026-12-30T17:33:48",
    "data_limite": ""
   },
   {
@@ -10050,7 +10482,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:14",
-   "last_seen": "2026-12-29T16:42:45",
+   "last_seen": "2026-12-30T17:33:46",
    "data_limite": ""
   },
   {
@@ -10109,7 +10541,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:14",
-   "last_seen": "2026-12-29T16:42:45",
+   "last_seen": "2026-12-30T17:33:46",
    "data_limite": ""
   },
   {
@@ -10227,7 +10659,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:14",
-   "last_seen": "2026-12-29T16:42:45",
+   "last_seen": "2026-12-30T17:33:46",
    "data_limite": ""
   },
   {
@@ -10404,7 +10836,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:14",
-   "last_seen": "2026-12-29T16:42:45",
+   "last_seen": "2026-12-30T17:33:46",
    "data_limite": ""
   },
   {
@@ -10531,7 +10963,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T17:01:13",
-   "last_seen": "2026-12-29T16:42:43",
+   "last_seen": "2026-12-30T17:33:45",
    "data_limite": ""
   },
   {
@@ -10658,7 +11090,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:13",
-   "last_seen": "2026-12-29T16:42:43",
+   "last_seen": "2026-12-30T17:33:45",
    "data_limite": ""
   },
   {
@@ -10775,7 +11207,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:13",
-   "last_seen": "2026-12-29T16:42:43",
+   "last_seen": "2026-12-30T17:33:45",
    "data_limite": ""
   },
   {
@@ -10834,7 +11266,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:13",
-   "last_seen": "2026-12-29T16:42:43",
+   "last_seen": "2026-12-30T17:33:45",
    "data_limite": ""
   },
   {
@@ -10950,7 +11382,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:13",
-   "last_seen": "2026-12-29T16:42:43",
+   "last_seen": "2026-12-30T17:33:45",
    "data_limite": ""
   },
   {
@@ -11064,7 +11496,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:11",
-   "last_seen": "2026-12-29T16:42:43",
+   "last_seen": "2026-12-30T17:33:45",
    "data_limite": ""
   },
   {
@@ -11121,7 +11553,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T17:01:11",
-   "last_seen": "2026-12-29T16:42:43",
+   "last_seen": "2026-12-30T17:33:45",
    "data_limite": ""
   },
   {
@@ -11194,7 +11626,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T16:42:22",
-   "last_seen": "2026-12-29T16:44:01",
+   "last_seen": "2026-12-30T17:35:05",
    "data_limite": "2026-10-29"
   },
   {
@@ -11267,7 +11699,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T16:42:19",
-   "last_seen": "2026-12-29T16:44:01",
+   "last_seen": "2026-12-30T17:35:05",
    "data_limite": "2026-10-29"
   },
   {
@@ -11336,7 +11768,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T16:42:15",
-   "last_seen": "2026-12-29T16:44:01",
+   "last_seen": "2026-12-30T17:35:05",
    "data_limite": ""
   },
   {
@@ -11405,7 +11837,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T16:42:14",
-   "last_seen": "2026-12-29T16:44:01",
+   "last_seen": "2026-12-30T17:35:05",
    "data_limite": ""
   },
   {
@@ -11471,7 +11903,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T16:42:09",
-   "last_seen": "2026-12-29T16:44:01",
+   "last_seen": "2026-12-30T17:35:05",
    "data_limite": ""
   },
   {
@@ -11539,7 +11971,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T16:42:09",
-   "last_seen": "2026-12-29T16:44:01",
+   "last_seen": "2026-12-30T17:35:05",
    "data_limite": ""
   },
   {
@@ -11605,7 +12037,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T16:42:07",
-   "last_seen": "2026-12-29T16:44:01",
+   "last_seen": "2026-12-30T17:35:05",
    "data_limite": ""
   },
   {
@@ -11674,7 +12106,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T16:42:06",
-   "last_seen": "2026-12-29T16:44:01",
+   "last_seen": "2026-12-30T17:35:05",
    "data_limite": ""
   },
   {
@@ -11737,7 +12169,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T16:42:05",
-   "last_seen": "2026-12-29T16:44:01",
+   "last_seen": "2026-12-30T17:35:05",
    "data_limite": "2026-12-31"
   },
   {
@@ -11803,7 +12235,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T16:42:04",
-   "last_seen": "2026-12-29T16:44:01",
+   "last_seen": "2026-12-30T17:35:05",
    "data_limite": ""
   },
   {
@@ -11872,7 +12304,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T16:42:04",
-   "last_seen": "2026-12-29T16:44:01",
+   "last_seen": "2026-12-30T17:35:05",
    "data_limite": ""
   },
   {
@@ -11938,7 +12370,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T16:41:55",
-   "last_seen": "2026-12-29T16:44:01",
+   "last_seen": "2026-12-30T17:35:05",
    "data_limite": ""
   },
   {
@@ -12007,7 +12439,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T16:41:51",
-   "last_seen": "2026-12-29T16:44:01",
+   "last_seen": "2026-12-30T17:35:05",
    "data_limite": ""
   },
   {
@@ -12073,7 +12505,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T16:41:49",
-   "last_seen": "2026-12-29T16:44:01",
+   "last_seen": "2026-12-30T17:35:05",
    "data_limite": ""
   },
   {
@@ -12142,7 +12574,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T16:41:49",
-   "last_seen": "2026-12-29T16:44:01",
+   "last_seen": "2026-12-30T17:35:05",
    "data_limite": ""
   },
   {
@@ -12213,7 +12645,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T16:41:22",
-   "last_seen": "2026-12-29T16:43:23",
+   "last_seen": "2026-12-30T17:34:27",
    "data_limite": "2026-12-08"
   },
   {
@@ -12282,7 +12714,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T16:41:22",
-   "last_seen": "2026-12-29T16:43:23",
+   "last_seen": "2026-12-30T17:34:27",
    "data_limite": ""
   },
   {
@@ -12344,7 +12776,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T16:41:20",
-   "last_seen": "2026-12-29T16:43:23",
+   "last_seen": "2026-12-30T17:34:27",
    "data_limite": "2027-06-10"
   },
   {
@@ -12406,7 +12838,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T16:41:19",
-   "last_seen": "2026-12-29T16:43:23",
+   "last_seen": "2026-12-30T17:34:27",
    "data_limite": "2027-06-10"
   },
   {
@@ -12475,7 +12907,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T16:41:19",
-   "last_seen": "2026-12-29T16:43:23",
+   "last_seen": "2026-12-30T17:34:27",
    "data_limite": ""
   },
   {
@@ -12544,7 +12976,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T16:41:19",
-   "last_seen": "2026-12-29T16:43:23",
+   "last_seen": "2026-12-30T17:34:27",
    "data_limite": ""
   },
   {
@@ -12613,7 +13045,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T16:41:19",
-   "last_seen": "2026-12-29T16:43:23",
+   "last_seen": "2026-12-30T17:34:27",
    "data_limite": ""
   },
   {
@@ -12682,7 +13114,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T16:41:19",
-   "last_seen": "2026-12-29T16:43:23",
+   "last_seen": "2026-12-30T17:34:27",
    "data_limite": ""
   },
   {
@@ -12750,7 +13182,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T16:41:18",
-   "last_seen": "2026-12-29T16:43:23",
+   "last_seen": "2026-12-30T17:34:27",
    "data_limite": ""
   },
   {
@@ -12818,7 +13250,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T16:41:14",
-   "last_seen": "2026-12-29T16:43:23",
+   "last_seen": "2026-12-30T17:34:27",
    "data_limite": ""
   },
   {
@@ -12892,7 +13324,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T16:41:11",
-   "last_seen": "2026-12-29T16:43:23",
+   "last_seen": "2026-12-30T17:34:27",
    "data_limite": "2026-09-30"
   },
   {
@@ -12954,7 +13386,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T16:41:10",
-   "last_seen": "2026-12-29T16:43:23",
+   "last_seen": "2026-12-30T17:34:27",
    "data_limite": "2027-06-10"
   },
   {
@@ -13022,7 +13454,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T16:41:09",
-   "last_seen": "2026-12-29T16:43:23",
+   "last_seen": "2026-12-30T17:34:27",
    "data_limite": ""
   },
   {
@@ -13090,7 +13522,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T16:41:06",
-   "last_seen": "2026-12-29T16:43:23",
+   "last_seen": "2026-12-30T17:34:27",
    "data_limite": ""
   },
   {
@@ -13158,7 +13590,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T16:41:02",
-   "last_seen": "2026-12-29T16:43:23",
+   "last_seen": "2026-12-30T17:34:27",
    "data_limite": ""
   },
   {
@@ -13232,7 +13664,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:27:19",
-   "last_seen": "2026-12-29T16:56:45",
+   "last_seen": "2026-12-30T17:50:01",
    "data_limite": ""
   },
   {
@@ -13296,7 +13728,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T14:27:18",
-   "last_seen": "2026-12-29T16:56:45",
+   "last_seen": "2026-12-30T17:50:01",
    "data_limite": ""
   },
   {
@@ -13360,7 +13792,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T14:27:16",
-   "last_seen": "2026-12-29T16:56:45",
+   "last_seen": "2026-12-30T17:50:01",
    "data_limite": ""
   },
   {
@@ -13424,7 +13856,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T14:27:14",
-   "last_seen": "2026-12-29T16:56:45",
+   "last_seen": "2026-12-30T17:50:01",
    "data_limite": ""
   },
   {
@@ -13488,7 +13920,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T14:27:12",
-   "last_seen": "2026-12-29T16:56:45",
+   "last_seen": "2026-12-30T17:50:01",
    "data_limite": ""
   },
   {
@@ -13557,7 +13989,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:26:50",
-   "last_seen": "2026-12-29T16:56:27",
+   "last_seen": "2026-12-30T17:49:36",
    "data_limite": ""
   },
   {
@@ -13626,7 +14058,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:26:50",
-   "last_seen": "2026-12-29T16:56:27",
+   "last_seen": "2026-12-30T17:49:36",
    "data_limite": ""
   },
   {
@@ -13695,7 +14127,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:26:50",
-   "last_seen": "2026-12-29T16:56:27",
+   "last_seen": "2026-12-30T17:49:36",
    "data_limite": ""
   },
   {
@@ -13764,7 +14196,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:26:50",
-   "last_seen": "2026-12-29T16:56:27",
+   "last_seen": "2026-12-30T17:49:36",
    "data_limite": ""
   },
   {
@@ -13833,7 +14265,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:26:50",
-   "last_seen": "2026-12-29T16:56:27",
+   "last_seen": "2026-12-30T17:49:36",
    "data_limite": ""
   },
   {
@@ -13902,7 +14334,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:26:50",
-   "last_seen": "2026-12-29T16:56:27",
+   "last_seen": "2026-12-30T17:49:36",
    "data_limite": ""
   },
   {
@@ -13971,7 +14403,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:26:50",
-   "last_seen": "2026-12-29T16:56:27",
+   "last_seen": "2026-12-30T17:49:36",
    "data_limite": ""
   },
   {
@@ -14031,7 +14463,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T14:26:50",
-   "last_seen": "2026-12-29T16:56:27",
+   "last_seen": "2026-12-30T17:49:36",
    "data_limite": "2027-04-13"
   },
   {
@@ -14100,7 +14532,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:26:50",
-   "last_seen": "2026-12-29T16:56:27",
+   "last_seen": "2026-12-30T17:49:36",
    "data_limite": ""
   },
   {
@@ -14173,7 +14605,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:26:19",
-   "last_seen": "2026-12-29T16:55:55",
+   "last_seen": "2026-12-30T17:49:08",
    "data_limite": "2024-09-25"
   },
   {
@@ -14241,7 +14673,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T14:26:17",
-   "last_seen": "2026-12-29T16:55:55",
+   "last_seen": "2026-12-30T17:49:08",
    "data_limite": "2028-06-30"
   },
   {
@@ -14303,7 +14735,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T14:26:14",
-   "last_seen": "2026-12-29T16:55:55",
+   "last_seen": "2026-12-30T17:49:08",
    "data_limite": ""
   },
   {
@@ -14372,7 +14804,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:26:11",
-   "last_seen": "2026-12-29T16:55:55",
+   "last_seen": "2026-12-30T17:49:08",
    "data_limite": ""
   },
   {
@@ -14441,7 +14873,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:26:11",
-   "last_seen": "2026-12-29T16:55:55",
+   "last_seen": "2026-12-30T17:49:08",
    "data_limite": ""
   },
   {
@@ -14510,7 +14942,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:26:11",
-   "last_seen": "2026-12-29T16:55:55",
+   "last_seen": "2026-12-30T17:49:08",
    "data_limite": ""
   },
   {
@@ -14579,7 +15011,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:26:11",
-   "last_seen": "2026-12-29T16:55:55",
+   "last_seen": "2026-12-30T17:49:08",
    "data_limite": ""
   },
   {
@@ -14636,7 +15068,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T14:25:55",
-   "last_seen": "2026-12-29T16:55:39",
+   "last_seen": "2026-12-30T17:48:53",
    "data_limite": ""
   },
   {
@@ -14795,7 +15227,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:25:50",
-   "last_seen": "2026-12-29T16:55:38",
+   "last_seen": "2026-12-30T17:48:51",
    "data_limite": "2026-08-24"
   },
   {
@@ -14869,7 +15301,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:25:47",
-   "last_seen": "2026-12-29T16:55:38",
+   "last_seen": "2026-12-30T17:48:51",
    "data_limite": "2026-04-13"
   },
   {
@@ -14938,7 +15370,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:25:45",
-   "last_seen": "2026-12-29T16:55:38",
+   "last_seen": "2026-12-30T17:48:51",
    "data_limite": ""
   },
   {
@@ -15006,7 +15438,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:25:42",
-   "last_seen": "2026-12-29T16:55:38",
+   "last_seen": "2026-12-30T17:48:51",
    "data_limite": ""
   },
   {
@@ -15075,7 +15507,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T14:25:39",
-   "last_seen": "2026-12-29T16:55:38",
+   "last_seen": "2026-12-30T17:48:51",
    "data_limite": "2027-01-18"
   },
   {
@@ -15146,7 +15578,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:25:36",
-   "last_seen": "2026-12-29T16:55:38",
+   "last_seen": "2026-12-30T17:48:51",
    "data_limite": ""
   },
   {
@@ -15225,7 +15657,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:25:32",
-   "last_seen": "2026-12-29T16:55:38",
+   "last_seen": "2026-12-30T17:48:51",
    "data_limite": "2026-12-09"
   },
   {
@@ -15294,7 +15726,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:25:28",
-   "last_seen": "2026-12-29T16:55:38",
+   "last_seen": "2026-12-30T17:48:51",
    "data_limite": ""
   },
   {
@@ -15363,7 +15795,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:25:18",
-   "last_seen": "2026-12-29T16:55:38",
+   "last_seen": "2026-12-30T17:48:51",
    "data_limite": ""
   },
   {
@@ -15440,7 +15872,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:25:16",
-   "last_seen": "2026-12-29T16:55:38",
+   "last_seen": "2026-12-30T17:48:51",
    "data_limite": "2026-08-24"
   },
   {
@@ -15510,7 +15942,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T14:25:13",
-   "last_seen": "2026-12-29T16:55:38",
+   "last_seen": "2026-12-30T17:48:51",
    "data_limite": "2027-02-12"
   },
   {
@@ -15579,7 +16011,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:25:08",
-   "last_seen": "2026-12-29T16:55:38",
+   "last_seen": "2026-12-30T17:48:48",
    "data_limite": ""
   },
   {
@@ -15645,7 +16077,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:23:40",
-   "last_seen": "2026-12-29T16:53:57",
+   "last_seen": "2026-12-30T17:47:40",
    "data_limite": ""
   },
   {
@@ -15716,7 +16148,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:23:39",
-   "last_seen": "2026-12-29T16:53:57",
+   "last_seen": "2026-12-30T17:47:40",
    "data_limite": "2026-06-30"
   },
   {
@@ -15790,7 +16222,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:23:36",
-   "last_seen": "2026-12-29T16:53:57",
+   "last_seen": "2026-12-30T17:47:40",
    "data_limite": "2026-06-12"
   },
   {
@@ -15862,7 +16294,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:23:35",
-   "last_seen": "2026-12-29T16:53:57",
+   "last_seen": "2026-12-30T17:47:40",
    "data_limite": "2026-04-17"
   },
   {
@@ -15941,7 +16373,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:23:32",
-   "last_seen": "2026-12-29T16:53:57",
+   "last_seen": "2026-12-30T17:47:40",
    "data_limite": "2026-05-01"
   },
   {
@@ -16012,7 +16444,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:23:30",
-   "last_seen": "2026-12-29T16:53:57",
+   "last_seen": "2026-12-30T17:47:40",
    "data_limite": "2026-03-27"
   },
   {
@@ -16083,7 +16515,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:23:27",
-   "last_seen": "2026-12-29T16:53:57",
+   "last_seen": "2026-12-30T17:47:40",
    "data_limite": "2026-03-27"
   },
   {
@@ -16154,7 +16586,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:23:25",
-   "last_seen": "2026-12-29T16:53:57",
+   "last_seen": "2026-12-30T17:47:40",
    "data_limite": "2026-07-10"
   },
   {
@@ -16228,7 +16660,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:23:22",
-   "last_seen": "2026-12-29T16:53:57",
+   "last_seen": "2026-12-30T17:47:40",
    "data_limite": "2026-03-27"
   },
   {
@@ -16302,7 +16734,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:23:19",
-   "last_seen": "2026-12-29T16:53:57",
+   "last_seen": "2026-12-30T17:47:40",
    "data_limite": "2026-04-02"
   },
   {
@@ -16371,7 +16803,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:23:16",
-   "last_seen": "2026-12-29T16:53:57",
+   "last_seen": "2026-12-30T17:47:40",
    "data_limite": ""
   },
   {
@@ -16438,7 +16870,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:23:15",
-   "last_seen": "2026-12-29T16:53:57",
+   "last_seen": "2026-12-30T17:47:40",
    "data_limite": ""
   },
   {
@@ -16504,7 +16936,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:23:13",
-   "last_seen": "2026-12-29T16:53:57",
+   "last_seen": "2026-12-30T17:47:40",
    "data_limite": ""
   },
   {
@@ -16573,7 +17005,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:23:10",
-   "last_seen": "2026-12-29T16:53:57",
+   "last_seen": "2026-12-30T17:47:40",
    "data_limite": ""
   },
   {
@@ -16640,7 +17072,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:23:06",
-   "last_seen": "2026-12-29T16:53:57",
+   "last_seen": "2026-12-30T17:47:40",
    "data_limite": ""
   },
   {
@@ -16709,7 +17141,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:22:56",
-   "last_seen": "2026-12-29T16:53:49",
+   "last_seen": "2026-12-30T17:47:32",
    "data_limite": ""
   },
   {
@@ -16778,7 +17210,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:22:53",
-   "last_seen": "2026-12-29T16:53:49",
+   "last_seen": "2026-12-30T17:47:32",
    "data_limite": ""
   },
   {
@@ -16847,7 +17279,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:22:50",
-   "last_seen": "2026-12-29T16:53:49",
+   "last_seen": "2026-12-30T17:47:32",
    "data_limite": ""
   },
   {
@@ -16916,7 +17348,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:22:50",
-   "last_seen": "2026-12-29T16:53:49",
+   "last_seen": "2026-12-30T17:47:32",
    "data_limite": ""
   },
   {
@@ -16985,7 +17417,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:22:50",
-   "last_seen": "2026-12-29T16:53:49",
+   "last_seen": "2026-12-30T17:47:32",
    "data_limite": ""
   },
   {
@@ -17054,7 +17486,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:22:50",
-   "last_seen": "2026-12-29T16:53:49",
+   "last_seen": "2026-12-30T17:47:32",
    "data_limite": ""
   },
   {
@@ -17123,7 +17555,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:22:50",
-   "last_seen": "2026-12-29T16:53:49",
+   "last_seen": "2026-12-30T17:47:32",
    "data_limite": ""
   },
   {
@@ -17192,7 +17624,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:22:50",
-   "last_seen": "2026-12-29T16:53:49",
+   "last_seen": "2026-12-30T17:47:32",
    "data_limite": ""
   },
   {
@@ -17261,7 +17693,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:22:50",
-   "last_seen": "2026-12-29T16:53:49",
+   "last_seen": "2026-12-30T17:47:32",
    "data_limite": ""
   },
   {
@@ -17330,7 +17762,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:22:50",
-   "last_seen": "2026-12-29T16:53:49",
+   "last_seen": "2026-12-30T17:47:32",
    "data_limite": ""
   },
   {
@@ -17399,7 +17831,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:22:50",
-   "last_seen": "2026-12-29T16:53:49",
+   "last_seen": "2026-12-30T17:47:32",
    "data_limite": ""
   },
   {
@@ -17468,7 +17900,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:22:50",
-   "last_seen": "2026-12-29T16:53:49",
+   "last_seen": "2026-12-30T17:47:32",
    "data_limite": ""
   },
   {
@@ -17536,7 +17968,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:22:50",
-   "last_seen": "2026-12-29T16:53:49",
+   "last_seen": "2026-12-30T17:47:32",
    "data_limite": ""
   },
   {
@@ -17605,7 +18037,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:22:50",
-   "last_seen": "2026-12-29T16:53:49",
+   "last_seen": "2026-12-30T17:47:32",
    "data_limite": ""
   },
   {
@@ -17674,7 +18106,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:22:50",
-   "last_seen": "2026-12-29T16:53:49",
+   "last_seen": "2026-12-30T17:47:32",
    "data_limite": ""
   },
   {
@@ -17742,7 +18174,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:19:22",
-   "last_seen": "2026-12-29T16:50:16",
+   "last_seen": "2026-12-30T17:44:04",
    "data_limite": ""
   },
   {
@@ -17877,7 +18309,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:19:21",
-   "last_seen": "2026-12-29T16:50:16",
+   "last_seen": "2026-12-30T17:44:04",
    "data_limite": ""
   },
   {
@@ -18204,7 +18636,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:19:13",
-   "last_seen": "2026-12-29T16:50:16",
+   "last_seen": "2026-12-30T17:44:04",
    "data_limite": ""
   },
   {
@@ -18274,7 +18706,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:19:13",
-   "last_seen": "2026-12-29T16:50:16",
+   "last_seen": "2026-12-30T17:44:04",
    "data_limite": ""
   },
   {
@@ -18341,7 +18773,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T14:17:13",
-   "last_seen": "2026-12-29T16:49:20",
+   "last_seen": "2026-12-30T17:43:12",
    "data_limite": "2026-12-31"
   },
   {
@@ -18405,7 +18837,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T14:17:11",
-   "last_seen": "2026-12-29T16:49:20",
+   "last_seen": "2026-12-30T17:43:12",
    "data_limite": "2026-12-31"
   },
   {
@@ -18476,7 +18908,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:17:09",
-   "last_seen": "2026-12-29T16:49:20",
+   "last_seen": "2026-12-30T17:43:12",
    "data_limite": ""
   },
   {
@@ -18538,7 +18970,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T14:17:08",
-   "last_seen": "2026-12-29T16:49:20",
+   "last_seen": "2026-12-30T17:43:12",
    "data_limite": "2026-12-31"
   },
   {
@@ -18604,7 +19036,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:17:07",
-   "last_seen": "2026-12-29T16:49:20",
+   "last_seen": "2026-12-30T17:43:12",
    "data_limite": ""
   },
   {
@@ -18666,7 +19098,7 @@
    },
    "quarentena": null,
    "first_seen": "2026-12-18T14:17:06",
-   "last_seen": "2026-12-29T16:49:20",
+   "last_seen": "2026-12-30T17:43:12",
    "data_limite": "2026-12-31"
   },
   {
@@ -18734,7 +19166,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:17:03",
-   "last_seen": "2026-12-29T16:49:20",
+   "last_seen": "2026-12-30T17:43:12",
    "data_limite": ""
   },
   {
@@ -18810,7 +19242,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:17:01",
-   "last_seen": "2026-12-29T16:49:20",
+   "last_seen": "2026-12-30T17:43:12",
    "data_limite": "2025-11-21"
   },
   {
@@ -18880,7 +19312,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:17:00",
-   "last_seen": "2026-12-29T16:49:20",
+   "last_seen": "2026-12-30T17:43:12",
    "data_limite": ""
   },
   {
@@ -18960,7 +19392,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:16:56",
-   "last_seen": "2026-12-29T16:49:20",
+   "last_seen": "2026-12-30T17:43:12",
    "data_limite": "2026-04-24"
   },
   {
@@ -19028,7 +19460,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:16:54",
-   "last_seen": "2026-12-29T16:49:20",
+   "last_seen": "2026-12-30T17:43:12",
    "data_limite": ""
   },
   {
@@ -19106,7 +19538,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:16:52",
-   "last_seen": "2026-12-29T16:49:20",
+   "last_seen": "2026-12-30T17:43:12",
    "data_limite": "2026-10-30"
   },
   {
@@ -19180,7 +19612,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:16:49",
-   "last_seen": "2026-12-29T16:49:20",
+   "last_seen": "2026-12-30T17:43:12",
    "data_limite": ""
   },
   {
@@ -19249,7 +19681,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:16:46",
-   "last_seen": "2026-12-29T16:49:20",
+   "last_seen": "2026-12-30T17:43:12",
    "data_limite": ""
   },
   {
@@ -19317,7 +19749,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:16:44",
-   "last_seen": "2026-12-29T16:49:20",
+   "last_seen": "2026-12-30T17:43:12",
    "data_limite": ""
   },
   {
@@ -19386,7 +19818,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:35",
-   "last_seen": "2026-12-29T16:49:09",
+   "last_seen": "2026-12-30T17:42:57",
    "data_limite": ""
   },
   {
@@ -19455,7 +19887,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:33",
-   "last_seen": "2026-12-29T16:49:09",
+   "last_seen": "2026-12-30T17:42:57",
    "data_limite": ""
   },
   {
@@ -19524,7 +19956,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:31",
-   "last_seen": "2026-12-29T16:49:09",
+   "last_seen": "2026-12-30T17:42:57",
    "data_limite": ""
   },
   {
@@ -19594,7 +20026,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:30",
-   "last_seen": "2026-12-29T16:49:09",
+   "last_seen": "2026-12-30T17:42:57",
    "data_limite": ""
   },
   {
@@ -19663,7 +20095,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:28",
-   "last_seen": "2026-12-29T16:49:09",
+   "last_seen": "2026-12-30T17:42:57",
    "data_limite": ""
   },
   {
@@ -19732,7 +20164,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:27",
-   "last_seen": "2026-12-29T16:49:09",
+   "last_seen": "2026-12-30T17:42:57",
    "data_limite": ""
   },
   {
@@ -19801,7 +20233,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:26",
-   "last_seen": "2026-12-29T16:49:09",
+   "last_seen": "2026-12-30T17:42:57",
    "data_limite": ""
   },
   {
@@ -19870,7 +20302,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:25",
-   "last_seen": "2026-12-29T16:49:09",
+   "last_seen": "2026-12-30T17:42:57",
    "data_limite": ""
   },
   {
@@ -19939,7 +20371,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:22",
-   "last_seen": "2026-12-29T16:49:09",
+   "last_seen": "2026-12-30T17:42:57",
    "data_limite": ""
   },
   {
@@ -20008,7 +20440,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:21",
-   "last_seen": "2026-12-29T16:49:09",
+   "last_seen": "2026-12-30T17:42:57",
    "data_limite": ""
   },
   {
@@ -20077,7 +20509,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:20",
-   "last_seen": "2026-12-29T16:49:09",
+   "last_seen": "2026-12-30T17:42:57",
    "data_limite": ""
   },
   {
@@ -20146,7 +20578,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:19",
-   "last_seen": "2026-12-29T16:49:09",
+   "last_seen": "2026-12-30T17:42:57",
    "data_limite": ""
   },
   {
@@ -20215,7 +20647,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:18",
-   "last_seen": "2026-12-29T16:49:09",
+   "last_seen": "2026-12-30T17:42:57",
    "data_limite": ""
   },
   {
@@ -20284,7 +20716,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:17",
-   "last_seen": "2026-12-29T16:49:09",
+   "last_seen": "2026-12-30T17:42:57",
    "data_limite": ""
   },
   {
@@ -20353,7 +20785,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:15",
-   "last_seen": "2026-12-29T16:49:09",
+   "last_seen": "2026-12-30T17:42:57",
    "data_limite": ""
   },
   {
@@ -20422,7 +20854,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:05",
-   "last_seen": "2026-12-29T16:49:02",
+   "last_seen": "2026-12-30T17:42:41",
    "data_limite": ""
   },
   {
@@ -20560,7 +20992,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:05",
-   "last_seen": "2026-12-29T16:49:02",
+   "last_seen": "2026-12-30T17:42:41",
    "data_limite": ""
   },
   {
@@ -20629,7 +21061,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:05",
-   "last_seen": "2026-12-29T16:49:02",
+   "last_seen": "2026-12-30T17:42:41",
    "data_limite": ""
   },
   {
@@ -20698,7 +21130,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:05",
-   "last_seen": "2026-12-29T16:49:02",
+   "last_seen": "2026-12-30T17:42:41",
    "data_limite": ""
   },
   {
@@ -20767,7 +21199,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:05",
-   "last_seen": "2026-12-29T16:49:02",
+   "last_seen": "2026-12-30T17:42:41",
    "data_limite": ""
   },
   {
@@ -20836,7 +21268,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:05",
-   "last_seen": "2026-12-29T16:49:02",
+   "last_seen": "2026-12-30T17:42:41",
    "data_limite": ""
   },
   {
@@ -20905,7 +21337,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:05",
-   "last_seen": "2026-12-29T16:49:02",
+   "last_seen": "2026-12-30T17:42:41",
    "data_limite": ""
   },
   {
@@ -20974,7 +21406,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:05",
-   "last_seen": "2026-12-29T16:49:02",
+   "last_seen": "2026-12-30T17:42:41",
    "data_limite": ""
   },
   {
@@ -21043,7 +21475,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:05",
-   "last_seen": "2026-12-29T16:49:02",
+   "last_seen": "2026-12-30T17:42:41",
    "data_limite": ""
   },
   {
@@ -21181,7 +21613,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:05",
-   "last_seen": "2026-12-29T16:49:02",
+   "last_seen": "2026-12-30T17:42:41",
    "data_limite": ""
   },
   {
@@ -21250,7 +21682,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:05",
-   "last_seen": "2026-12-29T16:49:02",
+   "last_seen": "2026-12-30T17:42:41",
    "data_limite": ""
   },
   {
@@ -21319,7 +21751,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:12:05",
-   "last_seen": "2026-12-29T16:49:02",
+   "last_seen": "2026-12-30T17:42:41",
    "data_limite": ""
   },
   {
@@ -21386,7 +21818,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:11:32",
-   "last_seen": "2026-12-29T16:48:28",
+   "last_seen": "2026-12-30T17:42:14",
    "data_limite": ""
   },
   {
@@ -21455,7 +21887,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:11:28",
-   "last_seen": "2026-12-29T16:48:28",
+   "last_seen": "2026-12-30T17:42:14",
    "data_limite": ""
   },
   {
@@ -21524,7 +21956,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:11:28",
-   "last_seen": "2026-12-29T16:48:28",
+   "last_seen": "2026-12-30T17:42:14",
    "data_limite": ""
   },
   {
@@ -21593,7 +22025,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:11:10",
-   "last_seen": "2026-12-29T16:48:12",
+   "last_seen": "2026-12-30T17:41:58",
    "data_limite": ""
   },
   {
@@ -21662,7 +22094,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:11:10",
-   "last_seen": "2026-12-29T16:48:12",
+   "last_seen": "2026-12-30T17:41:58",
    "data_limite": ""
   },
   {
@@ -21731,7 +22163,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:11:10",
-   "last_seen": "2026-12-29T16:48:12",
+   "last_seen": "2026-12-30T17:41:58",
    "data_limite": ""
   },
   {
@@ -21800,7 +22232,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:11:10",
-   "last_seen": "2026-12-29T16:48:12",
+   "last_seen": "2026-12-30T17:41:58",
    "data_limite": ""
   },
   {
@@ -21869,7 +22301,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:11:10",
-   "last_seen": "2026-12-29T16:48:12",
+   "last_seen": "2026-12-30T17:41:58",
    "data_limite": ""
   },
   {
@@ -21938,7 +22370,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:11:10",
-   "last_seen": "2026-12-29T16:48:12",
+   "last_seen": "2026-12-30T17:41:58",
    "data_limite": ""
   },
   {
@@ -22007,7 +22439,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:11:10",
-   "last_seen": "2026-12-29T16:48:12",
+   "last_seen": "2026-12-30T17:41:58",
    "data_limite": ""
   },
   {
@@ -22076,7 +22508,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:11:10",
-   "last_seen": "2026-12-29T16:48:12",
+   "last_seen": "2026-12-30T17:41:58",
    "data_limite": ""
   },
   {
@@ -22145,7 +22577,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:11:10",
-   "last_seen": "2026-12-29T16:48:12",
+   "last_seen": "2026-12-30T17:41:58",
    "data_limite": ""
   },
   {
@@ -22214,7 +22646,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:11:10",
-   "last_seen": "2026-12-29T16:48:12",
+   "last_seen": "2026-12-30T17:41:58",
    "data_limite": ""
   },
   {
@@ -22283,7 +22715,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:10:10",
-   "last_seen": "2026-12-29T16:48:12",
+   "last_seen": "2026-12-30T17:41:58",
    "data_limite": ""
   },
   {
@@ -22352,7 +22784,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:10:10",
-   "last_seen": "2026-12-29T16:48:12",
+   "last_seen": "2026-12-30T17:41:58",
    "data_limite": ""
   },
   {
@@ -22421,7 +22853,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:10:10",
-   "last_seen": "2026-12-29T16:48:12",
+   "last_seen": "2026-12-30T17:41:58",
    "data_limite": ""
   },
   {
@@ -22490,7 +22922,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:10:10",
-   "last_seen": "2026-12-29T16:48:12",
+   "last_seen": "2026-12-30T17:41:58",
    "data_limite": ""
   },
   {
@@ -22559,7 +22991,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:10:10",
-   "last_seen": "2026-12-29T16:48:12",
+   "last_seen": "2026-12-30T17:41:58",
    "data_limite": ""
   },
   {
@@ -22628,7 +23060,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:08:38",
-   "last_seen": "2026-12-29T16:47:33",
+   "last_seen": "2026-12-30T17:40:50",
    "data_limite": ""
   },
   {
@@ -22697,7 +23129,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:08:38",
-   "last_seen": "2026-12-29T16:47:33",
+   "last_seen": "2026-12-30T17:40:50",
    "data_limite": ""
   },
   {
@@ -22768,7 +23200,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:08:28",
-   "last_seen": "2026-12-22T16:10:29",
+   "last_seen": "2026-12-30T17:40:36",
    "data_limite": ""
   },
   {
@@ -22837,7 +23269,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:08:28",
-   "last_seen": "2026-12-29T16:47:20",
+   "last_seen": "2026-12-30T17:40:36",
    "data_limite": ""
   },
   {
@@ -22906,7 +23338,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:08:28",
-   "last_seen": "2026-12-29T16:47:20",
+   "last_seen": "2026-12-30T17:40:36",
    "data_limite": ""
   },
   {
@@ -22975,7 +23407,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:08:28",
-   "last_seen": "2026-12-29T16:47:20",
+   "last_seen": "2026-12-30T17:40:36",
    "data_limite": ""
   },
   {
@@ -23046,7 +23478,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:08:27",
-   "last_seen": "2026-12-22T16:10:29",
+   "last_seen": "2026-12-30T17:40:36",
    "data_limite": ""
   },
   {
@@ -23117,7 +23549,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:08:25",
-   "last_seen": "2026-12-22T16:10:29",
+   "last_seen": "2026-12-30T17:40:36",
    "data_limite": ""
   },
   {
@@ -23188,7 +23620,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:08:23",
-   "last_seen": "2026-12-22T16:10:29",
+   "last_seen": "2026-12-30T17:40:36",
    "data_limite": ""
   },
   {
@@ -23259,7 +23691,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:08:22",
-   "last_seen": "2026-12-22T16:10:29",
+   "last_seen": "2026-12-30T17:40:36",
    "data_limite": ""
   },
   {
@@ -23330,7 +23762,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:08:05",
-   "last_seen": "2026-12-29T16:47:02",
+   "last_seen": "2026-12-30T17:40:18",
    "data_limite": "2026-04-17"
   },
   {
@@ -23407,7 +23839,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:08:04",
-   "last_seen": "2026-12-29T16:47:02",
+   "last_seen": "2026-12-30T17:40:18",
    "data_limite": "2026-04-03"
   },
   {
@@ -23483,7 +23915,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:08:02",
-   "last_seen": "2026-12-29T16:47:02",
+   "last_seen": "2026-12-30T17:40:18",
    "data_limite": "2026-01-30"
   },
   {
@@ -23554,7 +23986,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:08:00",
-   "last_seen": "2026-12-29T16:47:02",
+   "last_seen": "2026-12-30T17:40:18",
    "data_limite": "2025-11-14"
   },
   {
@@ -23624,7 +24056,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:07:58",
-   "last_seen": "2026-12-29T16:47:02",
+   "last_seen": "2026-12-30T17:40:18",
    "data_limite": ""
   },
   {
@@ -23697,7 +24129,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:07:56",
-   "last_seen": "2026-12-29T16:47:02",
+   "last_seen": "2026-12-30T17:40:18",
    "data_limite": "2025-10-17"
   },
   {
@@ -23766,7 +24198,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:07:55",
-   "last_seen": "2026-12-29T16:47:02",
+   "last_seen": "2026-12-30T17:40:18",
    "data_limite": ""
   },
   {
@@ -23840,7 +24272,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:07:55",
-   "last_seen": "2026-12-29T16:47:02",
+   "last_seen": "2026-12-30T17:40:18",
    "data_limite": "2023-01-27"
   },
   {
@@ -23909,7 +24341,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:07:55",
-   "last_seen": "2026-12-29T16:47:02",
+   "last_seen": "2026-12-30T17:40:18",
    "data_limite": ""
   },
   {
@@ -23978,7 +24410,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:07:53",
-   "last_seen": "2026-12-29T16:47:02",
+   "last_seen": "2026-12-30T17:40:18",
    "data_limite": ""
   },
   {
@@ -24054,7 +24486,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:07:51",
-   "last_seen": "2026-12-29T16:47:02",
+   "last_seen": "2026-12-30T17:40:18",
    "data_limite": "2023-01-20"
   },
   {
@@ -24122,7 +24554,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:07:49",
-   "last_seen": "2026-12-29T16:47:02",
+   "last_seen": "2026-12-30T17:40:18",
    "data_limite": ""
   },
   {
@@ -24196,7 +24628,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:07:47",
-   "last_seen": "2026-12-29T16:47:02",
+   "last_seen": "2026-12-30T17:40:18",
    "data_limite": "2023-10-16"
   },
   {
@@ -24265,7 +24697,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:07:47",
-   "last_seen": "2026-12-29T16:47:02",
+   "last_seen": "2026-12-30T17:40:18",
    "data_limite": ""
   },
   {
@@ -24334,7 +24766,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:07:45",
-   "last_seen": "2026-12-29T16:47:02",
+   "last_seen": "2026-12-30T17:40:18",
    "data_limite": ""
   },
   {
@@ -24403,7 +24835,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:01:39",
-   "last_seen": "2026-12-29T16:43:02",
+   "last_seen": "2026-12-30T17:34:04",
    "data_limite": ""
   },
   {
@@ -24472,7 +24904,7 @@
     "acaoTomada": "Bloqueado automaticamente"
    },
    "first_seen": "2026-12-18T14:01:39",
-   "last_seen": "2026-12-29T16:43:02",
+   "last_seen": "2026-12-30T17:34:04",
    "data_limite": ""
   }
  ]
